@@ -1,0 +1,76 @@
+{
+  "tool": "pr-gate",
+  "repo": ".work/better-auth__better-auth",
+  "base": "0e04e279697bf807a1116b30e07c8e78a63f012b",
+  "head": "e0a6f338069be2bb70644172bf821081f517c483",
+  "mergeBase": "0e04e279697bf807a1116b30e07c8e78a63f012b",
+  "summary": {
+    "testFilesScanned": 1,
+    "testsFound": 68,
+    "newTests": 1,
+    "testsAnalyzed": 1,
+    "testsSkipped": 0,
+    "testsUninspectable": 0,
+    "testsFlagged": 0,
+    "totalFlags": 0,
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "parseErrors": 0
+  },
+  "files": [
+    {
+      "file": "packages/better-auth/src/plugins/admin/admin.test.ts",
+      "testsFound": 68,
+      "newTests": 1,
+      "testsAnalyzed": 1,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": [
+        {
+          "name": "should allow admin to create users without password",
+          "line": 176,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 187,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 188,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 189,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 196,
+              "matcher": "toBeDefined",
+              "negated": false,
+              "category": "weak",
+              "kind": "matcher"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": []
+}

@@ -1,0 +1,40 @@
+{
+  "tool": "pr-gate",
+  "repo": ".work/giselles-ai__giselle",
+  "base": "d7969d4a47760614fd63b777b7ef0396ca0770fa",
+  "head": "7dbb323e28de95ae9cdab5814d7a4ad0c7086d17",
+  "mergeBase": "d7969d4a47760614fd63b777b7ef0396ca0770fa",
+  "summary": {
+    "testFilesScanned": 1,
+    "testsFound": 2,
+    "newTests": 0,
+    "testsAnalyzed": 0,
+    "testsSkipped": 0,
+    "testsUninspectable": 0,
+    "testsFlagged": 0,
+    "totalFlags": 0,
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "parseErrors": 0
+  },
+  "files": [
+    {
+      "file": "packages/web-search/src/web-search.test.ts",
+      "testsFound": 2,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    }
+  ],
+  "flags": []
+}

@@ -1,0 +1,137 @@
+{
+  "tool": "pr-gate",
+  "repo": ".work/liam-hq__liam",
+  "base": "34969ab5d660f3425b7262af75fe4c5fba665759",
+  "head": "77ebcf6ede61e0abbafcd2ba209a973338ccab8b",
+  "mergeBase": "f7318aaba980793fe625ee37e3566e7b6ce7a21d",
+  "summary": {
+    "testFilesScanned": 5,
+    "testsFound": 12,
+    "newTests": 4,
+    "testsAnalyzed": 4,
+    "testsSkipped": 0,
+    "testsUninspectable": 0,
+    "testsFlagged": 0,
+    "totalFlags": 0,
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "parseErrors": 0
+  },
+  "files": [
+    {
+      "file": "frontend/internal-packages/agent/src/db-agent/createDbAgentGraph.integration.test.ts",
+      "testsFound": 1,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/db-agent/createDbAgentGraph.test.ts",
+      "testsFound": 2,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/db-agent/nodes/designSchemaNode.integration.test.ts",
+      "testsFound": 1,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/db-agent/nodes/invokeSchemaDesignToolNode.integration.test.ts",
+      "testsFound": 2,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/db-agent/routing/routeAfterDesignSchema.test.ts",
+      "testsFound": 6,
+      "newTests": 4,
+      "testsAnalyzed": 4,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": [
+        {
+          "name": "should return END when message has no tool calls (design complete)",
+          "line": 39,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 47,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        },
+        {
+          "name": "should return END when message has empty tool calls array (design complete)",
+          "line": 50,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 59,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        },
+        {
+          "name": "should return END for HumanMessage (no tool calls)",
+          "line": 62,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 70,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        },
+        {
+          "name": "should handle multiple messages and check only the last one (return END when last has no tools)",
+          "line": 73,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 95,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": []
+}

@@ -1,0 +1,142 @@
+{
+  "tool": "pr-gate",
+  "repo": ".work/liam-hq__liam",
+  "base": "01e894d4b33e95e6e4f6df14d3dbcd3f6cebf83f",
+  "head": "918dbfcee29df77e8c7c784c138d0f8296d7eb7c",
+  "mergeBase": "01e894d4b33e95e6e4f6df14d3dbcd3f6cebf83f",
+  "summary": {
+    "testFilesScanned": 2,
+    "testsFound": 6,
+    "newTests": 4,
+    "testsAnalyzed": 4,
+    "testsSkipped": 0,
+    "testsUninspectable": 0,
+    "testsFlagged": 0,
+    "totalFlags": 0,
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "parseErrors": 0
+  },
+  "files": [
+    {
+      "file": "frontend/internal-packages/agent/src/createGraph.test.ts",
+      "testsFound": 2,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/createQaAgentGraph.test.ts",
+      "testsFound": 4,
+      "newTests": 4,
+      "testsAnalyzed": 4,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": [
+        {
+          "name": "should create and return a compiled QA Agent subgraph",
+          "line": 21,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 23,
+              "matcher": "toBeDefined",
+              "negated": false,
+              "category": "weak",
+              "kind": "matcher"
+            },
+            {
+              "line": 27,
+              "matcher": "toEqual",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        },
+        {
+          "name": "should have correct node structure for QA testing process",
+          "line": 30,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 36,
+              "matcher": "toContain",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 37,
+              "matcher": "toContain",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 38,
+              "matcher": "toContain",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        },
+        {
+          "name": "should start with generateUsecase node",
+          "line": 41,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 48,
+              "matcher": "toContain",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        },
+        {
+          "name": "should have linear flow from generateUsecase to validateSchema",
+          "line": 51,
+          "status": "analysed",
+          "assertions": [
+            {
+              "line": 58,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 65,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            },
+            {
+              "line": 72,
+              "matcher": "toBe",
+              "negated": false,
+              "category": "strong",
+              "kind": "matcher"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flags": []
+}

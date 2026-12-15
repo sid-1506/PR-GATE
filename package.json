@@ -1,0 +1,30 @@
+{
+  "name": "pr-gate",
+  "version": "0.1.0",
+  "description": "Checks whether the tests in AI-agent-written pull requests actually catch bugs.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "pr-gate": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "pr-gate": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@babel/parser": "8.1.8"
+  },
+  "devDependencies": {
+    "@babel/types": "8.1.8",
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

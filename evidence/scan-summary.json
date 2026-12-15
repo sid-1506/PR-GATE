@@ -1,0 +1,958 @@
+{
+  "requested": {
+    "prs": 5,
+    "totals": {
+      "testFilesScanned": 11,
+      "testsFound": 111,
+      "newTests": 9,
+      "testsAnalyzed": 9,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "testsFlagged": 0,
+      "totalFlags": 0,
+      "parseErrors": 0
+    },
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "perPr": [
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7441,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7441",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 970,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/970",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3077,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3077",
+        "newTests": 4,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3869,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/3869",
+        "newTests": 4,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3724,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3724",
+        "newTests": 0,
+        "flags": 0
+      }
+    ],
+    "flags": []
+  },
+  "cand50": {
+    "prs": 50,
+    "totals": {
+      "testFilesScanned": 95,
+      "testsFound": 1132,
+      "newTests": 133,
+      "testsAnalyzed": 133,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "testsFlagged": 1,
+      "totalFlags": 1,
+      "parseErrors": 0
+    },
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 1,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "perPr": [
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7430,
+        "agent": "Copilot",
+        "url": "https://github.com/better-auth/better-auth/pull/7430",
+        "newTests": 4,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7441,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7441",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7471,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7471",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7556,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7556",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7579,
+        "agent": "Copilot",
+        "url": "https://github.com/better-auth/better-auth/pull/7579",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8110,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/better-auth/better-auth/pull/8110",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8112,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/better-auth/better-auth/pull/8112",
+        "newTests": 5,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8115,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/better-auth/better-auth/pull/8115",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8457,
+        "agent": "Claude_Code",
+        "url": "https://github.com/better-auth/better-auth/pull/8457",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8544,
+        "agent": "Claude_Code",
+        "url": "https://github.com/better-auth/better-auth/pull/8544",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1162,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/1162",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1240,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/1240",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1688,
+        "agent": "Claude_Code",
+        "url": "https://github.com/giselles-ai/giselle/pull/1688",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1729,
+        "agent": "Claude_Code",
+        "url": "https://github.com/giselles-ai/giselle/pull/1729",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 2391,
+        "agent": "Cursor",
+        "url": "https://github.com/giselles-ai/giselle/pull/2391",
+        "newTests": 5,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 2393,
+        "agent": "Cursor",
+        "url": "https://github.com/giselles-ai/giselle/pull/2393",
+        "newTests": 6,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 952,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/952",
+        "newTests": 0,
+        "flags": 1
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 970,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/970",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 1074,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/1074",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2067,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/2067",
+        "newTests": 13,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2510,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/2510",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2723,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/2723",
+        "newTests": 15,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3067,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3067",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3077,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3077",
+        "newTests": 4,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3119,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/3119",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3344,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3344",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3385,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3385",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3529,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3529",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3649,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3649",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3663,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3663",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3869,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/3869",
+        "newTests": 4,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 6189,
+        "agent": "Claude_Code",
+        "url": "https://github.com/scalar/scalar/pull/6189",
+        "newTests": 8,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8174,
+        "agent": "Claude_Code",
+        "url": "https://github.com/scalar/scalar/pull/8174",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8404,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/scalar/scalar/pull/8404",
+        "newTests": 7,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8424,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/scalar/scalar/pull/8424",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8470,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/scalar/scalar/pull/8470",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8474,
+        "agent": "Cursor",
+        "url": "https://github.com/scalar/scalar/pull/8474",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8520,
+        "agent": "Cursor",
+        "url": "https://github.com/scalar/scalar/pull/8520",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8623,
+        "agent": "Cursor",
+        "url": "https://github.com/scalar/scalar/pull/8623",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3490,
+        "agent": "Claude_Code",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3490",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3533,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3533",
+        "newTests": 6,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3537,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3537",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3586,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3586",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3621,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3621",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3685,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3685",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3696,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3696",
+        "newTests": 10,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3724,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3724",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3763,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3763",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3808,
+        "agent": "Cursor",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3808",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3824,
+        "agent": "Cursor",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3824",
+        "newTests": 4,
+        "flags": 0
+      }
+    ],
+    "flags": [
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 952,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/952",
+        "file": "packages/giselle-engine/src/core/github/trigger-utils.test.ts",
+        "line": 216,
+        "rule": "skipped-test",
+        "reason": "`describe.skip` disables every test in this suite; it never runs",
+        "test": "id",
+        "testLine": 216
+      }
+    ]
+  },
+  "extra50": {
+    "prs": 50,
+    "totals": {
+      "testFilesScanned": 101,
+      "testsFound": 1416,
+      "newTests": 106,
+      "testsAnalyzed": 106,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "testsFlagged": 2,
+      "totalFlags": 2,
+      "parseErrors": 0
+    },
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 1,
+      "snapshot-only": 0,
+      "mock-called-only": 1,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "perPr": [
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 3107,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/better-auth/better-auth/pull/3107",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 5043,
+        "agent": "Claude_Code",
+        "url": "https://github.com/better-auth/better-auth/pull/5043",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7598,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7598",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7627,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7627",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 7902,
+        "agent": "Cursor",
+        "url": "https://github.com/better-auth/better-auth/pull/7902",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8113,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/better-auth/better-auth/pull/8113",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "better-auth/better-auth",
+        "pr": 8516,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/better-auth/better-auth/pull/8516",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1057,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/1057",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1111,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/1111",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1258,
+        "agent": "Claude_Code",
+        "url": "https://github.com/giselles-ai/giselle/pull/1258",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1437,
+        "agent": "Claude_Code",
+        "url": "https://github.com/giselles-ai/giselle/pull/1437",
+        "newTests": 7,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 1697,
+        "agent": "Claude_Code",
+        "url": "https://github.com/giselles-ai/giselle/pull/1697",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 2497,
+        "agent": "Cursor",
+        "url": "https://github.com/giselles-ai/giselle/pull/2497",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 2662,
+        "agent": "Cursor",
+        "url": "https://github.com/giselles-ai/giselle/pull/2662",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 2676,
+        "agent": "Cursor",
+        "url": "https://github.com/giselles-ai/giselle/pull/2676",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 790,
+        "agent": "Claude_Code",
+        "url": "https://github.com/giselles-ai/giselle/pull/790",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 943,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/943",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "giselles-ai/giselle",
+        "pr": 944,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/giselles-ai/giselle/pull/944",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2144,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/2144",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2264,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/2264",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2743,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/2743",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2828,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/2828",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2831,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/2831",
+        "newTests": 10,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 2832,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/2832",
+        "newTests": 6,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3018,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/3018",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3118,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/3118",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3123,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3123",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3298,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3298",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3399,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3399",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3441,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3441",
+        "newTests": 3,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3708,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3708",
+        "newTests": 5,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3834,
+        "agent": "Devin",
+        "url": "https://github.com/liam-hq/liam/pull/3834",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "liam-hq/liam",
+        "pr": 3895,
+        "agent": "Claude_Code",
+        "url": "https://github.com/liam-hq/liam/pull/3895",
+        "newTests": 13,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8402,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/scalar/scalar/pull/8402",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8425,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/scalar/scalar/pull/8425",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8443,
+        "agent": "OpenAI_Codex",
+        "url": "https://github.com/scalar/scalar/pull/8443",
+        "newTests": 8,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8478,
+        "agent": "Cursor",
+        "url": "https://github.com/scalar/scalar/pull/8478",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8506,
+        "agent": "Cursor",
+        "url": "https://github.com/scalar/scalar/pull/8506",
+        "newTests": 2,
+        "flags": 0
+      },
+      {
+        "repo": "scalar/scalar",
+        "pr": 8517,
+        "agent": "Cursor",
+        "url": "https://github.com/scalar/scalar/pull/8517",
+        "newTests": 6,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3369,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3369",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3418,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3418",
+        "newTests": 3,
+        "flags": 2
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3542,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3542",
+        "newTests": 4,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3557,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3557",
+        "newTests": 8,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3624,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3624",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3634,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3634",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3733,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3733",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3748,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3748",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3760,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3760",
+        "newTests": 0,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3783,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3783",
+        "newTests": 1,
+        "flags": 0
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3814,
+        "agent": "Cursor",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3814",
+        "newTests": 2,
+        "flags": 0
+      }
+    ],
+    "flags": [
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3418,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3418",
+        "file": "packages/tokens-studio-for-figma/src/app/store/providers/__tests__/file.test.tsx",
+        "line": 24,
+        "rule": "weak-matcher-only",
+        "reason": "every assertion is a presence check (toBeDefined); it passes for almost any value",
+        "test": "should always enable multi-file functionality regardless of user plan",
+        "testLine": 20
+      },
+      {
+        "repo": "tokens-studio/figma-plugin",
+        "pr": 3418,
+        "agent": "Copilot",
+        "url": "https://github.com/tokens-studio/figma-plugin/pull/3418",
+        "file": "packages/tokens-studio-for-figma/src/app/store/providers/__tests__/file.test.tsx",
+        "line": 47,
+        "rule": "mock-called-only",
+        "reason": "only checks that a mock was called (toHaveBeenCalledTimes), not with what or what came back",
+        "test": "should call enableMultiFile when creating storage client",
+        "testLine": 27
+      }
+    ]
+  }
+}

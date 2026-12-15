@@ -1,0 +1,50 @@
+{
+  "tool": "pr-gate",
+  "repo": ".work/tokens-studio__figma-plugin",
+  "base": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
+  "head": "a677bb9ec8467c53b4c188a61990868cc3f055cf",
+  "mergeBase": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
+  "summary": {
+    "testFilesScanned": 2,
+    "testsFound": 23,
+    "newTests": 0,
+    "testsAnalyzed": 0,
+    "testsSkipped": 0,
+    "testsUninspectable": 0,
+    "testsFlagged": 0,
+    "totalFlags": 0,
+    "byRule": {
+      "no-assertion": 0,
+      "weak-matcher-only": 0,
+      "snapshot-only": 0,
+      "mock-called-only": 0,
+      "skipped-test": 0,
+      "swallowed-error": 0,
+      "tautology": 0
+    },
+    "parseErrors": 0
+  },
+  "files": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/Initiator.test.tsx",
+      "testsFound": 18,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/__tests__/uiSettings.test.ts",
+      "testsFound": 5,
+      "newTests": 0,
+      "testsAnalyzed": 0,
+      "testsSkipped": 0,
+      "testsUninspectable": 0,
+      "flags": [],
+      "tests": []
+    }
+  ],
+  "flags": []
+}
