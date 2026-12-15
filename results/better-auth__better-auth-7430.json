@@ -1,0 +1,121 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 7430,
+  "agent": "Copilot",
+  "url": "https://github.com/better-auth/better-auth/pull/7430",
+  "head": "44ab13705bf3903c1a9586545521d5817fa974c6",
+  "base": "441ae8968bd59e630e69c7ac2c2aacf360327ba4",
+  "mergeBase": "441ae8968bd59e630e69c7ac2c2aacf360327ba4",
+  "status": "ran",
+  "timings": {
+    "installMs": 19976,
+    "buildMs": 8697,
+    "testMs": 3834,
+    "mutationMs": 13185,
+    "totalMs": 47933
+  },
+  "packages": [
+    {
+      "dir": "packages/i18n",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/i18n/src/index.ts"
+      ],
+      "mutateRanges": [
+        "src/index.ts:78-95",
+        "src/index.ts:97-97"
+      ],
+      "tests": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0,
+        "exitCode": 0
+      },
+      "mutation": {
+        "generated": 15,
+        "killed": 11,
+        "survived": 4,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 73.33
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 15,
+    "killed": 11,
+    "survived": 4,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 73.33
+  },
+  "survivors": [
+    {
+      "file": "packages/i18n/src/index.ts",
+      "line": 82,
+      "endLine": 83,
+      "mutator": "ConditionalExpression",
+      "original": "options.defaultLocale &&\n\t\tavailableLocales.includes(options.defaultLocale)",
+      "replacement": "false",
+      "originalLine": "\t\toptions.defaultLocale &&",
+      "mutatedLine": "\t\tfalse",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/i18n/src/index.ts",
+      "line": 82,
+      "endLine": 83,
+      "mutator": "LogicalOperator",
+      "original": "options.defaultLocale &&\n\t\tavailableLocales.includes(options.defaultLocale)",
+      "replacement": "options.defaultLocale || availableLocales.includes(options.defaultLocale)",
+      "originalLine": "\t\toptions.defaultLocale &&",
+      "mutatedLine": "\t\toptions.defaultLocale || availableLocales.includes(options.defaultLocale)",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/i18n/src/index.ts",
+      "line": 84,
+      "endLine": 86,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\tdefaultLocale = options.defaultLocale;\n\t}",
+      "replacement": "{}",
+      "originalLine": "\t) {",
+      "mutatedLine": "\t) {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/i18n/src/index.ts",
+      "line": 86,
+      "endLine": 88,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\tdefaultLocale = \"en\" as Locales[number];\n\t}",
+      "replacement": "{}",
+      "originalLine": "\t} else if (availableLocales.includes(\"en\")) {",
+      "mutatedLine": "\t} else if (availableLocales.includes(\"en\")) {}",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:36:13.141Z",
+  "logicLines": 17,
+  "changedSourceFiles": [
+    "packages/i18n/src/index.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": []
+}

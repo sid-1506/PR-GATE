@@ -1,0 +1,36 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 7579,
+  "agent": "Copilot",
+  "url": "https://github.com/better-auth/better-auth/pull/7579",
+  "head": "393824d932cf096a6184fcf7c1e5c0737267340a",
+  "base": "572c158621e213f27ed6b13872285396e38644f5",
+  "mergeBase": "572c158621e213f27ed6b13872285396e38644f5",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 5556
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T18:56:26.360Z",
+  "logicLines": 2,
+  "changedSourceFiles": [
+    "packages/telemetry/src/index.ts"
+  ],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "2 logic line(s) in 1 changed source file(s)"
+  }
+}

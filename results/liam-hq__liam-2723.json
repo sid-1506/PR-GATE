@@ -1,0 +1,80 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 2723,
+  "agent": "Claude_Code",
+  "url": "https://github.com/liam-hq/liam/pull/2723",
+  "head": "703a0f83a765828c83f559ea7059481f0257a220",
+  "base": "e672431d8d1839c15f3b9ba86188807bd460cd17",
+  "mergeBase": "f8b30f65cc531f169eee1e542ef1d3ad4fcaed2b",
+  "status": "ran",
+  "timings": {
+    "installMs": 17011,
+    "buildMs": 9390,
+    "testMs": 2874,
+    "mutationMs": 4782,
+    "totalMs": 36432
+  },
+  "packages": [
+    {
+      "dir": "frontend/internal-packages/agent",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "frontend/internal-packages/agent/src/chat/workflow/utils/toolMessageUtils.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/utils/withTimelineItemSync.ts"
+      ],
+      "mutateRanges": [
+        "src/chat/workflow/utils/toolMessageUtils.ts:1-19",
+        "src/chat/workflow/utils/withTimelineItemSync.ts:9-9",
+        "src/chat/workflow/utils/withTimelineItemSync.ts:60-60"
+      ],
+      "tests": {
+        "total": 95,
+        "passed": 95,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 5,
+        "killed": 5,
+        "survived": 0,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 100
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 5,
+    "killed": 5,
+    "survived": 0,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 100
+  },
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T20:01:06.913Z",
+  "logicLines": 3,
+  "changedSourceFiles": [
+    "frontend/internal-packages/agent/src/chat/workflow/utils/toolMessageUtils.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/utils/withTimelineItemSync.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": []
+}

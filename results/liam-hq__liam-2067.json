@@ -1,0 +1,62 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 2067,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/2067",
+  "head": "afd6c1f7ca29260f71219b3cb730007edb9d8023",
+  "base": "fb19176d4811d18528bdb6f6c590621964638e6a",
+  "mergeBase": "1694ddf7ee1f4963a27135e0cfbc0eaa14b7ee77",
+  "status": "skipped",
+  "timings": {
+    "installMs": 24044,
+    "buildMs": 12073,
+    "testMs": 2717,
+    "mutationMs": null,
+    "totalMs": 39257
+  },
+  "packages": [
+    {
+      "dir": "frontend/apps/app",
+      "runner": "vitest",
+      "runnerVersion": "3.1.4",
+      "changedSourceFiles": [
+        "frontend/apps/app/components/Chat/hooks/useRealtimeTimelineItems.ts",
+        "frontend/apps/app/components/Chat/services/index.ts",
+        "frontend/apps/app/components/Chat/services/timelineItemHelpers.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 19,
+        "passed": 14,
+        "failed": 2,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:58:51.896Z",
+  "logicLines": 22,
+  "changedSourceFiles": [
+    "frontend/apps/app/components/Chat/hooks/useRealtimeTimelineItems.ts",
+    "frontend/apps/app/components/Chat/services/index.ts",
+    "frontend/apps/app/components/Chat/services/timelineItemHelpers.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "frontend/apps/app: exit 1, 2 failed of 19; failing files: app/api/webhook/github/utils/__tests__/checkSchemaChanges.test.ts"
+  }
+}

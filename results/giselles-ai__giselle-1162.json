@@ -1,0 +1,172 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 1162,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/giselles-ai/giselle/pull/1162",
+  "head": "a5900d03c65ef290e3115b8f891cbe0f8fa24f4e",
+  "base": "2ade3f1edacc6004d61ed59fab49167611cc39b0",
+  "mergeBase": "2ade3f1edacc6004d61ed59fab49167611cc39b0",
+  "status": "ran",
+  "timings": {
+    "installMs": 12218,
+    "buildMs": 890,
+    "testMs": 824,
+    "mutationMs": 3355,
+    "totalMs": 5164
+  },
+  "packages": [
+    {
+      "dir": "packages/language-model",
+      "runner": "vitest",
+      "runnerVersion": "3.1.4",
+      "changedSourceFiles": [
+        "packages/language-model/src/costs/model-prices.ts",
+        "packages/language-model/src/google.ts"
+      ],
+      "mutateRanges": [
+        "src/costs/model-prices.ts:240-254",
+        "src/google.ts:25-25",
+        "src/google.ts:39-41",
+        "src/google.ts:76-86",
+        "src/google.ts:112-112"
+      ],
+      "tests": {
+        "total": 18,
+        "passed": 18,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 10,
+        "killed": 2,
+        "survived": 6,
+        "noCoverage": 2,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 20
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 10,
+    "killed": 2,
+    "survived": 6,
+    "noCoverage": 2,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 20
+  },
+  "survivors": [
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 25,
+      "endLine": 25,
+      "mutator": "StringLiteral",
+      "original": "\"gemini-2.5-flash-lite-preview-06-17\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\"gemini-2.5-flash-lite-preview-06-17\",",
+      "mutatedLine": "\t\t\"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "ConditionalExpression",
+      "original": "ctx.value.startsWith(\"gemini-2.5-flash-lite-preview-\")",
+      "replacement": "false",
+      "originalLine": "\t\tif (ctx.value.startsWith(\"gemini-2.5-flash-lite-preview-\")) {",
+      "mutatedLine": "\t\tif (false) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "MethodExpression",
+      "original": "ctx.value.startsWith(\"gemini-2.5-flash-lite-preview-\")",
+      "replacement": "ctx.value.endsWith(\"gemini-2.5-flash-lite-preview-\")",
+      "originalLine": "\t\tif (ctx.value.startsWith(\"gemini-2.5-flash-lite-preview-\")) {",
+      "mutatedLine": "\t\tif (ctx.value.endsWith(\"gemini-2.5-flash-lite-preview-\")) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 76,
+      "endLine": 85,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\tprovider: \"google\",\n\tid: \"gemini-2.5-flash-lite-preview-06-17\",\n\tcapabilities:\n\t\tCapability.TextGeneration |\n\t\tCapability.OptionalSearchGrounding |\n\t\tCapability.GenericFileInput,\n\ttier: Tier.enum.free,\n\tconfigurations: defaultConfigurations,\n}",
+      "replacement": "{}",
+      "originalLine": "const gemini25FlashLitePreview: GoogleLanguageModel = {",
+      "mutatedLine": "const gemini25FlashLitePreview: GoogleLanguageModel = {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 77,
+      "endLine": 77,
+      "mutator": "StringLiteral",
+      "original": "\"google\"",
+      "replacement": "\"\"",
+      "originalLine": "\tprovider: \"google\",",
+      "mutatedLine": "\tprovider: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 78,
+      "endLine": 78,
+      "mutator": "StringLiteral",
+      "original": "\"gemini-2.5-flash-lite-preview-06-17\"",
+      "replacement": "\"\"",
+      "originalLine": "\tid: \"gemini-2.5-flash-lite-preview-06-17\",",
+      "mutatedLine": "\tid: \"\",",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 39,
+      "endLine": 41,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\t\treturn \"gemini-2.5-flash-lite-preview-06-17\";\n\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\tif (ctx.value.startsWith(\"gemini-2.5-flash-lite-preview-\")) {",
+      "mutatedLine": "\t\tif (ctx.value.startsWith(\"gemini-2.5-flash-lite-preview-\")) {}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/language-model/src/google.ts",
+      "line": 40,
+      "endLine": 40,
+      "mutator": "StringLiteral",
+      "original": "\"gemini-2.5-flash-lite-preview-06-17\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\treturn \"gemini-2.5-flash-lite-preview-06-17\";",
+      "mutatedLine": "\t\t\treturn \"\";",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:56:01.064Z",
+  "logicLines": 3,
+  "changedSourceFiles": [
+    "packages/language-model/src/costs/model-prices.ts",
+    "packages/language-model/src/google.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": []
+}

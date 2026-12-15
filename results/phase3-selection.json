@@ -1,0 +1,157 @@
+{
+  "rule": "docs/phase3-selection.md",
+  "attempts": [
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3724,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3724",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1524; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "better-auth/better-auth",
+      "pr": 7579,
+      "url": "https://github.com/better-auth/better-auth/pull/7579",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "2 logic line(s) in 1 changed source file(s)"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3537,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3537",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 8 failed of 1404; failing files: src/plugin/updateVariables.test.ts, src/utils/checkIfTokenCanCreateVariable.test.ts, src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3696,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3696",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1522; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3685,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3685",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "1 logic line(s) in 1 changed source file(s)"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "better-auth/better-auth",
+      "pr": 7430,
+      "url": "https://github.com/better-auth/better-auth/pull/7430",
+      "outcome": "selected"
+    },
+    {
+      "agent": "OpenAI_Codex",
+      "repo": "giselles-ai/giselle",
+      "pr": 970,
+      "url": "https://github.com/giselles-ai/giselle/pull/970",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "0 logic line(s) in 2 changed source file(s)"
+    },
+    {
+      "agent": "OpenAI_Codex",
+      "repo": "giselles-ai/giselle",
+      "pr": 1162,
+      "url": "https://github.com/giselles-ai/giselle/pull/1162",
+      "outcome": "selected"
+    },
+    {
+      "agent": "Cursor",
+      "repo": "giselles-ai/giselle",
+      "pr": 2393,
+      "url": "https://github.com/giselles-ai/giselle/pull/2393",
+      "outcome": "skipped",
+      "reason": "stryker-failed",
+      "detail": "internal-packages/workflow-designer-ui: Stryker exit 1: No tests were executed. Stryker will exit prematurely. Please check your configuration."
+    },
+    {
+      "agent": "Cursor",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3808,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3808",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 7 failed of 1559; failing files: src/app/components/ImportedTokensDialog.test.tsx, src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+    },
+    {
+      "agent": "Cursor",
+      "repo": "giselles-ai/giselle",
+      "pr": 2391,
+      "url": "https://github.com/giselles-ai/giselle/pull/2391",
+      "outcome": "selected"
+    },
+    {
+      "agent": "Devin",
+      "repo": "liam-hq/liam",
+      "pr": 3077,
+      "url": "https://github.com/liam-hq/liam/pull/3077",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "frontend/internal-packages/agent: exit 1, 1 failed of 141; failing files: src/db-agent/tools/schemaDesignTool.test.ts"
+    },
+    {
+      "agent": "Devin",
+      "repo": "liam-hq/liam",
+      "pr": 1074,
+      "url": "https://github.com/liam-hq/liam/pull/1074",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "0 logic line(s) in 1 changed source file(s)"
+    },
+    {
+      "agent": "Devin",
+      "repo": "liam-hq/liam",
+      "pr": 3344,
+      "url": "https://github.com/liam-hq/liam/pull/3344",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "0 logic line(s) in 0 changed source file(s)"
+    },
+    {
+      "agent": "Devin",
+      "repo": "liam-hq/liam",
+      "pr": 2067,
+      "url": "https://github.com/liam-hq/liam/pull/2067",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "frontend/apps/app: exit 1, 2 failed of 19; failing files: app/api/webhook/github/utils/__tests__/checkSchemaChanges.test.ts"
+    },
+    {
+      "agent": "Devin",
+      "repo": "liam-hq/liam",
+      "pr": 3649,
+      "url": "https://github.com/liam-hq/liam/pull/3649",
+      "outcome": "selected"
+    },
+    {
+      "agent": "Claude_Code",
+      "repo": "liam-hq/liam",
+      "pr": 3869,
+      "url": "https://github.com/liam-hq/liam/pull/3869",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "frontend/internal-packages/agent: exit 1, 3 failed of 259; failing files: src/workflow/nodes/validateInitialSchemaNode.test.ts"
+    },
+    {
+      "agent": "Claude_Code",
+      "repo": "liam-hq/liam",
+      "pr": 2723,
+      "url": "https://github.com/liam-hq/liam/pull/2723",
+      "outcome": "selected"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 2391,
+  "agent": "Cursor",
+  "url": "https://github.com/giselles-ai/giselle/pull/2391",
+  "head": "c456a50693fe936e175f233d3a9a5aa229d14102",
+  "base": "2cf42ccd30fdc3911f518feb34e2623c589c88e5",
+  "mergeBase": "2cf42ccd30fdc3911f518feb34e2623c589c88e5",
+  "status": "ran",
+  "timings": {
+    "installMs": 15453,
+    "buildMs": 14341,
+    "testMs": 2263,
+    "mutationMs": 13614,
+    "totalMs": 30351
+  },
+  "packages": [
+    {
+      "dir": "packages/language-model",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "packages/language-model/src/costs/model-prices.ts",
+        "packages/language-model/src/openai.ts"
+      ],
+      "mutateRanges": [
+        "src/costs/model-prices.ts:13-42",
+        "src/openai.ts:31-38",
+        "src/openai.ts:45-52",
+        "src/openai.ts:96-119",
+        "src/openai.ts:167-174"
+      ],
+      "tests": {
+        "total": 47,
+        "passed": 47,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 44,
+        "killed": 27,
+        "survived": 17,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 61.36
+      }
+    },
+    {
+      "dir": "packages/node-registry",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "packages/node-registry/src/node-conversion.ts"
+      ],
+      "mutateRanges": [
+        "src/node-conversion.ts:32-33",
+        "src/node-conversion.ts:38-39",
+        "src/node-conversion.ts:79-79",
+        "src/node-conversion.ts:85-85"
+      ],
+      "tests": {
+        "total": 23,
+        "passed": 23,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 8,
+        "killed": 8,
+        "survived": 0,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 100
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 52,
+    "killed": 35,
+    "survived": 17,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 67.31
+  },
+  "survivors": [
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 32,
+      "endLine": 32,
+      "mutator": "StringLiteral",
+      "original": "\"gpt-5.1-thinking\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\"gpt-5.1-thinking\",",
+      "mutatedLine": "\t\t\"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 33,
+      "endLine": 33,
+      "mutator": "StringLiteral",
+      "original": "\"gpt-5.1-codex\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\"gpt-5.1-codex\",",
+      "mutatedLine": "\t\t\"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 35,
+      "endLine": 35,
+      "mutator": "StringLiteral",
+      "original": "\"gpt-5-codex\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\"gpt-5-codex\",",
+      "mutatedLine": "\t\t\"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 37,
+      "endLine": 37,
+      "mutator": "StringLiteral",
+      "original": "\"gpt-5-nano\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\"gpt-5-nano\",",
+      "mutatedLine": "\t\t\"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 45,
+      "endLine": 45,
+      "mutator": "Regex",
+      "original": "/^gpt-5\\.1-thinking(?:-.+)?$/",
+      "replacement": "/gpt-5\\.1-thinking(?:-.+)?$/",
+      "originalLine": "\t\tif (/^gpt-5\\.1-thinking(?:-.+)?$/.test(v)) {",
+      "mutatedLine": "\t\tif (/gpt-5\\.1-thinking(?:-.+)?$/.test(v)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 45,
+      "endLine": 45,
+      "mutator": "Regex",
+      "original": "/^gpt-5\\.1-thinking(?:-.+)?$/",
+      "replacement": "/^gpt-5\\.1-thinking(?:-.+)?/",
+      "originalLine": "\t\tif (/^gpt-5\\.1-thinking(?:-.+)?$/.test(v)) {",
+      "mutatedLine": "\t\tif (/^gpt-5\\.1-thinking(?:-.+)?/.test(v)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 45,
+      "endLine": 45,
+      "mutator": "Regex",
+      "original": "/^gpt-5\\.1-thinking(?:-.+)?$/",
+      "replacement": "/^gpt-5\\.1-thinking(?:-.+)$/",
+      "originalLine": "\t\tif (/^gpt-5\\.1-thinking(?:-.+)?$/.test(v)) {",
+      "mutatedLine": "\t\tif (/^gpt-5\\.1-thinking(?:-.+)$/.test(v)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 49,
+      "endLine": 49,
+      "mutator": "Regex",
+      "original": "/^gpt-5\\.1-codex(?:-.+)?$/",
+      "replacement": "/gpt-5\\.1-codex(?:-.+)?$/",
+      "originalLine": "\t\tif (/^gpt-5\\.1-codex(?:-.+)?$/.test(v)) {",
+      "mutatedLine": "\t\tif (/gpt-5\\.1-codex(?:-.+)?$/.test(v)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 49,
+      "endLine": 49,
+      "mutator": "Regex",
+      "original": "/^gpt-5\\.1-codex(?:-.+)?$/",
+      "replacement": "/^gpt-5\\.1-codex(?:-.+)?/",
+      "originalLine": "\t\tif (/^gpt-5\\.1-codex(?:-.+)?$/.test(v)) {",
+      "mutatedLine": "\t\tif (/^gpt-5\\.1-codex(?:-.+)?/.test(v)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 49,
+      "endLine": 49,
+      "mutator": "Regex",
+      "original": "/^gpt-5\\.1-codex(?:-.+)?$/",
+      "replacement": "/^gpt-5\\.1-codex(?:-.+)$/",
+      "originalLine": "\t\tif (/^gpt-5\\.1-codex(?:-.+)?$/.test(v)) {",
+      "mutatedLine": "\t\tif (/^gpt-5\\.1-codex(?:-.+)$/.test(v)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 96,
+      "endLine": 106,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\tprovider: \"openai\",\n\tid: \"gpt-5.1-thinking\",\n\tcapabilities:\n\t\tCapability.ImageFileInput |\n\t\tCapability.TextGeneration |\n\t\tCapability.OptionalSearchGrounding |\n\t\tCapability.Reasoning,\n\ttier: Tier.enum.pro,\n\tconfigurations: defaultConfigurations,\n}",
+      "replacement": "{}",
+      "originalLine": "const gpt51Thinking: OpenAILanguageModel = {",
+      "mutatedLine": "const gpt51Thinking: OpenAILanguageModel = {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 97,
+      "endLine": 97,
+      "mutator": "StringLiteral",
+      "original": "\"openai\"",
+      "replacement": "\"\"",
+      "originalLine": "\tprovider: \"openai\",",
+      "mutatedLine": "\tprovider: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 98,
+      "endLine": 98,
+      "mutator": "StringLiteral",
+      "original": "\"gpt-5.1-thinking\"",
+      "replacement": "\"\"",
+      "originalLine": "\tid: \"gpt-5.1-thinking\",",
+      "mutatedLine": "\tid: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 108,
+      "endLine": 118,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\tprovider: \"openai\",\n\tid: \"gpt-5.1-codex\",\n\tcapabilities:\n\t\tCapability.ImageFileInput |\n\t\tCapability.TextGeneration |\n\t\tCapability.OptionalSearchGrounding |\n\t\tCapability.Reasoning,\n\ttier: Tier.enum.pro,\n\tconfigurations: defaultConfigurations,\n}",
+      "replacement": "{}",
+      "originalLine": "const gpt51codex: OpenAILanguageModel = {",
+      "mutatedLine": "const gpt51codex: OpenAILanguageModel = {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 109,
+      "endLine": 109,
+      "mutator": "StringLiteral",
+      "original": "\"openai\"",
+      "replacement": "\"\"",
+      "originalLine": "\tprovider: \"openai\",",
+      "mutatedLine": "\tprovider: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 110,
+      "endLine": 110,
+      "mutator": "StringLiteral",
+      "original": "\"gpt-5.1-codex\"",
+      "replacement": "\"\"",
+      "originalLine": "\tid: \"gpt-5.1-codex\",",
+      "mutatedLine": "\tid: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/language-model/src/openai.ts",
+      "line": 167,
+      "endLine": 174,
+      "mutator": "ArrayDeclaration",
+      "original": "[\n\tgpt51Thinking,\n\tgpt51codex,\n\tgpt5,\n\tgpt5codex,\n\tgpt5mini,\n\tgpt5nano,\n]",
+      "replacement": "[]",
+      "originalLine": "export const models = [",
+      "mutatedLine": "export const models = []",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:57:39.512Z",
+  "logicLines": 12,
+  "changedSourceFiles": [
+    "packages/language-model/src/costs/model-prices.ts",
+    "packages/language-model/src/openai.ts",
+    "packages/node-registry/src/node-conversion.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": []
+}

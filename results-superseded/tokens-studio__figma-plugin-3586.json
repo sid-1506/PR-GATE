@@ -1,0 +1,65 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3586,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3586",
+  "head": "9338e6792a6952f3aad3cd77ad786cbc77f0c347",
+  "base": "f40af01602da28dd74036fdaaf57447db1446761",
+  "mergeBase": "f40af01602da28dd74036fdaaf57447db1446761",
+  "status": "skipped",
+  "timings": {
+    "installMs": 44540,
+    "testMs": 64793,
+    "mutationMs": null,
+    "totalMs": 110807
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/InspectorResolvedToken.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+        "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+        "packages/tokens-studio-for-figma/src/utils/color/getReferenceTokensFromGradient.ts",
+        "packages/tokens-studio-for-figma/src/utils/isColorApproximatelyEqual.ts",
+        "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1471,
+        "passed": 1466,
+        "failed": 5,
+        "exitCode": 1
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:09:58.585Z",
+  "logicLines": 6,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/InspectorResolvedToken.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+    "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+    "packages/tokens-studio-for-figma/src/utils/color/getReferenceTokensFromGradient.ts",
+    "packages/tokens-studio-for-figma/src/utils/isColorApproximatelyEqual.ts",
+    "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1471; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+  }
+}

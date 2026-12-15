@@ -1,0 +1,60 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3077,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/3077",
+  "head": "918dbfcee29df77e8c7c784c138d0f8296d7eb7c",
+  "base": "01e894d4b33e95e6e4f6df14d3dbcd3f6cebf83f",
+  "mergeBase": "01e894d4b33e95e6e4f6df14d3dbcd3f6cebf83f",
+  "status": "skipped",
+  "timings": {
+    "installMs": 15221,
+    "buildMs": 8726,
+    "testMs": 7589,
+    "mutationMs": null,
+    "totalMs": 32214
+  },
+  "packages": [
+    {
+      "dir": "frontend/internal-packages/agent",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "frontend/internal-packages/agent/src/createGraph.ts",
+        "frontend/internal-packages/agent/src/qa-agent/createQaAgentGraph.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 141,
+        "passed": 139,
+        "failed": 1,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:58:11.727Z",
+  "logicLines": 23,
+  "changedSourceFiles": [
+    "frontend/internal-packages/agent/src/createGraph.ts",
+    "frontend/internal-packages/agent/src/qa-agent/createQaAgentGraph.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "frontend/internal-packages/agent: exit 1, 1 failed of 141; failing files: src/db-agent/tools/schemaDesignTool.test.ts"
+  }
+}

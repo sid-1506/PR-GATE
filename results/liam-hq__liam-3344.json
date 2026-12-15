@@ -1,0 +1,35 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3344,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/3344",
+  "head": "cb48bc0b39b1f03f2ab1c7ebfc5e81aa32d5cfa2",
+  "base": "4ccc7cc1d81dbc308ede7a04db289209eb57bad0",
+  "mergeBase": "4ccc7cc1d81dbc308ede7a04db289209eb57bad0",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 521
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:58:12.638Z",
+  "logicLines": 0,
+  "changedSourceFiles": [],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "0 logic line(s) in 0 changed source file(s)"
+  }
+}

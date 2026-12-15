@@ -1,0 +1,100 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 2393,
+  "agent": "Cursor",
+  "url": "https://github.com/giselles-ai/giselle/pull/2393",
+  "head": "d51a4677d46c5aa147bc709b7c5aceea83338afe",
+  "base": "26a011732c6b76afc45b95cb19b9b070cd6cb621",
+  "mergeBase": "26a011732c6b76afc45b95cb19b9b070cd6cb621",
+  "status": "skipped",
+  "timings": {
+    "installMs": 10527,
+    "buildMs": 48694,
+    "testMs": 3532,
+    "mutationMs": 2636,
+    "totalMs": 68095
+  },
+  "packages": [
+    {
+      "dir": "internal-packages/workflow-designer-ui",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "internal-packages/workflow-designer-ui/src/editor/tool/toolbar/toolbar.tsx"
+      ],
+      "mutateRanges": [
+        "src/editor/tool/toolbar/toolbar.tsx:167-171"
+      ],
+      "tests": {
+        "total": 142,
+        "passed": 142,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    },
+    {
+      "dir": "packages/language-model",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "packages/language-model/src/anthropic.ts",
+        "packages/language-model/src/costs/model-prices.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 48,
+        "passed": 48,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    },
+    {
+      "dir": "packages/node-registry",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "packages/node-registry/src/__fixtures__/node-conversion/nodes.ts",
+        "packages/node-registry/src/node-conversion.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 23,
+        "passed": 23,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:57:09.159Z",
+  "logicLines": 14,
+  "changedSourceFiles": [
+    "internal-packages/workflow-designer-ui/src/editor/tool/toolbar/toolbar.tsx",
+    "packages/language-model/src/anthropic.ts",
+    "packages/language-model/src/costs/model-prices.ts",
+    "packages/node-registry/src/__fixtures__/node-conversion/nodes.ts",
+    "packages/node-registry/src/node-conversion.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "stryker-failed",
+    "detail": "internal-packages/workflow-designer-ui: Stryker exit 1: No tests were executed. Stryker will exit prematurely. Please check your configuration."
+  }
+}

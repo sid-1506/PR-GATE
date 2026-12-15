@@ -1,0 +1,50 @@
+{
+  "rule": "docs/phase3-selection.md",
+  "attempts": [
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3724,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3724",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 10 failed of 1524 (see .work/logs)"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "better-auth/better-auth",
+      "pr": 7579,
+      "url": "https://github.com/better-auth/better-auth/pull/7579",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "2 logic line(s) in 1 changed source file(s)"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3537,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3537",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 9 failed of 1404 (see .work/logs)"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3696,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3696",
+      "outcome": "skipped",
+      "reason": "tests-fail-on-head",
+      "detail": "packages/tokens-studio-for-figma: exit 1, 9 failed of 1522 (see .work/logs)"
+    },
+    {
+      "agent": "Copilot",
+      "repo": "tokens-studio/figma-plugin",
+      "pr": 3685,
+      "url": "https://github.com/tokens-studio/figma-plugin/pull/3685",
+      "outcome": "skipped",
+      "reason": "no-logic-lines",
+      "detail": "1 logic line(s) in 1 changed source file(s)"
+    }
+  ]
+}

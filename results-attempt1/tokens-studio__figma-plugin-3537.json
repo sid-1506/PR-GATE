@@ -1,0 +1,67 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3537,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3537",
+  "head": "a79c1d73770d0d44cbc01ce9c25fb5db34bb0aa4",
+  "base": "4ada03ddd8bd94880879622c2157c87f79537545",
+  "mergeBase": "4ada03ddd8bd94880879622c2157c87f79537545",
+  "status": "skipped",
+  "timings": {
+    "installMs": 37364,
+    "testMs": 64802,
+    "mutationMs": null,
+    "totalMs": 103743
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/FigmaVariableForm.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+        "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+        "packages/tokens-studio-for-figma/src/types/index.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1404,
+        "passed": 1395,
+        "failed": 9,
+        "exitCode": 1
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T18:58:10.104Z",
+  "logicLines": 49,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/FigmaVariableForm.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+    "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+    "packages/tokens-studio-for-figma/src/types/index.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/tokens-studio-for-figma: exit 1, 9 failed of 1404 (see .work/logs)"
+  }
+}

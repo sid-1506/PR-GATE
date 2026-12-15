@@ -1,0 +1,76 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3649,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/3649",
+  "head": "21ea8a4c0febee9f2c0b2ca624119b96a4d304a7",
+  "base": "31b37f92886cb8d2eb6240bc8732c1758cc2a869",
+  "mergeBase": "8fcc5592d737e69637e377552509ff5b287c4bd9",
+  "status": "ran",
+  "timings": {
+    "installMs": 28423,
+    "buildMs": 2713,
+    "testMs": 1386,
+    "mutationMs": 16126,
+    "totalMs": 52819
+  },
+  "packages": [
+    {
+      "dir": "frontend/internal-packages/db",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "frontend/internal-packages/db/src/utils/retry.ts"
+      ],
+      "mutateRanges": [
+        "src/utils/retry.ts:33-40"
+      ],
+      "tests": {
+        "total": 18,
+        "passed": 18,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 8,
+        "killed": 8,
+        "survived": 0,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 100
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 8,
+    "killed": 8,
+    "survived": 0,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 100
+  },
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:59:44.716Z",
+  "logicLines": 8,
+  "changedSourceFiles": [
+    "frontend/internal-packages/db/src/utils/retry.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": []
+}

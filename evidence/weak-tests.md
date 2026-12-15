@@ -12,7 +12,7 @@ Most new tests in this sample are fine by these rules. Findings 1 and 2 are soli
 
 ---
 
-## 1. A merged Codex PR switched off 12 existing tests (`skipped-test`)
+## 1. Side finding: 12 existing tests stop running in a merged PR (`skipped-test`)
 
 - **PR:** https://github.com/giselles-ai/giselle/pull/952 (Codex, **merged**), "Add pull request diff retrieval"
 - **File / line:** `packages/giselle-engine/src/core/github/trigger-utils.test.ts` line 216 (permalink: https://github.com/giselles-ai/giselle/blob/ea4e3441f0eeb149ddf2175ab3d873fe7f42302e/packages/giselle-engine/src/core/github/trigger-utils.test.ts#L216)
@@ -43,7 +43,7 @@ At the PR head, lines 215-224:
 The `prCases` array has 3 entries and the `test.each` table has 4 rows, so **3 x 4 = 12 test cases that were enabled before this PR no longer run**.
 No later commit in the PR turns them back on (`describe.skip` is still there at the head).
 
-> **In plain words:** the agent changed `resolveTrigger` to async and then put `.skip` on the three pull-request suites instead of updating them, so those 12 cases stop running and the suite can't go red because of them.
+> **In plain words:** in this diff, `resolveTrigger` becomes async and the three pull-request suites change from `describe` to `describe.skip`. Those 12 cases ran at base and do not run at head, so they can't fail any more. The diff does not say why.
 
 *What this is not:* the PR does not say why they were skipped, and I did not run the tests to see how they fail without the skip. The claim is only that they ran at base and do not run at head.
 

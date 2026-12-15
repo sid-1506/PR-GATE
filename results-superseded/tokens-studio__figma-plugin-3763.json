@@ -1,0 +1,70 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3763,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3763",
+  "head": "a8aaecd1e952cc37c6547d39f030eaf25c624387",
+  "base": "b3433f6a16073cfc236a1f67a00a105079e5fdf6",
+  "mergeBase": "b3433f6a16073cfc236a1f67a00a105079e5fdf6",
+  "status": "skipped",
+  "timings": {
+    "installMs": 36098,
+    "buildMs": 0,
+    "testMs": 46339,
+    "mutationMs": null,
+    "totalMs": 82983
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/store/remoteTokens.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/setBooleanValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setColorValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setNumberValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setStringValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/updateStyles.ts",
+        "packages/tokens-studio-for-figma/src/utils/autoSelectThemes.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1544,
+        "passed": 1539,
+        "failed": 5,
+        "exitCode": 1
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:23:01.177Z",
+  "logicLines": 11,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/store/remoteTokens.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/setBooleanValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setColorValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setNumberValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setStringValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/updateStyles.ts",
+    "packages/tokens-studio-for-figma/src/utils/autoSelectThemes.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1544; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+  }
+}

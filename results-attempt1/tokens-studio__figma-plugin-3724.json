@@ -1,0 +1,65 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3724,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3724",
+  "head": "a677bb9ec8467c53b4c188a61990868cc3f055cf",
+  "base": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
+  "mergeBase": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
+  "status": "skipped",
+  "timings": {
+    "installMs": 184550,
+    "testMs": 173664,
+    "mutationMs": null,
+    "totalMs": 361009
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+        "packages/tokens-studio-for-figma/src/app/store/models/settings.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/asyncMessageHandlers/setUi.ts",
+        "packages/tokens-studio-for-figma/src/plugin/notifiers.ts",
+        "packages/tokens-studio-for-figma/src/types/messages.tsx",
+        "packages/tokens-studio-for-figma/src/utils/uiSettings.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1524,
+        "passed": 1514,
+        "failed": 10,
+        "exitCode": 1
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T18:56:20.803Z",
+  "logicLines": 11,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+    "packages/tokens-studio-for-figma/src/app/store/models/settings.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/asyncMessageHandlers/setUi.ts",
+    "packages/tokens-studio-for-figma/src/plugin/notifiers.ts",
+    "packages/tokens-studio-for-figma/src/types/messages.tsx",
+    "packages/tokens-studio-for-figma/src/utils/uiSettings.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/tokens-studio-for-figma: exit 1, 10 failed of 1524 (see .work/logs)"
+  }
+}

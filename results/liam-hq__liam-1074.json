@@ -1,0 +1,37 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 1074,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/1074",
+  "head": "d97b35cb7403db7869ca32c3c62a9fea0b25d22a",
+  "base": "451059c55d6e5e361aa38e3b6e94b9a62ab1dbcf",
+  "mergeBase": "451059c55d6e5e361aa38e3b6e94b9a62ab1dbcf",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 388
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:58:12.116Z",
+  "logicLines": 0,
+  "changedSourceFiles": [
+    "frontend/packages/db-structure/src/schema/overrideDbStructure.ts"
+  ],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "0 logic line(s) in 1 changed source file(s)"
+  }
+}

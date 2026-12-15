@@ -1,0 +1,303 @@
+{
+  "note": "Hand classification of every survivor and no-coverage mutant in the 5 Phase 3 PRs. Categories are a human reading of the code, not Stryker output. See evidence/survivors.md.",
+  "mutants": [
+    {
+      "pr": "better-auth/better-auth#7430",
+      "file": "packages/i18n/src/index.ts",
+      "line": 82,
+      "mutator": "ConditionalExpression",
+      "status": "Survived",
+      "replacement": "false",
+      "category": "equivalent",
+      "why": "The `...options` spread at line 96 overwrites the computed defaultLocale whenever the caller passes one, so this change has no observable effect."
+    },
+    {
+      "pr": "better-auth/better-auth#7430",
+      "file": "packages/i18n/src/index.ts",
+      "line": 82,
+      "mutator": "LogicalOperator",
+      "status": "Survived",
+      "replacement": "options.defaultLocale || availableLocales.includes(options.defaultLocale)",
+      "category": "equivalent",
+      "why": "The `...options` spread at line 96 overwrites the computed defaultLocale whenever the caller passes one, so this change has no observable effect."
+    },
+    {
+      "pr": "better-auth/better-auth#7430",
+      "file": "packages/i18n/src/index.ts",
+      "line": 84,
+      "mutator": "BlockStatement",
+      "status": "Survived",
+      "replacement": "{}",
+      "category": "equivalent",
+      "why": "The `...options` spread at line 96 overwrites the computed defaultLocale whenever the caller passes one, so this change has no observable effect."
+    },
+    {
+      "pr": "better-auth/better-auth#7430",
+      "file": "packages/i18n/src/index.ts",
+      "line": 86,
+      "mutator": "BlockStatement",
+      "status": "Survived",
+      "replacement": "{}",
+      "category": "real-logic",
+      "why": "Test's expected 'en' text equals better-auth's built-in message, so an unset default locale goes unnoticed. Confirmed non-equivalent with a check test."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 25,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "near-equivalent",
+      "why": "Removing the id from z.enum is undone by .catch(), which maps it back; only parse(\"\") differs."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 39,
+      "mutator": "ConditionalExpression",
+      "status": "Survived",
+      "replacement": "false",
+      "category": "real-logic",
+      "why": "No test parses a dated gemini-2.5-flash-lite-preview-* id; the new fallback branch is never exercised. Confirmed non-equivalent with a check test."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 39,
+      "mutator": "MethodExpression",
+      "status": "Survived",
+      "replacement": "ctx.value.endsWith(\"gemini-2.5-flash-lite-preview-\")",
+      "category": "real-logic",
+      "why": "No test parses a dated gemini-2.5-flash-lite-preview-* id; the new fallback branch is never exercised. Confirmed non-equivalent with a check test."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 76,
+      "mutator": "ObjectLiteral",
+      "status": "Survived",
+      "replacement": "{}",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 77,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 78,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 39,
+      "mutator": "BlockStatement",
+      "status": "NoCoverage",
+      "replacement": "{}",
+      "category": "no-coverage",
+      "why": "No test sends a dated flash-lite-preview id, so this return never runs."
+    },
+    {
+      "pr": "giselles-ai/giselle#1162",
+      "file": "packages/language-model/src/google.ts",
+      "line": 40,
+      "mutator": "StringLiteral",
+      "status": "NoCoverage",
+      "replacement": "\"\"",
+      "category": "no-coverage",
+      "why": "No test sends a dated flash-lite-preview id, so this return never runs."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 32,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "near-equivalent",
+      "why": "Removing the id from z.enum is undone by .catch(), which maps it back; only parse(\"\") differs."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 33,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "near-equivalent",
+      "why": "Removing the id from z.enum is undone by .catch(), which maps it back; only parse(\"\") differs."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 35,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "near-equivalent",
+      "why": "Removing the id from z.enum is undone by .catch(), which maps it back; only parse(\"\") differs."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 37,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "near-equivalent",
+      "why": "Removing the id from z.enum is undone by .catch(), which maps it back; only parse(\"\") differs."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 45,
+      "mutator": "Regex",
+      "status": "Survived",
+      "replacement": "/gpt-5\\.1-thinking(?:-.+)?$/",
+      "category": "real-edge",
+      "why": "Only differs for unusual ids (a prefix before 'gpt-' or extra characters after the name)."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 45,
+      "mutator": "Regex",
+      "status": "Survived",
+      "replacement": "/^gpt-5\\.1-thinking(?:-.+)?/",
+      "category": "real-edge",
+      "why": "Only differs for unusual ids (a prefix before 'gpt-' or extra characters after the name)."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 45,
+      "mutator": "Regex",
+      "status": "Survived",
+      "replacement": "/^gpt-5\\.1-thinking(?:-.+)$/",
+      "category": "equivalent",
+      "why": "The exact id is accepted by z.enum before .catch() runs, so making the suffix required changes nothing."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 49,
+      "mutator": "Regex",
+      "status": "Survived",
+      "replacement": "/gpt-5\\.1-codex(?:-.+)?$/",
+      "category": "real-edge",
+      "why": "Only differs for unusual ids (a prefix before 'gpt-' or extra characters after the name)."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 49,
+      "mutator": "Regex",
+      "status": "Survived",
+      "replacement": "/^gpt-5\\.1-codex(?:-.+)?/",
+      "category": "real-edge",
+      "why": "Only differs for unusual ids (a prefix before 'gpt-' or extra characters after the name)."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 49,
+      "mutator": "Regex",
+      "status": "Survived",
+      "replacement": "/^gpt-5\\.1-codex(?:-.+)$/",
+      "category": "equivalent",
+      "why": "The exact id is accepted by z.enum before .catch() runs, so making the suffix required changes nothing."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 96,
+      "mutator": "ObjectLiteral",
+      "status": "Survived",
+      "replacement": "{}",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 97,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 98,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 108,
+      "mutator": "ObjectLiteral",
+      "status": "Survived",
+      "replacement": "{}",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 109,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 110,
+      "mutator": "StringLiteral",
+      "status": "Survived",
+      "replacement": "\"\"",
+      "category": "real-data",
+      "why": "Model definition that no test reads."
+    },
+    {
+      "pr": "giselles-ai/giselle#2391",
+      "file": "packages/language-model/src/openai.ts",
+      "line": 167,
+      "mutator": "ArrayDeclaration",
+      "status": "Survived",
+      "replacement": "[]",
+      "category": "real-data",
+      "why": "No test reads `models`; the whole list can be emptied. Confirmed non-equivalent with a check test."
+    }
+  ],
+  "counts": {
+    "equivalent": 5,
+    "real-logic": 3,
+    "near-equivalent": 5,
+    "real-data": 10,
+    "no-coverage": 2,
+    "real-edge": 4
+  }
+}

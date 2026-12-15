@@ -1,0 +1,38 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 970,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/giselles-ai/giselle/pull/970",
+  "head": "7dbb323e28de95ae9cdab5814d7a4ad0c7086d17",
+  "base": "d7969d4a47760614fd63b777b7ef0396ca0770fa",
+  "mergeBase": "d7969d4a47760614fd63b777b7ef0396ca0770fa",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 408
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:55:55.899Z",
+  "logicLines": 0,
+  "changedSourceFiles": [
+    "packages/web-search/src/index.ts",
+    "packages/web-search/src/web-search.ts"
+  ],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "0 logic line(s) in 2 changed source file(s)"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3824,
+  "agent": "Cursor",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3824",
+  "head": "991d824ebf2629b8e5ebe866fbe922841feca3d1",
+  "base": "7c76e0674f3ff9cb38e2531965e4b1c71860cd7c",
+  "mergeBase": "7c76e0674f3ff9cb38e2531965e4b1c71860cd7c",
+  "status": "skipped",
+  "timings": {
+    "installMs": 33384,
+    "buildMs": 46765,
+    "testMs": 44900,
+    "mutationMs": null,
+    "totalMs": 126403
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/DirtyStateBadgeWrapper.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/Footer.tsx"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1561,
+        "passed": 1556,
+        "failed": 5,
+        "exitCode": 1
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T19:45:08.314Z",
+  "logicLines": 4,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/DirtyStateBadgeWrapper.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/Footer.tsx"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1561; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+  }
+}
