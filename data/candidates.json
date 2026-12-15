@@ -1,0 +1,1928 @@
+[
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3724,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3724",
+    "title": "Fix Generic Versioned Storage security dialog persistence",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3724/head",
+    "base_sha": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
+    "head_sha": "a677bb9ec8467c53b4c188a61990868cc3f055cf",
+    "base_ref": "akshay/generic-versioned-storage",
+    "github_additions": 20,
+    "github_deletions": 9,
+    "github_changed_files": 8,
+    "dataset_changed_lines_upper_bound": 41,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+      "packages/tokens-studio-for-figma/src/app/store/models/settings.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/asyncMessageHandlers/setUi.ts",
+      "packages/tokens-studio-for-figma/src/plugin/notifiers.ts",
+      "packages/tokens-studio-for-figma/src/types/messages.tsx",
+      "packages/tokens-studio-for-figma/src/utils/uiSettings.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/app/components/Initiator.test.tsx",
+      "packages/tokens-studio-for-figma/src/utils/__tests__/uiSettings.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "dca50aeaf1ce6e75c1321eeffb4857167ef76e9f",
+      "3a57608d9abb5bf1c7967c0adc445c7e4828e7fd",
+      "f7c40d5e2454a3d6861dde1a490aa6a0002809e0",
+      "e5879518006415e11e9866d73c5ff0a524ed3e2c",
+      "a677bb9ec8467c53b4c188a61990868cc3f055cf",
+      "33407fe56c879ea5aa6985421e660c5c0103fd3e"
+    ],
+    "aidev_pr_id": 3711048475
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 7579,
+    "agent": "Copilot",
+    "url": "https://github.com/better-auth/better-auth/pull/7579",
+    "title": "test(telemetry): add coverage for undefined BETTER_AUTH_TELEMETRY_ENDPOINT",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/7579/head",
+    "base_sha": "572c158621e213f27ed6b13872285396e38644f5",
+    "head_sha": "393824d932cf096a6184fcf7c1e5c0737267340a",
+    "base_ref": "himself65/2026/01/23/move-telemetry",
+    "github_additions": 32,
+    "github_deletions": 2,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 42,
+    "source_files": [
+      "packages/telemetry/src/index.ts"
+    ],
+    "test_files": [
+      "packages/telemetry/src/telemetry.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "e0707d6c1bb3a55eaf1ed761648f9a1117340203",
+      "e5e4ff0da401d9e02512af16a1b1e72074f69745",
+      "da507749199458f5d48a624f53bebaefd275eea5",
+      "393824d932cf096a6184fcf7c1e5c0737267340a"
+    ],
+    "aidev_pr_id": 3849009388
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3537,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3537",
+    "title": "Add support for variable scopes and code syntax with intelligent filtering",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3537/head",
+    "base_sha": "4ada03ddd8bd94880879622c2157c87f79537545",
+    "head_sha": "a79c1d73770d0d44cbc01ce9c25fb5db34bb0aa4",
+    "base_ref": "add-figma-variable-scopes-and-syntax",
+    "github_additions": 134,
+    "github_deletions": 53,
+    "github_changed_files": 11,
+    "dataset_changed_lines_upper_bound": 187,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/FigmaVariableForm.tsx",
+      "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+      "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+      "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+      "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+      "packages/tokens-studio-for-figma/src/types/index.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/app/components/__tests__/StartScreen.errorHandling.test.tsx",
+      "packages/tokens-studio-for-figma/src/app/store/remoteTokens.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/error/categorizeError.test.ts"
+    ],
+    "other_files": [
+      ".changeset/fix-linting-and-scope-filtering.md"
+    ],
+    "dataset_commit_shas": [
+      "5a8b72d898f7ac0ffb6cbdb75b8fb910e200d467",
+      "a79c1d73770d0d44cbc01ce9c25fb5db34bb0aa4"
+    ],
+    "aidev_pr_id": 3368914010
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 7430,
+    "agent": "Copilot",
+    "url": "https://github.com/better-auth/better-auth/pull/7430",
+    "title": "fix(i18n): validate defaultLocale exists in translations",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/7430/head",
+    "base_sha": "441ae8968bd59e630e69c7ac2c2aacf360327ba4",
+    "head_sha": "44ab13705bf3903c1a9586545521d5817fa974c6",
+    "base_ref": "himself65/2026/01/16/i18n",
+    "github_additions": 128,
+    "github_deletions": 3,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 135,
+    "source_files": [
+      "packages/i18n/src/index.ts"
+    ],
+    "test_files": [
+      "packages/i18n/src/i18n.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "f2a0b48812cb2c6910cfdd07a8963c085c20967c",
+      "33b1e2bb835aa79c021979d94a517904ad1b3f70",
+      "44ab13705bf3903c1a9586545521d5817fa974c6"
+    ],
+    "aidev_pr_id": 3824020967
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3696,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3696",
+    "title": "Add vertical trim (leadingTrim) support for boolean tokens",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3696/head",
+    "base_sha": "6b921911c39a3ac2ef8512799e3f191af66a0e47",
+    "head_sha": "45f39c7c2343eaa1c0cd42789d56d495d7cbb68b",
+    "base_ref": "main",
+    "github_additions": 260,
+    "github_deletions": 8,
+    "github_changed_files": 8,
+    "dataset_changed_lines_upper_bound": 268,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/hooks/usePropertiesForType.ts",
+      "packages/tokens-studio-for-figma/src/constants/Properties.ts",
+      "packages/tokens-studio-for-figma/src/plugin/applyBooleanTokenValuesOnNode.ts",
+      "packages/tokens-studio-for-figma/src/utils/mapTokensToVariableInfo.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/app/hooks/usePropertiesForType.test.ts",
+      "packages/tokens-studio-for-figma/src/plugin/applyBooleanTokenValuesOnNode.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/__tests__/formatTokensPerTheme.test.ts"
+    ],
+    "other_files": [
+      ".changeset/strange-cows-hug.md"
+    ],
+    "dataset_commit_shas": [
+      "a570daa726852c8045a5f94a9039208e07f1f6f5",
+      "45f39c7c2343eaa1c0cd42789d56d495d7cbb68b",
+      "06dcc3d45d845102e7298c25ce0c97fb44b86696"
+    ],
+    "aidev_pr_id": 3650651075
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3685,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3685",
+    "title": "Fix letterSpacing value 0 being omitted from exported tokens",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3685/head",
+    "base_sha": "c6cb108aad397e0d26950aa6b2960ff6e5912cb6",
+    "head_sha": "504d9e8a8dbcac73e3c3d4180aa6e30971b09c6b",
+    "base_ref": "main",
+    "github_additions": 35,
+    "github_deletions": 1,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 196,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/plugin/figmaTransforms/letterSpacing.ts",
+      "packages/tokens-studio-for-figma/src/utils/convertTokenToFormat.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/utils/convertTokenToFormat.test.ts"
+    ],
+    "other_files": [
+      ".changeset/shaggy-bulldogs-exercise.md"
+    ],
+    "dataset_commit_shas": [
+      "87e0eb19263dd67ffd7f7d0832614debd450526e",
+      "82b5a8ed5f18083c89862930222c1881c6528a6c",
+      "d3c6379e57dfdc154a54be98a8b6e4e9fdf05097",
+      "5b6869eb0946d84f43c12d70349ff38fb3a1a2e9",
+      "af67b5b4c4718e6856381aeed7675d268f3b966e",
+      "78441cd32cbcd91459df9e54c851f79a6b5d7f16",
+      "504d9e8a8dbcac73e3c3d4180aa6e30971b09c6b"
+    ],
+    "aidev_pr_id": 3626996588
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3586,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3586",
+    "title": "Change typography visual preview from \"aA\" to \"Aa\" in documentation and inspector",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3586/head",
+    "base_sha": "f40af01602da28dd74036fdaaf57447db1446761",
+    "head_sha": "9338e6792a6952f3aad3cd77ad786cbc77f0c347",
+    "base_ref": "main",
+    "github_additions": 123,
+    "github_deletions": 44,
+    "github_changed_files": 11,
+    "dataset_changed_lines_upper_bound": 167,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/InspectorResolvedToken.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+      "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+      "packages/tokens-studio-for-figma/src/utils/color/getReferenceTokensFromGradient.ts",
+      "packages/tokens-studio-for-figma/src/utils/isColorApproximatelyEqual.ts",
+      "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/plugin/figmaTransforms/gradients.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/isColorApproximatelyEqual.test.ts"
+    ],
+    "other_files": [
+      ".changeset/typography-preview-aa-uppercase.md",
+      "yarn.lock"
+    ],
+    "dataset_commit_shas": [
+      "378ab22bd39ba65f08024f1e18dca2c8eb1a3b4a",
+      "9338e6792a6952f3aad3cd77ad786cbc77f0c347",
+      "6cb095917fee02c7c1bbe12497ba76d057eded5b"
+    ],
+    "aidev_pr_id": 3425732963
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3621,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3621",
+    "title": "Fix variable reference collection priority when exporting without theme groups",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3621/head",
+    "base_sha": "a9bffd2dbf0a8e9d83e2fad7a2f9f2483180bff6",
+    "head_sha": "df681e9c77ccf237c8fb7382faa8af7c00b37f1e",
+    "base_ref": "main",
+    "github_additions": 188,
+    "github_deletions": 3,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 211,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/StorageItemForm/TokensStudioForm.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/updateVariablesToReference.ts",
+      "packages/tokens-studio-for-figma/src/storage/utils/handleMissingFileError.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/plugin/updateVariablesToReference.test.ts"
+    ],
+    "other_files": [
+      ".changeset/fix-variable-reference-collection-priority.md",
+      ".changeset/lovely-stingrays-accept.md"
+    ],
+    "dataset_commit_shas": [
+      "aefd08dc3535973e42f83149d33e0b2c7e9b3475",
+      "99791683fb6c4ceb775d6c97a0cdf7234515ff60",
+      "df681e9c77ccf237c8fb7382faa8af7c00b37f1e"
+    ],
+    "aidev_pr_id": 3496009519
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3763,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3763",
+    "title": "Fix failing tests and build: codeSyntax undefined handling with ES2021 compatibility",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3763/head",
+    "base_sha": "b3433f6a16073cfc236a1f67a00a105079e5fdf6",
+    "head_sha": "a8aaecd1e952cc37c6547d39f030eaf25c624387",
+    "base_ref": "add-figma-variable-scopes-and-syntax",
+    "github_additions": 46,
+    "github_deletions": 38,
+    "github_changed_files": 11,
+    "dataset_changed_lines_upper_bound": 104,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/store/remoteTokens.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/setBooleanValuesOnVariable.ts",
+      "packages/tokens-studio-for-figma/src/plugin/setColorValuesOnVariable.ts",
+      "packages/tokens-studio-for-figma/src/plugin/setNumberValuesOnVariable.ts",
+      "packages/tokens-studio-for-figma/src/plugin/setStringValuesOnVariable.ts",
+      "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+      "packages/tokens-studio-for-figma/src/plugin/updateStyles.ts",
+      "packages/tokens-studio-for-figma/src/utils/autoSelectThemes.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/app/components/__tests__/StartScreen.providerSelector.test.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/__tests__/autoSelectThemes.test.ts"
+    ],
+    "other_files": [
+      "packages/tokens-studio-for-figma/jest.config.ts"
+    ],
+    "dataset_commit_shas": [
+      "a8aaecd1e952cc37c6547d39f030eaf25c624387",
+      "64baa30dfafe88ab2a16590abdf1a7b048d3447d",
+      "ac68cc5ba52bff1e84721e2978e6366ade6138a5",
+      "b98dacbd74d9c327652e7551125b227bb2160813",
+      "035784018ccf01c93c86143c052ca426a6e3aa2a",
+      "3ecfa5418d2a6b9bf84f35918ed63521f8df295d"
+    ],
+    "aidev_pr_id": 3855927012
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3533,
+    "agent": "Copilot",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3533",
+    "title": "Add regex pattern support to Living Documentation feature",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3533/head",
+    "base_sha": "4a80edc06fd695740bf8391984b68bbcbcbdcd57",
+    "head_sha": "52dd97cae91f82471975cc6bf841b24e717997a6",
+    "base_ref": "main",
+    "github_additions": 198,
+    "github_deletions": 31,
+    "github_changed_files": 19,
+    "dataset_changed_lines_upper_bound": 257,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+      "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+      "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+      "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/index.ts",
+      "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+      "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+      "packages/tokens-studio-for-figma/src/types/index.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/app/components/__tests__/StartScreen.errorHandling.test.tsx",
+      "packages/tokens-studio-for-figma/src/app/store/remoteTokens.test.ts",
+      "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/__tests__/livingDocumentation.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/error/categorizeError.test.ts"
+    ],
+    "other_files": [
+      ".changeset/regex-support-living-documentation.md",
+      "packages/tokens-studio-for-figma/src/i18n/lang/en/tokens.json",
+      "packages/tokens-studio-for-figma/src/i18n/lang/es/tokens.json",
+      "packages/tokens-studio-for-figma/src/i18n/lang/fr/tokens.json",
+      "packages/tokens-studio-for-figma/src/i18n/lang/hi/tokens.json",
+      "packages/tokens-studio-for-figma/src/i18n/lang/nl/tokens.json",
+      "packages/tokens-studio-for-figma/src/i18n/lang/zh/tokens.json"
+    ],
+    "dataset_commit_shas": [
+      "52dd97cae91f82471975cc6bf841b24e717997a6",
+      "be04d21619aee11a2e4f80a56cc96eb1206bf881",
+      "7d40ef78c62a75020eb806112170167d68e8c029",
+      "1405e506d3f0b92dd7f563b8b847cee15a58e226"
+    ],
+    "aidev_pr_id": 3366360037
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 970,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/giselles-ai/giselle/pull/970",
+    "title": "Refactor web-search API",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/970/head",
+    "base_sha": "d7969d4a47760614fd63b777b7ef0396ca0770fa",
+    "head_sha": "7dbb323e28de95ae9cdab5814d7a4ad0c7086d17",
+    "base_ref": "main",
+    "github_additions": 16,
+    "github_deletions": 16,
+    "github_changed_files": 4,
+    "dataset_changed_lines_upper_bound": 32,
+    "source_files": [
+      "packages/web-search/src/index.ts",
+      "packages/web-search/src/web-search.ts"
+    ],
+    "test_files": [
+      "packages/web-search/src/web-search.test.ts"
+    ],
+    "other_files": [
+      "packages/web-search/README.md"
+    ],
+    "dataset_commit_shas": [
+      "7dbb323e28de95ae9cdab5814d7a4ad0c7086d17"
+    ],
+    "aidev_pr_id": 3095799628
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8424,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/scalar/scalar/pull/8424",
+    "title": "fix(api-client): persist OAuth credentials location",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8424/head",
+    "base_sha": "3eb0e6c70dfb9a3ee4964d016eee4938c0f10726",
+    "head_sha": "59c2a4a9d7df8ad4f5e100c18705d697cfc2cc86",
+    "base_ref": "main",
+    "github_additions": 98,
+    "github_deletions": 6,
+    "github_changed_files": 8,
+    "dataset_changed_lines_upper_bound": 104,
+    "source_files": [
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/extract-security-scheme-secrets.ts",
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/secret-types.ts",
+      "packages/workspace-store/src/schemas/extensions/security/index.ts"
+    ],
+    "test_files": [
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/components/OAuth2.test.ts",
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/extract-security-scheme-secrets.test.ts"
+    ],
+    "other_files": [
+      ".changeset/loud-rivers-camp.md",
+      ".changeset/sixty-dots-raise.md",
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/components/OAuth2.vue"
+    ],
+    "dataset_commit_shas": [
+      "1534a0151ea6b88432c876becb80af1198873e35",
+      "59c2a4a9d7df8ad4f5e100c18705d697cfc2cc86",
+      "f766824430a76894ad5109fe646fca327ad1fe22"
+    ],
+    "aidev_pr_id": 4067773223
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 8112,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/better-auth/better-auth/pull/8112",
+    "title": "fix(core): resolve user/account modelName collisions in adapter mapping and joins",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/8112/head",
+    "base_sha": "9c78e5cb18945077e03697c42a7c35037ab81a86",
+    "head_sha": "fce3f70b97c65deb279fabffa3d3f31b56149a42",
+    "base_ref": "main",
+    "github_additions": 180,
+    "github_deletions": 37,
+    "github_changed_files": 11,
+    "dataset_changed_lines_upper_bound": 217,
+    "source_files": [
+      "packages/core/src/db/adapter/factory.ts",
+      "packages/core/src/db/adapter/get-default-field-name.ts",
+      "packages/core/src/db/adapter/get-default-model-name.ts",
+      "packages/core/src/db/adapter/get-field-name.ts",
+      "packages/core/src/db/adapter/get-model-name.ts",
+      "packages/core/src/db/get-tables.ts"
+    ],
+    "test_files": [
+      "packages/core/src/db/test/factory-join.test.ts",
+      "packages/core/src/db/test/get-default-model-name.test.ts",
+      "packages/core/src/db/test/get-field-name.test.ts",
+      "packages/core/src/db/test/get-model-name.test.ts",
+      "packages/core/src/db/test/get-tables.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "fce3f70b97c65deb279fabffa3d3f31b56149a42"
+    ],
+    "aidev_pr_id": 3978313679
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 1162,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/giselles-ai/giselle/pull/1162",
+    "title": "Add Gemini 2.5 Flash Lite model",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/1162/head",
+    "base_sha": "2ade3f1edacc6004d61ed59fab49167611cc39b0",
+    "head_sha": "a5900d03c65ef290e3115b8f891cbe0f8fa24f4e",
+    "base_ref": "main",
+    "github_additions": 34,
+    "github_deletions": 0,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 38,
+    "source_files": [
+      "packages/language-model/src/costs/model-prices.ts",
+      "packages/language-model/src/google.ts"
+    ],
+    "test_files": [
+      "packages/language-model/src/google.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "278ba3dc21f5de19ad1624cf22ffa84466879d51",
+      "3cf799658c43280d381b08ef80adcdc813d4c120",
+      "a5900d03c65ef290e3115b8f891cbe0f8fa24f4e"
+    ],
+    "aidev_pr_id": 3155219814
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8404,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/scalar/scalar/pull/8404",
+    "title": "fix(snippetz): preserve duplicate query params in code snippets",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8404/head",
+    "base_sha": "073dee77ac49b034739d96180159a6f9a776a976",
+    "head_sha": "9437b83d5553ed80a620037a8e4656c1be41e583",
+    "base_ref": "main",
+    "github_additions": 187,
+    "github_deletions": 17,
+    "github_changed_files": 14,
+    "dataset_changed_lines_upper_bound": 206,
+    "source_files": [
+      "packages/snippetz/src/httpsnippet-lite/targets/r/httr/client.ts",
+      "packages/snippetz/src/libs/http.ts",
+      "packages/snippetz/src/plugins/js/ofetch/ofetch.ts",
+      "packages/snippetz/src/plugins/node/ofetch/ofetch.ts",
+      "packages/snippetz/src/plugins/php/guzzle/guzzle.ts",
+      "packages/snippetz/src/plugins/python/requestsLike.ts",
+      "packages/snippetz/src/utils/convertWithHttpSnippetLite.ts"
+    ],
+    "test_files": [
+      "packages/snippetz/src/libs/http.test.ts",
+      "packages/snippetz/src/plugins/js/ofetch/ofetch.test.ts",
+      "packages/snippetz/src/plugins/node/ofetch/ofetch.test.ts",
+      "packages/snippetz/src/plugins/php/guzzle/guzzle.test.ts",
+      "packages/snippetz/src/plugins/python/requests/requests.test.ts",
+      "packages/snippetz/src/utils/convertWithHttpSnippetLite.test.ts"
+    ],
+    "other_files": [
+      ".changeset/green-plants-tell.md"
+    ],
+    "dataset_commit_shas": [
+      "9437b83d5553ed80a620037a8e4656c1be41e583",
+      "8d25d44b8c4105b3f7cccbb481e675ad4bfac383"
+    ],
+    "aidev_pr_id": 4057821832
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 8115,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/better-auth/better-auth/pull/8115",
+    "title": "fix(core): deterministic model/field resolution for user/account collisions",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/8115/head",
+    "base_sha": "f3f8261ba6fd015b834fd66fc544911405c3ba36",
+    "head_sha": "d3918e023c6b8046e1b2bf804afb9ceb9da194a9",
+    "base_ref": "canary",
+    "github_additions": 155,
+    "github_deletions": 14,
+    "github_changed_files": 6,
+    "dataset_changed_lines_upper_bound": 173,
+    "source_files": [
+      "packages/core/src/db/adapter/factory.ts",
+      "packages/core/src/db/adapter/get-default-field-name.ts",
+      "packages/core/src/db/adapter/get-default-model-name.ts",
+      "packages/core/src/db/adapter/get-field-attributes.ts",
+      "packages/core/src/db/adapter/get-field-name.ts"
+    ],
+    "test_files": [
+      "packages/core/src/db/test/model-resolution-collision.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "ffca3bd79cfa6cc3a750525e830eed296e7fa023",
+      "d3918e023c6b8046e1b2bf804afb9ceb9da194a9"
+    ],
+    "aidev_pr_id": 3979038070
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 952,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/giselles-ai/giselle/pull/952",
+    "title": "Add pull request diff retrieval",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/952/head",
+    "base_sha": "8d8099e3e855342dcda8e9710cc8ad4c75a8cc7b",
+    "head_sha": "ea4e3441f0eeb149ddf2175ab3d873fe7f42302e",
+    "base_ref": "main",
+    "github_additions": 130,
+    "github_deletions": 26,
+    "github_changed_files": 7,
+    "dataset_changed_lines_upper_bound": 216,
+    "source_files": [
+      "internal-packages/workflow-designer-ui/src/header/ui/trigger-input-dialog.tsx",
+      "packages/flow/src/trigger/github.ts",
+      "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "packages/github-tool/src/index.ts",
+      "packages/github-tool/src/pull-requests.ts"
+    ],
+    "test_files": [
+      "packages/giselle-engine/src/core/github/trigger-utils.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "4d79e52fb5dca4ed9707af7c5fb0fa190275edbd",
+      "4cf17803436271e71ed34f5d1d78f133b4e46e54",
+      "ea4e3441f0eeb149ddf2175ab3d873fe7f42302e",
+      "95e347fabe156c9f02e9991c162191b94b7c3eb9",
+      "0bbb7db5cf46aac1add511f1811f6f2cbf2b3fa3",
+      "8baf17c7d1cf702741f428373fe0ff41b91fad37"
+    ],
+    "aidev_pr_id": 3089911580
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8470,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/scalar/scalar/pull/8470",
+    "title": "fix(api-client): skip content type without request body",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8470/head",
+    "base_sha": "8de3bbd242f9436b69a41e5d86151b2a2bd12787",
+    "head_sha": "7b27d8b11b542cf1d334d964948d0048508fef2a",
+    "base_ref": "main",
+    "github_additions": 40,
+    "github_deletions": 16,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 56,
+    "source_files": [
+      "packages/api-client/src/v2/blocks/request-block/helpers/get-default-headers.ts"
+    ],
+    "test_files": [
+      "packages/api-client/src/v2/blocks/request-block/helpers/get-default-headers.test.ts"
+    ],
+    "other_files": [
+      ".changeset/orange-bulldogs-juggle.md"
+    ],
+    "dataset_commit_shas": [
+      "7b27d8b11b542cf1d334d964948d0048508fef2a"
+    ],
+    "aidev_pr_id": 4085881523
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 8110,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/better-auth/better-auth/pull/8110",
+    "title": "fix(core): avoid user modelName collision with account model",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/8110/head",
+    "base_sha": "f2124a8f4888774b096e26ad9f026f38c954204c",
+    "head_sha": "4ffb14d313b4e5b89faff860b42451122c69b32b",
+    "base_ref": "canary",
+    "github_additions": 50,
+    "github_deletions": 9,
+    "github_changed_files": 4,
+    "dataset_changed_lines_upper_bound": 59,
+    "source_files": [
+      "packages/core/src/db/adapter/get-default-model-name.ts",
+      "packages/core/src/db/get-tables.ts"
+    ],
+    "test_files": [
+      "packages/core/src/db/test/get-default-model-name.test.ts",
+      "packages/core/src/db/test/get-tables.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "a3efe64fe41ee2c76c15047395860ff565ed52df",
+      "4ffb14d313b4e5b89faff860b42451122c69b32b",
+      "76595e357196cbde5ba4bdbae14508cd3ef16d68"
+    ],
+    "aidev_pr_id": 3977791942
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 1240,
+    "agent": "OpenAI_Codex",
+    "url": "https://github.com/giselles-ai/giselle/pull/1240",
+    "title": "Add Node-based vault driver",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/1240/head",
+    "base_sha": "8ed08d47ba0059bb608eeb752420c53413baaf8f",
+    "head_sha": "fea0ef14eea7fc2caca692a9ba2611cfded9d3ed",
+    "base_ref": "main",
+    "github_additions": 84,
+    "github_deletions": 6,
+    "github_changed_files": 7,
+    "dataset_changed_lines_upper_bound": 100,
+    "source_files": [
+      "apps/playground/app/workspaces/[workspaceId]/layout.tsx",
+      "apps/playground/giselle-engine.ts",
+      "apps/playground/lib/vault-driver.ts",
+      "packages/giselle-engine/src/core/secrets/add-secret.ts",
+      "packages/giselle-engine/src/core/secrets/decrypt-secret.ts",
+      "packages/giselle-engine/src/core/types.ts"
+    ],
+    "test_files": [
+      "packages/giselle-engine/src/next/next-giselle-engine.test.ts"
+    ],
+    "other_files": [
+      "apps/playground/turbo.json"
+    ],
+    "dataset_commit_shas": [
+      "6030dcde182af20ad8ee233df14c9adc3fd15d15",
+      "b9d9dc65a43d97c494fbe55165c264641c0af362",
+      "d4ff601fa884cf948e8c89c26d48e735f1d963d5",
+      "fea0ef14eea7fc2caca692a9ba2611cfded9d3ed",
+      "1c34e036dbdc5e36b7741f6944b95aeddd69b6e4",
+      "daf902c31e33224555ec7d46e4263c416e82c3b5"
+    ],
+    "aidev_pr_id": 3177623179
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 7441,
+    "agent": "Cursor",
+    "url": "https://github.com/better-auth/better-auth/pull/7441",
+    "title": "feat(admin): make password field optional on create user",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/7441/head",
+    "base_sha": "0e04e279697bf807a1116b30e07c8e78a63f012b",
+    "head_sha": "e0a6f338069be2bb70644172bf821081f517c483",
+    "base_ref": "canary",
+    "github_additions": 49,
+    "github_deletions": 10,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 59,
+    "source_files": [
+      "packages/better-auth/src/plugins/admin/routes.ts"
+    ],
+    "test_files": [
+      "packages/better-auth/src/plugins/admin/admin.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "e0a6f338069be2bb70644172bf821081f517c483"
+    ],
+    "aidev_pr_id": 3825678247
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8474,
+    "agent": "Cursor",
+    "url": "https://github.com/scalar/scalar/pull/8474",
+    "title": "feat(hono): add SSR middleware helper playground route",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8474/head",
+    "base_sha": "a20c691df63f7a376cef0337cfabfa5b285ea3b0",
+    "head_sha": "73a205b462138842417d8bb198a7d027d38b6ecf",
+    "base_ref": "feat/ssr",
+    "github_additions": 157,
+    "github_deletions": 58,
+    "github_changed_files": 6,
+    "dataset_changed_lines_upper_bound": 215,
+    "source_files": [
+      "integrations/hono/playground/index.ts",
+      "integrations/hono/src/index.ts",
+      "integrations/hono/src/scalar.ts"
+    ],
+    "test_files": [
+      "integrations/hono/src/scalar.test.ts"
+    ],
+    "other_files": [
+      "integrations/hono/package.json",
+      "pnpm-lock.yaml"
+    ],
+    "dataset_commit_shas": [
+      "73a205b462138842417d8bb198a7d027d38b6ecf"
+    ],
+    "aidev_pr_id": 4088368107
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 2393,
+    "agent": "Cursor",
+    "url": "https://github.com/giselles-ai/giselle/pull/2393",
+    "title": "Backport anthropic models",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/2393/head",
+    "base_sha": "26a011732c6b76afc45b95cb19b9b070cd6cb621",
+    "head_sha": "d51a4677d46c5aa147bc709b7c5aceea83338afe",
+    "base_ref": "main",
+    "github_additions": 135,
+    "github_deletions": 4,
+    "github_changed_files": 7,
+    "dataset_changed_lines_upper_bound": 141,
+    "source_files": [
+      "internal-packages/workflow-designer-ui/src/editor/tool/toolbar/toolbar.tsx",
+      "packages/language-model/src/anthropic.ts",
+      "packages/language-model/src/costs/model-prices.ts",
+      "packages/node-registry/src/__fixtures__/node-conversion/nodes.ts",
+      "packages/node-registry/src/node-conversion.ts"
+    ],
+    "test_files": [
+      "packages/language-model/src/anthropic.test.ts",
+      "packages/node-registry/src/node-conversion.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "d51a4677d46c5aa147bc709b7c5aceea83338afe",
+      "05ea76dc12e680abade03043ec765894385c3cd8"
+    ],
+    "aidev_pr_id": 3706416048
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3808,
+    "agent": "Cursor",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3808",
+    "title": "Fix auto-layout hug mode regression when removing sizing tokens",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3808/head",
+    "base_sha": "554c2b3f48f3be293c36714bf1f548a0ca995d1d",
+    "head_sha": "836b1281c9de05dff2029610f683ae6f773d43fd",
+    "base_ref": "main",
+    "github_additions": 130,
+    "github_deletions": 6,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 136,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "836b1281c9de05dff2029610f683ae6f773d43fd"
+    ],
+    "aidev_pr_id": 4080901694
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 7556,
+    "agent": "Cursor",
+    "url": "https://github.com/better-auth/better-auth/pull/7556",
+    "title": "fix: centralize cookie parsing and handle Expires dates correctly",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/7556/head",
+    "base_sha": "87777cdcd0d9a4405ce668130eeeba6ea4566cf9",
+    "head_sha": "d3ede1f24fa668eec5a818c44bb65a0f6ef6fb8a",
+    "base_ref": "canary",
+    "github_additions": 68,
+    "github_deletions": 81,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 229,
+    "source_files": [
+      "packages/better-auth/src/cookies/cookie-utils.ts",
+      "packages/expo/src/client.ts"
+    ],
+    "test_files": [
+      "packages/better-auth/src/cookies/cookies.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "b5bf6efd51c843932fdce6847bb1d346b285b4a3",
+      "1c99270d2adb21bfe9af95b8fd22f82056cba310",
+      "04bf6854a397c97e4ef0dbf340f493fa66ca51fc",
+      "7091cc5f487b549dbbb559f3e46929393146821b",
+      "03c1f1cea7018d178c4b967d9595ac824f5149e9",
+      "239134213d03a9bc932879e4976b19e070161f73",
+      "421de20c629ba98408f9baf1a440e943ff3aeb02",
+      "d3ede1f24fa668eec5a818c44bb65a0f6ef6fb8a"
+    ],
+    "aidev_pr_id": 3843815920
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8623,
+    "agent": "Cursor",
+    "url": "https://github.com/scalar/scalar/pull/8623",
+    "title": "fix: config serialization invalid JS",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8623/head",
+    "base_sha": "f1570262927b102e1d58ee4c1886e427aa92f816",
+    "head_sha": "a44ffdcbaa2a5b78384d744ddbe46158a5a810ce",
+    "base_ref": "feat/ssr",
+    "github_additions": 31,
+    "github_deletions": 1,
+    "github_changed_files": 4,
+    "dataset_changed_lines_upper_bound": 32,
+    "source_files": [
+      "packages/client-side-rendering/src/html-rendering.ts",
+      "packages/server-side-rendering/src/ssr.ts"
+    ],
+    "test_files": [
+      "packages/client-side-rendering/src/html-rendering.test.ts",
+      "packages/server-side-rendering/src/ssr.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "a44ffdcbaa2a5b78384d744ddbe46158a5a810ce"
+    ],
+    "aidev_pr_id": 4172056549
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 2391,
+    "agent": "Cursor",
+    "url": "https://github.com/giselles-ai/giselle/pull/2391",
+    "title": "Add gpt-5.1 to registry",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/2391/head",
+    "base_sha": "2cf42ccd30fdc3911f518feb34e2623c589c88e5",
+    "head_sha": "c456a50693fe936e175f233d3a9a5aa229d14102",
+    "base_ref": "main",
+    "github_additions": 210,
+    "github_deletions": 6,
+    "github_changed_files": 6,
+    "dataset_changed_lines_upper_bound": 220,
+    "source_files": [
+      "packages/language-model/src/costs/model-prices.ts",
+      "packages/language-model/src/openai.ts",
+      "packages/node-registry/src/node-conversion.ts"
+    ],
+    "test_files": [
+      "packages/language-model/src/costs/index.test.ts",
+      "packages/language-model/src/openai.test.ts",
+      "packages/node-registry/src/node-conversion.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "c456a50693fe936e175f233d3a9a5aa229d14102",
+      "59fbb45a302dd2008ce2d796f9c3d56c1978a733"
+    ],
+    "aidev_pr_id": 3706286810
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3824,
+    "agent": "Cursor",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3824",
+    "title": "fix: hide push dirty badge when push is disabled",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3824/head",
+    "base_sha": "7c76e0674f3ff9cb38e2531965e4b1c71860cd7c",
+    "head_sha": "991d824ebf2629b8e5ebe866fbe922841feca3d1",
+    "base_ref": "main",
+    "github_additions": 29,
+    "github_deletions": 14,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 43,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/DirtyStateBadgeWrapper.tsx",
+      "packages/tokens-studio-for-figma/src/app/components/Footer.tsx"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/app/components/Footer.test.tsx"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "991d824ebf2629b8e5ebe866fbe922841feca3d1"
+    ],
+    "aidev_pr_id": 4168590111
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 7471,
+    "agent": "Cursor",
+    "url": "https://github.com/better-auth/better-auth/pull/7471",
+    "title": "chore: remove unnecessary type castings",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/7471/head",
+    "base_sha": "1668a33372b2fb12ab94a56bb1bb4f94fa8b5015",
+    "head_sha": "1ff3ffa0ac386d9e0ed19ffbd74a1625d1c4f05b",
+    "base_ref": "canary",
+    "github_additions": 9,
+    "github_deletions": 9,
+    "github_changed_files": 4,
+    "dataset_changed_lines_upper_bound": 239,
+    "source_files": [
+      "packages/better-auth/src/context/init-minimal.ts",
+      "packages/better-auth/src/cookies/index.ts",
+      "packages/better-auth/src/db/get-schema.ts",
+      "packages/better-auth/src/db/index.ts",
+      "packages/better-auth/src/db/internal-adapter.ts",
+      "packages/better-auth/src/oauth2/link-account.ts",
+      "packages/better-auth/src/plugins/open-api/index.ts",
+      "packages/better-auth/src/test-utils/test-instance.ts",
+      "packages/cli/src/commands/generate.ts",
+      "packages/cli/src/commands/migrate.ts",
+      "packages/cli/src/generators/kysely.ts",
+      "packages/core/src/types/context.ts",
+      "packages/expo/src/client.ts"
+    ],
+    "test_files": [
+      "packages/better-auth/src/adapters/kysely-adapter/test/adapter.kysely.custom-schema-pg.test.ts",
+      "packages/better-auth/src/adapters/kysely-adapter/test/adapter.kysely.mssql.test.ts",
+      "packages/better-auth/src/adapters/kysely-adapter/test/adapter.kysely.mysql.test.ts",
+      "packages/better-auth/src/adapters/kysely-adapter/test/adapter.kysely.pg.test.ts",
+      "packages/better-auth/src/adapters/kysely-adapter/test/adapter.kysely.sqlite.test.ts",
+      "packages/better-auth/src/context/create-context.test.ts",
+      "packages/better-auth/src/plugins/organization/organization.test.ts",
+      "packages/better-auth/src/social.test.ts"
+    ],
+    "other_files": [
+      "e2e/integration/solid-vinxi/src/lib/auth.ts",
+      "e2e/integration/vanilla-node/e2e/app.ts",
+      "e2e/smoke/test/fixtures/bun-simple.ts",
+      "e2e/smoke/test/fixtures/deno-simple.ts",
+      "e2e/smoke/test/fixtures/esbuild/package.json",
+      "e2e/smoke/test/fixtures/esbuild/src/minimal.ts",
+      "e2e/smoke/test/fixtures/esbuild/src/server.ts",
+      "e2e/smoke/test/fixtures/esbuild/tsconfig.json",
+      "e2e/smoke/test/fixtures/vite/src/minimal.ts",
+      "e2e/smoke/test/fixtures/vite/vite.config.ts",
+      "e2e/smoke/test/ssr.ts",
+      "packages/better-auth/package.json",
+      "packages/better-auth/tsdown.config.ts",
+      "pnpm-lock.yaml"
+    ],
+    "dataset_commit_shas": [
+      "61cd3320c338f9889c85a0da03db2dbb1bb5c35f",
+      "4e4129102e5ba58077e1af1f7395d33cc9aeacbc",
+      "1ff3ffa0ac386d9e0ed19ffbd74a1625d1c4f05b",
+      "76d8d77a778b244d4646fef1c51e61f66064cb32"
+    ],
+    "aidev_pr_id": 3831217095
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8520,
+    "agent": "Cursor",
+    "url": "https://github.com/scalar/scalar/pull/8520",
+    "title": "fix(openapi-parser): allow trailing plus path parameter names",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8520/head",
+    "base_sha": "78d0b69c41fbfb340c64ca528e7237f3b2fdffc7",
+    "head_sha": "fdad9ddf9db6d9736a43b0c718f17984074162dd",
+    "base_ref": "main",
+    "github_additions": 34,
+    "github_deletions": 1,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 35,
+    "source_files": [
+      "packages/openapi-parser/src/utils/validate-path-parameters.ts"
+    ],
+    "test_files": [
+      "packages/openapi-parser/src/utils/validate-path-parameters.test.ts"
+    ],
+    "other_files": [
+      ".changeset/bright-oranges-brake.md"
+    ],
+    "dataset_commit_shas": [
+      "fdad9ddf9db6d9736a43b0c718f17984074162dd",
+      "e37a17d9b53392926ec4e0bd3dfb4e976afc709f"
+    ],
+    "aidev_pr_id": 4102731690
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3077,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3077",
+    "title": "feat(agent): integrate generateUsecase, prepareDML, validateSchema into qaAgent subgraph",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3077/head",
+    "base_sha": "01e894d4b33e95e6e4f6df14d3dbcd3f6cebf83f",
+    "head_sha": "918dbfcee29df77e8c7c784c138d0f8296d7eb7c",
+    "base_ref": "main",
+    "github_additions": 206,
+    "github_deletions": 41,
+    "github_changed_files": 5,
+    "dataset_changed_lines_upper_bound": 247,
+    "source_files": [
+      "frontend/internal-packages/agent/src/createGraph.ts",
+      "frontend/internal-packages/agent/src/qa-agent/createQaAgentGraph.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/createGraph.test.ts",
+      "frontend/internal-packages/agent/src/qa-agent/createQaAgentGraph.test.ts"
+    ],
+    "other_files": [
+      "frontend/internal-packages/agent/src/chat/workflow/README.md"
+    ],
+    "dataset_commit_shas": [
+      "12e5c14b801e5412830d95658dc40d793c62c451",
+      "bebf2853b1ee298465d00459da2647aee00294ed",
+      "918dbfcee29df77e8c7c784c138d0f8296d7eb7c"
+    ],
+    "aidev_pr_id": 3336903448
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 1074,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/1074",
+    "title": "Remove addTables functionality from schema override feature",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/1074/head",
+    "base_sha": "451059c55d6e5e361aa38e3b6e94b9a62ab1dbcf",
+    "head_sha": "d97b35cb7403db7869ca32c3c62a9fea0b25d22a",
+    "base_ref": "main",
+    "github_additions": 51,
+    "github_deletions": 148,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 203,
+    "source_files": [
+      "frontend/packages/db-structure/src/schema/overrideDbStructure.ts"
+    ],
+    "test_files": [
+      "frontend/packages/db-structure/src/schema/overrideDbStructure.test.ts"
+    ],
+    "other_files": [
+      ".liam/schema-meta.json"
+    ],
+    "dataset_commit_shas": [
+      "d97b35cb7403db7869ca32c3c62a9fea0b25d22a",
+      "358436addf8e54fa7ec6b10b522e9f8b5a64d6eb",
+      "2c6e8181aabd1ba7e6d4fbd0b5f362420c06c86b"
+    ],
+    "aidev_pr_id": 2964863960
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3344,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3344",
+    "title": "feat: add integration test for invokeSaveArtifactToolNode",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3344/head",
+    "base_sha": "4ccc7cc1d81dbc308ede7a04db289209eb57bad0",
+    "head_sha": "cb48bc0b39b1f03f2ab1c7ebfc5e81aa32d5cfa2",
+    "base_ref": "main",
+    "github_additions": 97,
+    "github_deletions": 0,
+    "github_changed_files": 1,
+    "dataset_changed_lines_upper_bound": 187,
+    "source_files": [
+      "frontend/internal-packages/agent/src/pm-agent/pmAgentAnnotations.ts",
+      "frontend/internal-packages/agent/src/pm-agent/routing/routeAfterAnalyzeRequirements.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/pm-agent/nodes/invokeSaveArtifactToolNode.integration.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "66c1cfc3474095138d51d5cf04811bc971ec65d5",
+      "ccac5fcc937c6f6b52a4b57ce4fc8c1a11282a18",
+      "3a18f7d9e46c115d518d374df92b8b619667f7a9",
+      "cb48bc0b39b1f03f2ab1c7ebfc5e81aa32d5cfa2"
+    ],
+    "aidev_pr_id": 3386327557
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 2067,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/2067",
+    "title": "Extract isDuplicateTimelineItem function to utility file with comprehensive tests",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/2067/head",
+    "base_sha": "fb19176d4811d18528bdb6f6c590621964638e6a",
+    "head_sha": "afd6c1f7ca29260f71219b3cb730007edb9d8023",
+    "base_ref": "main",
+    "github_additions": 243,
+    "github_deletions": 37,
+    "github_changed_files": 4,
+    "dataset_changed_lines_upper_bound": 280,
+    "source_files": [
+      "frontend/apps/app/components/Chat/hooks/useRealtimeTimelineItems.ts",
+      "frontend/apps/app/components/Chat/services/index.ts",
+      "frontend/apps/app/components/Chat/services/timelineItemHelpers.ts"
+    ],
+    "test_files": [
+      "frontend/apps/app/components/Chat/services/__tests__/timelineItemHelpers.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "afd6c1f7ca29260f71219b3cb730007edb9d8023"
+    ],
+    "aidev_pr_id": 3155710420
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3649,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3649",
+    "title": "Fix: Handle Cloudflare 500 errors in checkpoint saving retry mechanism",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3649/head",
+    "base_sha": "31b37f92886cb8d2eb6240bc8732c1758cc2a869",
+    "head_sha": "21ea8a4c0febee9f2c0b2ca624119b96a4d304a7",
+    "base_ref": "main",
+    "github_additions": 60,
+    "github_deletions": 0,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 62,
+    "source_files": [
+      "frontend/internal-packages/db/src/utils/retry.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/db/src/utils/retry.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "21ea8a4c0febee9f2c0b2ca624119b96a4d304a7",
+      "39df41bd87bcbe1f45ae7e3507d23c50b16cb5b5"
+    ],
+    "aidev_pr_id": 3472154155
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3529,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3529",
+    "title": "test: add checkpointer support to remaining integration tests",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3529/head",
+    "base_sha": "01a4458786ca55e776b3fef2d14d81fabc4e61e4",
+    "head_sha": "90ff429d2ff688c70eff250470e1dccb679a40cf",
+    "base_ref": "main",
+    "github_additions": 41,
+    "github_deletions": 40,
+    "github_changed_files": 7,
+    "dataset_changed_lines_upper_bound": 191,
+    "source_files": [
+      "frontend/internal-packages/agent/src/qa-agent/createQaAgentGraph.ts",
+      "frontend/internal-packages/agent/src/qa-agent/testcaseGeneration/index.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/db-agent/nodes/invokeSchemaDesignToolNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/lead-agent/classifyMessage/index.integration.test.ts",
+      "frontend/internal-packages/agent/src/lead-agent/summarizeWorkflow/index.integration.test.ts",
+      "frontend/internal-packages/agent/src/pm-agent/nodes/analyzeRequirementsNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/pm-agent/nodes/invokeSaveArtifactToolNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/qa-agent/testcaseGeneration/index.integration.test.ts",
+      "frontend/internal-packages/agent/src/workflow/nodes/validateInitialSchemaNode.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "cb71766fbd27e97b79bf6a9f54c7112ab4d6ecd4",
+      "90ff429d2ff688c70eff250470e1dccb679a40cf",
+      "db62155e15ae9ce5ffde4f5b4805447742d7c1fe"
+    ],
+    "aidev_pr_id": 3433174161
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 2510,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/2510",
+    "title": "Remove logger usage from deepModeling workflow nodes",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/2510/head",
+    "base_sha": "6b436066fe07799665f87b65625caff8bc5fcc76",
+    "head_sha": "a32866dc47c3fc518411b31430987e9bcb3f1f7a",
+    "base_ref": "main",
+    "github_additions": 24,
+    "github_deletions": 272,
+    "github_changed_files": 14,
+    "dataset_changed_lines_upper_bound": 296,
+    "source_files": [
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/analyzeRequirementsNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/designSchemaNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/executeDdlNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/finalizeArtifactsNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/generateUsecaseNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/prepareDmlNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/reviewDeliverablesNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/saveUserMessageNode.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/validateSchemaNode.ts",
+      "frontend/internal-packages/agent/src/deepModeling.ts",
+      "frontend/internal-packages/agent/src/langchain/agents/dmlGenerationAgent/agent.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/designSchemaNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/nodes/prepareDmlNode.test.ts",
+      "frontend/internal-packages/agent/src/langchain/agents/dmlGenerationAgent/agent.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "a32866dc47c3fc518411b31430987e9bcb3f1f7a",
+      "b35e36d5873a13eb7af3b45a5a23428c0a5fa8aa"
+    ],
+    "aidev_pr_id": 3221517081
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3067,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3067",
+    "title": "feat(schema): add enum support to tbls parser",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3067/head",
+    "base_sha": "4e6bdf010e9c8d53ffd85cce5908baba289be2b4",
+    "head_sha": "c7d003248f349fb84f75c58463841c541b8fd886",
+    "base_ref": "main",
+    "github_additions": 154,
+    "github_deletions": 5,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 161,
+    "source_files": [
+      "frontend/packages/schema/src/parser/tbls/parser.ts"
+    ],
+    "test_files": [
+      "frontend/packages/schema/src/parser/tbls/index.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "c7d003248f349fb84f75c58463841c541b8fd886",
+      "f2833564ec47b7b3cf26985979ebf7c385e744bb"
+    ],
+    "aidev_pr_id": 3332662706
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3663,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3663",
+    "title": "fix(db): Add gateway error and connection lost to retryable patterns",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3663/head",
+    "base_sha": "940feedebb91df54f45d16076a72161538ceafae",
+    "head_sha": "0f4f71d9ebe481f4925a3628e1f227e50810ed89",
+    "base_ref": "main",
+    "github_additions": 25,
+    "github_deletions": 2,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 29,
+    "source_files": [
+      "frontend/internal-packages/db/src/utils/retry.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/db/src/utils/retry.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "0f4f71d9ebe481f4925a3628e1f227e50810ed89",
+      "61857f71f533d7d3629ffaf53408856818f2b64c"
+    ],
+    "aidev_pr_id": 3479410482
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3385,
+    "agent": "Devin",
+    "url": "https://github.com/liam-hq/liam/pull/3385",
+    "title": "refactor: remove undefined from AnalyzedRequirementsAnnotationType and add default values",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3385/head",
+    "base_sha": "1dfff7bba93d2a3f773751e75c36cafbdbd4b7aa",
+    "head_sha": "7d1d74316994d385e61b6a79d1e7e49f81e5d835",
+    "base_ref": "main",
+    "github_additions": 63,
+    "github_deletions": 39,
+    "github_changed_files": 14,
+    "dataset_changed_lines_upper_bound": 110,
+    "source_files": [
+      "frontend/internal-packages/agent/src/createGraph.ts",
+      "frontend/internal-packages/agent/src/qa-agent/distributeRequirements/index.ts",
+      "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "frontend/internal-packages/agent/src/types.ts",
+      "frontend/internal-packages/agent/src/utils/schema/analyzedRequirements.ts",
+      "frontend/internal-packages/agent/src/utils/transformWorkflowStateToArtifact.ts",
+      "frontend/internal-packages/agent/src/utils/workflowSetup.ts",
+      "frontend/internal-packages/agent/src/workflowAnnotation.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/db-agent/nodes/designSchemaNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/db-agent/routing/routeAfterDesignSchema.test.ts",
+      "frontend/internal-packages/agent/src/lead-agent/classifyMessage/index.integration.test.ts",
+      "frontend/internal-packages/agent/src/lead-agent/summarizeWorkflow/index.integration.test.ts",
+      "frontend/internal-packages/agent/src/qa-agent/validateSchema/index.test.ts"
+    ],
+    "other_files": [
+      "frontend/internal-packages/agent/scripts/executeDesignProcess.ts"
+    ],
+    "dataset_commit_shas": [
+      "5eb10c027c40d580559447f6cc180faab4fc4df2",
+      "7d1d74316994d385e61b6a79d1e7e49f81e5d835"
+    ],
+    "aidev_pr_id": 3392812394
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3869,
+    "agent": "Claude_Code",
+    "url": "https://github.com/liam-hq/liam/pull/3869",
+    "title": "feat(db-agent): adopt ReAct pattern for multi-step schema design",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3869/head",
+    "base_sha": "34969ab5d660f3425b7262af75fe4c5fba665759",
+    "head_sha": "77ebcf6ede61e0abbafcd2ba209a973338ccab8b",
+    "base_ref": "main",
+    "github_additions": 44,
+    "github_deletions": 116,
+    "github_changed_files": 13,
+    "dataset_changed_lines_upper_bound": 168,
+    "source_files": [
+      "frontend/internal-packages/agent/src/db-agent/createDbAgentGraph.ts",
+      "frontend/internal-packages/agent/src/db-agent/invokeDesignAgent.ts",
+      "frontend/internal-packages/agent/src/db-agent/nodes/designSchemaNode.ts",
+      "frontend/internal-packages/agent/src/db-agent/nodes/invokeSchemaDesignToolNode.ts",
+      "frontend/internal-packages/agent/src/db-agent/prompt.ts",
+      "frontend/internal-packages/agent/src/db-agent/routing/routeAfterDesignSchema.ts",
+      "frontend/internal-packages/agent/src/db-agent/shared/dbAgentAnnotation.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/db-agent/createDbAgentGraph.integration.test.ts",
+      "frontend/internal-packages/agent/src/db-agent/createDbAgentGraph.test.ts",
+      "frontend/internal-packages/agent/src/db-agent/nodes/designSchemaNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/db-agent/nodes/invokeSchemaDesignToolNode.integration.test.ts",
+      "frontend/internal-packages/agent/src/db-agent/routing/routeAfterDesignSchema.test.ts"
+    ],
+    "other_files": [
+      "frontend/internal-packages/agent/README.md"
+    ],
+    "dataset_commit_shas": [
+      "cb51e82493c9477e3615c5726fed0d27d7b14c88",
+      "77ebcf6ede61e0abbafcd2ba209a973338ccab8b",
+      "d5e772db892c9cba9f71863f7e448412e22f6c52",
+      "b98398b8da65953f3dd8f67e1059a8f0321550e6",
+      "ea6379554ea858c931723eea05b650e4c368dd93"
+    ],
+    "aidev_pr_id": 3547875957
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 1729,
+    "agent": "Claude_Code",
+    "url": "https://github.com/giselles-ai/giselle/pull/1729",
+    "title": "refactor: eliminate hardcoded embedding profile IDs",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/1729/head",
+    "base_sha": "4b4748e8bde15b93d8a6a17d682d5ae0dd7e01a2",
+    "head_sha": "4713a8a486200392d7f6c508085a7f7f2d5a8e01",
+    "base_ref": "main",
+    "github_additions": 34,
+    "github_deletions": 19,
+    "github_changed_files": 8,
+    "dataset_changed_lines_upper_bound": 55,
+    "source_files": [
+      "apps/studio.giselles.ai/app/(main)/settings/team/vector-stores/actions.ts",
+      "internal-packages/workflow-designer-ui/src/editor/properties-panel/vector-store/github/index.tsx",
+      "packages/data-type/src/embedding/index.ts",
+      "packages/data-type/src/embedding/profiles.ts",
+      "packages/giselle/src/engine/operations/execute-query.ts"
+    ],
+    "test_files": [
+      "packages/rag/src/chunk-store/postgres/utils.test.ts",
+      "packages/rag/src/ingest/pipeline.test.ts"
+    ],
+    "other_files": [
+      "apps/studio.giselles.ai/scripts/20250815-db-patch-add-default-embedding-profiles.ts"
+    ],
+    "dataset_commit_shas": [
+      "ec8eff98a00596df28bef00dc7f18ee172df9bfe",
+      "80dbef22a840bacf1607bd75af08d3f665fad9c7",
+      "4713a8a486200392d7f6c508085a7f7f2d5a8e01"
+    ],
+    "aidev_pr_id": 3344003529
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 8457,
+    "agent": "Claude_Code",
+    "url": "https://github.com/better-auth/better-auth/pull/8457",
+    "title": "feat(crypto): native scrypt support for CF Workers",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/8457/head",
+    "base_sha": "ebcb747e242133b47f4c73fc33da20c55ab164c4",
+    "head_sha": "dbf2c2e87a02495518e287d9e3c79215a10ddff2",
+    "base_ref": "canary",
+    "github_additions": 71,
+    "github_deletions": 2,
+    "github_changed_files": 2,
+    "dataset_changed_lines_upper_bound": 73,
+    "source_files": [
+      "packages/better-auth/src/crypto/password.ts"
+    ],
+    "test_files": [
+      "packages/better-auth/src/crypto/password.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "dbf2c2e87a02495518e287d9e3c79215a10ddff2"
+    ],
+    "aidev_pr_id": 4035764750
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 8174,
+    "agent": "Claude_Code",
+    "url": "https://github.com/scalar/scalar/pull/8174",
+    "title": "feat(api-client): new option: `createAnySecurityScheme`",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/8174/head",
+    "base_sha": "b7f9b13b20f1d5d983728262076b3a1a464c2967",
+    "head_sha": "33d6e752850eb8c298a7e166735890cffc6b3f55",
+    "base_ref": "main",
+    "github_additions": 60,
+    "github_deletions": 2,
+    "github_changed_files": 7,
+    "dataset_changed_lines_upper_bound": 170,
+    "source_files": [
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/security-scheme.ts",
+      "packages/types/src/api-reference/authentication-configuration.ts"
+    ],
+    "test_files": [
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/security-scheme.test.ts"
+    ],
+    "other_files": [
+      ".changeset/warm-fans-glow.md",
+      "documentation/configuration.md",
+      "packages/api-client/src/v2/blocks/scalar-auth-selector-block/components/AuthSelector.vue",
+      "packages/api-reference/src/components/Content/Auth/Auth.vue"
+    ],
+    "dataset_commit_shas": [
+      "1a7ae17aca185f0ef7f681b1f574871b8d6d770d",
+      "3202e7251925bc7aa77c270395bc2429bbc274d6",
+      "d650d480c5c90772358c271f663daa693aec048e",
+      "efc380b1e56e13908916f7718a6d009fc2d2c891",
+      "33d6e752850eb8c298a7e166735890cffc6b3f55"
+    ],
+    "aidev_pr_id": 3944861207
+  },
+  {
+    "repo": "tokens-studio/figma-plugin",
+    "pr_number": 3490,
+    "agent": "Claude_Code",
+    "url": "https://github.com/tokens-studio/figma-plugin/pull/3490",
+    "title": "Fix nested button validation warning in TokenSetItem",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 1565,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/tokens-studio/figma-plugin.git",
+    "fetch_ref": "pull/3490/head",
+    "base_sha": "705979206c08a78d930183dd5a307a2c719ffb43",
+    "head_sha": "94654e5fde87e82fee76aa27819e3a18ea5cf590",
+    "base_ref": "main",
+    "github_additions": 31,
+    "github_deletions": 31,
+    "github_changed_files": 1,
+    "dataset_changed_lines_upper_bound": 241,
+    "source_files": [
+      "packages/tokens-studio-for-figma/src/app/components/EditTokenForm.tsx",
+      "packages/tokens-studio-for-figma/src/app/components/TokenSetItem/TokenSetItem.tsx",
+      "packages/tokens-studio-for-figma/src/types/tokens/SingleNumberToken.ts",
+      "packages/tokens-studio-for-figma/src/utils/TokenResolver.ts",
+      "packages/tokens-studio-for-figma/src/utils/getResolvedTextValue.ts",
+      "packages/tokens-studio-for-figma/src/utils/mapTokensToVariableInfo.ts",
+      "packages/tokens-studio-for-figma/src/utils/processNumberValue.ts",
+      "packages/tokens-studio-for-figma/src/utils/stringifyTokens.ts",
+      "packages/tokens-studio-for-figma/src/utils/trimValue.ts"
+    ],
+    "test_files": [
+      "packages/tokens-studio-for-figma/src/utils/processNumberValue.test.ts",
+      "packages/tokens-studio-for-figma/src/utils/trimValue.test.ts"
+    ],
+    "other_files": [
+      ".changeset/fast-toes-approve.md"
+    ],
+    "dataset_commit_shas": [
+      "94654e5fde87e82fee76aa27819e3a18ea5cf590",
+      "b3e17a6985678e92a6cac06c4862f701afd75731"
+    ],
+    "aidev_pr_id": 3291952333
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 2723,
+    "agent": "Claude_Code",
+    "url": "https://github.com/liam-hq/liam/pull/2723",
+    "title": "refactor(agent): shared ToolMessage error detection utilities",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/2723/head",
+    "base_sha": "e672431d8d1839c15f3b9ba86188807bd460cd17",
+    "head_sha": "703a0f83a765828c83f559ea7059481f0257a220",
+    "base_ref": "main",
+    "github_additions": 192,
+    "github_deletions": 28,
+    "github_changed_files": 6,
+    "dataset_changed_lines_upper_bound": 220,
+    "source_files": [
+      "frontend/internal-packages/agent/src/chat/workflow/utils/toolMessageUtils.ts",
+      "frontend/internal-packages/agent/src/chat/workflow/utils/withTimelineItemSync.ts"
+    ],
+    "test_files": [
+      "frontend/internal-packages/agent/src/chat/workflow/utils/toolMessageUtils.test.ts"
+    ],
+    "other_files": [
+      "frontend/internal-packages/agent/scripts/executeDeepModelingProcess.ts",
+      "frontend/internal-packages/agent/scripts/shared/streamingUtils.ts",
+      "frontend/internal-packages/agent/scripts/shared/types.ts"
+    ],
+    "dataset_commit_shas": [
+      "b7c961d4aeedd56f072be9f56311bb01666e2b5d",
+      "703a0f83a765828c83f559ea7059481f0257a220"
+    ],
+    "aidev_pr_id": 3267930831
+  },
+  {
+    "repo": "giselles-ai/giselle",
+    "pr_number": 1688,
+    "agent": "Claude_Code",
+    "url": "https://github.com/giselles-ai/giselle/pull/1688",
+    "title": "refactor: move embedding profile utilities to data-type package",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 510,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/giselles-ai/giselle.git",
+    "fetch_ref": "pull/1688/head",
+    "base_sha": "d3c08b9667c03e78ec495a28d3ce3d95e24b1141",
+    "head_sha": "dd87f5c77b05c2cadae5feb96a5a61895fb62f46",
+    "base_ref": "main",
+    "github_additions": 79,
+    "github_deletions": 77,
+    "github_changed_files": 17,
+    "dataset_changed_lines_upper_bound": 160,
+    "source_files": [
+      "apps/studio.giselles.ai/drizzle/schema.ts",
+      "apps/studio.giselles.ai/lib/vector-stores/github/embedding-profiles.ts",
+      "apps/studio.giselles.ai/lib/vector-stores/github/ingest/blobs/chunk-store.ts",
+      "apps/studio.giselles.ai/lib/vector-stores/github/ingest/blobs/ingest-github-blobs.ts",
+      "apps/studio.giselles.ai/lib/vector-stores/github/ingest/pull-requests/chunk-store.ts",
+      "apps/studio.giselles.ai/lib/vector-stores/github/ingest/pull-requests/ingest-github-pull-requests.ts",
+      "internal-packages/workflow-designer-ui/src/editor/properties-panel/vector-store/github/index.tsx",
+      "packages/data-type/src/embedding/index.ts",
+      "packages/data-type/src/embedding/profiles.ts",
+      "packages/giselle/src/engine/operations/execute-query.ts",
+      "packages/giselle/src/engine/types.ts",
+      "packages/rag/src/chunk-store/postgres/postgres-chunk-store.ts",
+      "packages/rag/src/embedder/index.ts",
+      "packages/rag/src/embedder/profiles.ts",
+      "packages/rag/src/ingest/pipeline.ts",
+      "packages/rag/src/query-service/postgres/index.ts"
+    ],
+    "test_files": [
+      "packages/rag/src/ingest/pipeline.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "dd87f5c77b05c2cadae5feb96a5a61895fb62f46",
+      "c4eea9b42a869dde737a3495018b1232ec2306e4",
+      "592122ac11534e75a5fa1fc670f7304d7df03900",
+      "b582692ae0af590692f26d0560320bf898244636"
+    ],
+    "aidev_pr_id": 3332665257
+  },
+  {
+    "repo": "better-auth/better-auth",
+    "pr_number": 8544,
+    "agent": "Claude_Code",
+    "url": "https://github.com/better-auth/better-auth/pull/8544",
+    "title": "fix(oauth-provider): support prompt=none per OIDC spec",
+    "state": "closed",
+    "merged": false,
+    "repo_stars": 27736,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/better-auth/better-auth.git",
+    "fetch_ref": "pull/8544/head",
+    "base_sha": "271af9bafce6a94416d329974f2dbc14d931271a",
+    "head_sha": "e24463ba139d2d82c0137eafa86f86cb306b2877",
+    "base_ref": "canary",
+    "github_additions": 150,
+    "github_deletions": 2,
+    "github_changed_files": 4,
+    "dataset_changed_lines_upper_bound": 152,
+    "source_files": [
+      "packages/oauth-provider/src/authorize.ts",
+      "packages/oauth-provider/src/metadata.ts"
+    ],
+    "test_files": [
+      "packages/oauth-provider/src/metadata.test.ts",
+      "packages/oauth-provider/src/oauth.test.ts"
+    ],
+    "other_files": [],
+    "dataset_commit_shas": [
+      "e24463ba139d2d82c0137eafa86f86cb306b2877"
+    ],
+    "aidev_pr_id": 4055727753
+  },
+  {
+    "repo": "scalar/scalar",
+    "pr_number": 6189,
+    "agent": "Claude_Code",
+    "url": "https://github.com/scalar/scalar/pull/6189",
+    "title": "fix(api-client): support path parameter matching in open() function",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 14585,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/scalar/scalar.git",
+    "fetch_ref": "pull/6189/head",
+    "base_sha": "244edda0d3b5a8333ef7175c50a3e19a5404183a",
+    "head_sha": "2617a2e727c55c8a52154c7ed88b28a916a5a4c3",
+    "base_ref": "main",
+    "github_additions": 159,
+    "github_deletions": 7,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 174,
+    "source_files": [
+      "packages/api-client/src/libs/get-request-uid-by-path-method.ts"
+    ],
+    "test_files": [
+      "packages/api-client/src/libs/get-request-uid-by-path-method.test.ts"
+    ],
+    "other_files": [
+      ".changeset/yellow-jars-visit.md"
+    ],
+    "dataset_commit_shas": [
+      "21f527885f8a1fd105e4fb6c6182795d43f2cb67",
+      "9d5830cb271eee3029727e00cdaf2749b84931e1",
+      "2301fad760d6ef056cdc324ef0abb13fecdb0377",
+      "2617a2e727c55c8a52154c7ed88b28a916a5a4c3"
+    ],
+    "aidev_pr_id": 3210231902
+  },
+  {
+    "repo": "liam-hq/liam",
+    "pr_number": 3119,
+    "agent": "Claude_Code",
+    "url": "https://github.com/liam-hq/liam/pull/3119",
+    "title": "\ud83d\udd27 Fix PostgreSQL constraint naming conflicts by using table-specific names",
+    "state": "closed",
+    "merged": true,
+    "repo_stars": 4759,
+    "language": "TypeScript",
+    "clone_url": "https://github.com/liam-hq/liam.git",
+    "fetch_ref": "pull/3119/head",
+    "base_sha": "a0df89bbe57fa75dd6bb90dbd0a7aab415de0328",
+    "head_sha": "219ae503207cff4964e117a3ffcb9adb23403810",
+    "base_ref": "main",
+    "github_additions": 52,
+    "github_deletions": 50,
+    "github_changed_files": 3,
+    "dataset_changed_lines_upper_bound": 112,
+    "source_files": [
+      "frontend/packages/schema/src/parser/sql/postgresql/converter.ts"
+    ],
+    "test_files": [
+      "frontend/packages/schema/src/parser/sql/postgresql/index.test.ts"
+    ],
+    "other_files": [
+      "frontend/packages/schema/src/parser/__snapshots__/index.test.ts.snap"
+    ],
+    "dataset_commit_shas": [
+      "355e1971202eb369315ca3bb2e585d3f551eb84a",
+      "219ae503207cff4964e117a3ffcb9adb23403810",
+      "15dad12482894d47201c10b8e3b77c3dc5026821"
+    ],
+    "aidev_pr_id": 3344716151
+  }
+]
