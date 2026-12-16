@@ -2,10 +2,14 @@ import { existsSync, mkdirSync, readFileSync, symlinkSync, rmSync, readdirSync, 
 import { dirname, join, resolve } from "node:path";
 import { homedir } from "node:os";
 import { createRequire } from "node:module";
+import { fileURLToPath } from "node:url";
 import { git } from "../scan/git.js";
 import { run } from "./proc.js";
 
-export const WORK = resolve(process.cwd(), ".work");
+/** Scratch space (clones, logs, the Stryker kit). PR_GATE_WORK moves it, e.g. to $RUNNER_TEMP in the GitHub Action. */
+export const WORK = resolve(process.env.PR_GATE_WORK ?? join(process.cwd(), ".work"));
+/** PR_GATE_NODE=path: use the node that runs pr-gate and the caller's PATH (CI runners), instead of the pinned local installs. */
+const USE_PATH_NODE = process.env.PR_GATE_NODE === "path";
 /**
  * Worktrees (with their installed node_modules) live OUTSIDE this project on purpose: Node walks up parent directories
  * when resolving packages, and a worktree inside the pr-gate folder could silently pick up pr-gate's own node_modules.
@@ -19,6 +23,7 @@ const NODE_SOURCES: Record<number, string[]> = {
 };
 
 function nodeBinDir(major: number): string | null {
+  if (USE_PATH_NODE) return dirname(process.execPath);
   const dir = join(WORK, "node", String(major), "bin");
   if (existsSync(join(dir, "node"))) return dir;
   for (const src of NODE_SOURCES[major] ?? []) {
@@ -56,9 +61,13 @@ export function nodePath(major: number): string {
   return join(dir, "node");
 }
 
-export function buildEnv(major: number): NodeJS.ProcessEnv {
+export function buildEnv(major: number, extra: Record<string, string> = {}): NodeJS.ProcessEnv {
   const nodeDir = nodeBinDir(major);
   if (!nodeDir) throw new Error(`no Node ${major} found on this machine`);
+  if (USE_PATH_NODE) {
+    // CI: keep the job's environment (the workflow's own env vars are what the repo's tests expect there)
+    return { ...process.env, PATH: `${nodeDir}:${process.env.PATH ?? ""}`, CI: "1", COREPACK_ENABLE_DOWNLOAD_PROMPT: "0", FORCE_COLOR: "0", NO_COLOR: "1", ...extra };
+  }
   return {
     HOME: process.env.HOME,
     PATH: [nodeDir, join(WORK, "bin"), "/usr/bin", "/bin", "/usr/sbin", "/sbin"].join(":"),
@@ -68,7 +77,19 @@ export function buildEnv(major: number): NodeJS.ProcessEnv {
     NODE_OPTIONS: "--max-old-space-size=3072",
     FORCE_COLOR: "0",
     NO_COLOR: "1",
+    ...extra,
   };
+}
+
+export interface PlaceholderEnv { name: string; value: string; why: string }
+const PLACEHOLDER_FILE = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..", "config", "placeholder-env.json");
+/**
+ * Placeholder values for env vars that are only needed to build URLs of a service the repo's own tests mock
+ * (see config/placeholder-env.json for the rule and the evidence per repo). Never used for real backends.
+ */
+export function placeholderEnv(repo: string): PlaceholderEnv[] {
+  const all = readJson(PLACEHOLDER_FILE)?.repos ?? {};
+  return (all[repo] ?? []) as PlaceholderEnv[];
 }
 
 export type PackageManager = "pnpm" | "yarn" | "npm";

@@ -5,7 +5,7 @@ import { run } from "./proc.js";
 import { sourceChanges } from "./changed-lines.js";
 import { addCounts, emptyCounts, runStryker, strykerError, strykerVersion } from "./stryker.js";
 import { MutationCounts, MutationResult, PackageRun, SkipCode, Survivor } from "./types.js";
-import { WORK, buildEnv, buildWorkspaceDeps, detectPackageManager, detectRunner, installDeps, nearestPackageDir, nodePath, prepareWorktree, requiredNodeMajor } from "./workspace.js";
+import { WORK, placeholderEnv, removeTree, buildEnv, buildWorkspaceDeps, detectPackageManager, detectRunner, installDeps, nearestPackageDir, nodePath, prepareWorktree, requiredNodeMajor } from "./workspace.js";
 
 export * from "./types.js";
 export { sourceChanges } from "./changed-lines.js";
@@ -75,28 +75,58 @@ export async function mutateCandidate(c: Candidate, o: MutateOptions): Promise<M
   } catch (e) {
     return finish(base, "fetch-failed", (e as Error).message.slice(0, 300));
   }
-  const cleanup = () => { if (o.cleanup) import("./workspace.js").then((w) => w.removeTree(c.repo, tree)); };
+  const cleanup = () => { if (o.cleanup) removeTree(c.repo, tree); };
+  base.placeholderEnv = placeholderEnv(c.repo);
+  let sk: Skip;
+  try {
+    sk = await analyzeTree(base, { tree, head: c.head_sha, label: `${c.repo}#${c.pr_number}`, logDir, concurrency: o.concurrency, timeLimitMin: o.timeLimitMin, log });
+  } finally {
+    cleanup();
+  }
+  return sk ? finish(base, sk.code, sk.detail) : finish(base);
+}
 
+/** Where the pipeline runs: a worktree at the PR head (batch) or the job's own checkout (GitHub Action). */
+export interface TreeContext {
+  tree: string;
+  head: string;
+  label: string;
+  logDir: string;
+  concurrency: number;
+  timeLimitMin: number;
+  log: (msg: string) => void;
+}
+
+type Skip = { code: SkipCode; detail: string } | null;
+
+/**
+ * Steps 2-6: static gate, install, workspace build, tests on head, Stryker on the changed lines.
+ * Fills `base` in place; returns the skip reason, or null when the mutation run completed.
+ */
+export async function analyzeTree(base: MutationResult, ctx: TreeContext): Promise<Skip> {
+  const { tree, head, label, logDir, log } = ctx;
+  const o = { concurrency: ctx.concurrency, timeLimitMin: ctx.timeLimitMin };
+  const skip = (code: SkipCode, detail: string): Skip => ({ code, detail });
   // 2. static gate: real logic lines
-  const changes = sourceChanges(tree, base.mergeBase, c.head_sha);
+  const changes = sourceChanges(tree, base.mergeBase, head);
   const logicLines = changes.reduce((n, f) => n + f.logic.length, 0);
   base.logicLines = logicLines;
   base.changedSourceFiles = changes.map((f) => f.file);
-  if (logicLines < 3) { cleanup(); return finish(base, "no-logic-lines", `${logicLines} logic line(s) in ${changes.length} changed source file(s)`); }
+  if (logicLines < 3) { return skip("no-logic-lines", `${logicLines} logic line(s) in ${changes.length} changed source file(s)`); }
 
   // 3. install
   const major = requiredNodeMajor(tree);
   base.node = `v${major}`;
-  log(`[${c.repo}#${c.pr_number}] installing dependencies (node ${major}) ...`);
+  log(`[${label}] installing dependencies (node ${major}) ...`);
   let inst;
   try { inst = await installDeps(tree, major, join(logDir, "install.log")); }
-  catch (e) { cleanup(); return finish(base, "install-failed", (e as Error).message); }
+  catch (e) { return skip("install-failed", (e as Error).message); }
   base.timings.installMs = inst.ms;
   base.timings.installReused = inst.reused;
-  if (inst.reused) log(`[${c.repo}#${c.pr_number}] reused earlier install (${(inst.ms / 1000).toFixed(1)}s when it ran)`);
+  if (inst.reused) log(`[${label}] reused earlier install (${(inst.ms / 1000).toFixed(1)}s when it ran)`);
   base.packageManager = inst.pm;
-  if (!inst.ok) { cleanup(); return finish(base, "install-failed", `${inst.pm}: ${inst.detail} (see .work/logs)`); }
-  const env = buildEnv(major);
+  if (!inst.ok) { return skip("install-failed", `${inst.pm}: ${inst.detail} (see logs)`); }
+  const env = buildEnv(major, Object.fromEntries((base.placeholderEnv ?? []).map((p) => [p.name, p.value])));
   const nodeBinary = nodePath(major);
 
   // 4. group changed files by package, find runners
@@ -113,17 +143,17 @@ export async function mutateCandidate(c: Candidate, o: MutateOptions): Promise<M
     return [{ dir, files, runner }];
   });
   base.unmutatedFiles = unmutated;
-  if (plans.length === 0) { cleanup(); return finish(base, "no-runner", "no vitest or jest found for the package(s) with changed source"); }
+  if (plans.length === 0) { return skip("no-runner", "no vitest or jest found for the package(s) with changed source"); }
 
   // 5a. build the workspace packages each tested package imports (CI does this before running tests)
   let buildMs = 0;
   for (const p of plans) {
     const rel = relative(tree, p.dir) || ".";
-    log(`[${c.repo}#${c.pr_number}] building workspace dependencies of ${rel} ...`);
+    log(`[${label}] building workspace dependencies of ${rel} ...`);
     const b = await buildWorkspaceDeps(tree, p.dir, detectPackageManager(tree).pm, env, join(logDir, "build.log"));
     buildMs += b.ms;
     base.timings.buildMs = buildMs;
-    if (!b.ok) { cleanup(); return finish(base, "install-failed", `${rel}: ${b.detail} (see .work/logs)`); }
+    if (!b.ok) { return skip("install-failed", `${rel}: ${b.detail} (see logs)`); }
   }
 
   // 5b. run existing tests on head, per package
@@ -135,14 +165,14 @@ export async function mutateCandidate(c: Candidate, o: MutateOptions): Promise<M
     const args = p.runner.runner === "vitest"
       ? [p.runner.binPath, "run", "--reporter=json", `--outputFile=${rep}`]
       : [p.runner.binPath, "--ci", "--maxWorkers=2", "--json", `--outputFile=${rep}`];
-    log(`[${c.repo}#${c.pr_number}] running existing tests in ${rel} (${p.runner.runner} ${p.runner.version}) ...`);
+    log(`[${label}] running existing tests in ${rel} (${p.runner.runner} ${p.runner.version}) ...`);
     let r = await run(nodeBinary, args, { cwd: p.dir, env, timeoutMs: 10 * 60_000, logFile: join(logDir, "tests.log") });
     testMs += r.ms;
     let t = readTestReport(rep, p.dir);
     let retried = false;
     if ((r.code !== 0 || r.timedOut) && !(t && t.total === 0 && t.suites === 0)) {
       // one retry, as CI commonly does, so a crash/flake on this machine does not count against the PR
-      log(`[${c.repo}#${c.pr_number}] tests failed, retrying once ...`);
+      log(`[${label}] tests failed, retrying once ...`);
       retried = true;
       r = await run(nodeBinary, args, { cwd: p.dir, env, timeoutMs: 10 * 60_000, logFile: join(logDir, "tests.log") });
       testMs += r.ms;
@@ -161,15 +191,13 @@ export async function mutateCandidate(c: Candidate, o: MutateOptions): Promise<M
     base.packages.push(pr);
     if (r.code !== 0 || r.timedOut) {
       base.timings.testMs = testMs;
-      cleanup();
-      return finish(base, "tests-fail-on-head", `${rel}: ${r.timedOut ? "timed out after 10 min" : `exit ${r.code}`}, ${t ? `${t.failed} failed of ${t.total}; failing files: ${t.failedFiles.slice(0, 4).join(", ")}${t.failedFiles.length > 4 ? ", ..." : ""}` : "no report"}`);
+      return skip("tests-fail-on-head", `${rel}: ${r.timedOut ? "timed out after 10 min" : `exit ${r.code}`}, ${t ? `${t.failed} failed of ${t.total}; failing files: ${t.failedFiles.slice(0, 4).join(", ")}${t.failedFiles.length > 4 ? ", ..." : ""}` : "no report"}`);
     }
   }
   base.timings.testMs = testMs;
   const testedPlans = plans.filter((p) => !noTestPkgs.includes(relative(tree, p.dir) || "."));
   if (testedPlans.length === 0) {
-    cleanup();
-    return finish(base, "no-runner", `no test files in the package(s) that own the changed code: ${noTestPkgs.join(", ")}`);
+    return skip("no-runner", `no test files in the package(s) that own the changed code: ${noTestPkgs.join(", ")}`);
   }
 
   // 6. mutate changed lines only, per package
@@ -181,15 +209,15 @@ export async function mutateCandidate(c: Candidate, o: MutateOptions): Promise<M
     const ranges = p.files.flatMap((f) => f.ranges.map(([a, b]) => `${relative(p.dir, join(tree, f.file))}:${a}-${b}`));
     const pr = base.packages.find((x) => x.dir === rel)!;
     pr.mutateRanges = ranges;
-    log(`[${c.repo}#${c.pr_number}] Stryker on ${ranges.length} range(s) in ${rel} (concurrency ${o.concurrency}) ...`);
+    log(`[${label}] Stryker on ${ranges.length} range(s) in ${rel} (concurrency ${o.concurrency}) ...`);
     const s = await runStryker({
       pkgDir: p.dir, pkgRel: rel, tree, runner: p.runner, node: nodeBinary, ranges, concurrency: o.concurrency, timeLimitMs: o.timeLimitMin * 60_000,
       env, outDir: join(logDir, `stryker-${rel.replace(/\W+/g, "_")}`), logFile: join(logDir, "stryker.log"),
     });
     mutationMs += s.ms;
     base.timings.mutationMs = mutationMs;
-    if (s.timedOut) { cleanup(); return finish(base, "mutation-time-limit", `${rel}: exceeded ${o.timeLimitMin} min, partial results discarded`); }
-    if (!s.ok || !s.counts) { cleanup(); return finish(base, "stryker-failed", `${rel}: Stryker exit ${s.exitCode}: ${strykerError(join(logDir, "stryker.log")) || "no report"}`); }
+    if (s.timedOut) { return skip("mutation-time-limit", `${rel}: exceeded ${o.timeLimitMin} min, partial results discarded`); }
+    if (!s.ok || !s.counts) { return skip("stryker-failed", `${rel}: Stryker exit ${s.exitCode}: ${strykerError(join(logDir, "stryker.log")) || "no report"}`); }
     pr.mutation = s.counts;
     total = addCounts(total, s.counts);
     survivors.push(...s.survivors);
@@ -199,9 +227,10 @@ export async function mutateCandidate(c: Candidate, o: MutateOptions): Promise<M
   base.mutation = total;
   base.survivors = survivors;
   base.noCoverage = noCov;
-  if (total.generated < 3) { cleanup(); return finish(base, "fewer-than-3-mutants", `Stryker generated ${total.generated} mutant(s) on the changed lines`); }
+  if (total.generated < 3) { return skip("fewer-than-3-mutants", `Stryker generated ${total.generated} mutant(s) on the changed lines`); }
   base.status = "ran";
-  return finish(base);
+  return null;
 }
+
 
 export { git };

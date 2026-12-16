@@ -1,0 +1,663 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 8115,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/better-auth/better-auth/pull/8115",
+  "head": "d3918e023c6b8046e1b2bf804afb9ceb9da194a9",
+  "base": "f3f8261ba6fd015b834fd66fc544911405c3ba36",
+  "mergeBase": "2e1c17754da2079c2337b053330f74147947c129",
+  "status": "ran",
+  "timings": {
+    "installMs": 23854,
+    "buildMs": 5881,
+    "testMs": 1172,
+    "mutationMs": 5174,
+    "totalMs": 62043,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/core",
+      "runner": "vitest",
+      "runnerVersion": "4.0.18",
+      "changedSourceFiles": [
+        "packages/core/src/db/adapter/factory.ts",
+        "packages/core/src/db/adapter/get-default-field-name.ts",
+        "packages/core/src/db/adapter/get-default-model-name.ts",
+        "packages/core/src/db/adapter/get-field-attributes.ts",
+        "packages/core/src/db/adapter/get-field-name.ts"
+      ],
+      "mutateRanges": [
+        "src/db/adapter/factory.ts:153-160",
+        "src/db/adapter/factory.ts:511-511",
+        "src/db/adapter/factory.ts:626-627",
+        "src/db/adapter/factory.ts:635-636",
+        "src/db/adapter/factory.ts:638-638",
+        "src/db/adapter/factory.ts:650-651",
+        "src/db/adapter/factory.ts:653-653",
+        "src/db/adapter/get-default-field-name.ts:40-56",
+        "src/db/adapter/get-default-model-name.ts:23-25",
+        "src/db/adapter/get-default-model-name.ts:30-32",
+        "src/db/adapter/get-default-model-name.ts:34-34",
+        "src/db/adapter/get-default-model-name.ts:42-42",
+        "src/db/adapter/get-default-model-name.ts:44-44",
+        "src/db/adapter/get-field-attributes.ts:46-48",
+        "src/db/adapter/get-field-attributes.ts:53-60",
+        "src/db/adapter/get-field-name.ts:36-45"
+      ],
+      "tests": {
+        "total": 77,
+        "passed": 77,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 80,
+        "killed": 30,
+        "survived": 34,
+        "noCoverage": 16,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 37.5
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 80,
+    "killed": 30,
+    "survived": 34,
+    "noCoverage": 16,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 37.5
+  },
+  "survivors": [
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 41,
+      "endLine": 44,
+      "mutator": "LogicalOperator",
+      "original": "schema[modelName]?.fields?.[field] ||\n\t\t\tObject.entries(schema[modelName]?.fields ?? {}).some(\n\t\t\t\t([_, candidateField]) => candidateField.fieldName === field,\n\t\t\t)",
+      "replacement": "schema[modelName]?.fields?.[field] && Object.entries(schema[modelName]?.fields ?? {}).some(([_, candidateField]) => candidateField.fieldName === field)",
+      "originalLine": "\t\t\tschema[modelName]?.fields?.[field] ||",
+      "mutatedLine": "\t\t\tschema[modelName]?.fields?.[field] && Object.entries(schema[modelName]?.fields ?? {}).some(([_, candidateField]) => candidateField.fieldName === field)",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 41,
+      "endLine": 41,
+      "mutator": "OptionalChaining",
+      "original": "schema[modelName]?.fields?.[field]",
+      "replacement": "schema[modelName]?.fields[field]",
+      "originalLine": "\t\t\tschema[modelName]?.fields?.[field] ||",
+      "mutatedLine": "\t\t\tschema[modelName]?.fields[field] ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 41,
+      "endLine": 41,
+      "mutator": "OptionalChaining",
+      "original": "schema[modelName]?.fields",
+      "replacement": "schema[modelName].fields",
+      "originalLine": "\t\t\tschema[modelName]?.fields?.[field] ||",
+      "mutatedLine": "\t\t\tschema[modelName].fields?.[field] ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 42,
+      "endLine": 44,
+      "mutator": "MethodExpression",
+      "original": "Object.entries(schema[modelName]?.fields ?? {}).some(\n\t\t\t\t([_, candidateField]) => candidateField.fieldName === field,\n\t\t\t)",
+      "replacement": "Object.entries(schema[modelName]?.fields ?? {}).every(([_, candidateField]) => candidateField.fieldName === field)",
+      "originalLine": "\t\t\tObject.entries(schema[modelName]?.fields ?? {}).some(",
+      "mutatedLine": "\t\t\tObject.entries(schema[modelName]?.fields ?? {}).every(([_, candidateField]) => candidateField.fieldName === field)",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 42,
+      "endLine": 42,
+      "mutator": "LogicalOperator",
+      "original": "schema[modelName]?.fields ?? {}",
+      "replacement": "schema[modelName]?.fields && {}",
+      "originalLine": "\t\t\tObject.entries(schema[modelName]?.fields ?? {}).some(",
+      "mutatedLine": "\t\t\tObject.entries(schema[modelName]?.fields && {}).some(",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 42,
+      "endLine": 42,
+      "mutator": "OptionalChaining",
+      "original": "schema[modelName]?.fields",
+      "replacement": "schema[modelName].fields",
+      "originalLine": "\t\t\tObject.entries(schema[modelName]?.fields ?? {}).some(",
+      "mutatedLine": "\t\t\tObject.entries(schema[modelName].fields ?? {}).some(",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 43,
+      "endLine": 43,
+      "mutator": "ArrowFunction",
+      "original": "([_, candidateField]) => candidateField.fieldName === field",
+      "replacement": "() => undefined",
+      "originalLine": "\t\t\t\t([_, candidateField]) => candidateField.fieldName === field,",
+      "mutatedLine": "\t\t\t\t() => undefined,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 43,
+      "endLine": 43,
+      "mutator": "ConditionalExpression",
+      "original": "candidateField.fieldName === field",
+      "replacement": "false",
+      "originalLine": "\t\t\t\t([_, candidateField]) => candidateField.fieldName === field,",
+      "mutatedLine": "\t\t\t\t([_, candidateField]) => false,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 46,
+      "endLine": 48,
+      "mutator": "OptionalChaining",
+      "original": "Object.entries(schema).find(\n\t\t\t([_, candidate]) => candidate.modelName === unsafeModel,\n\t\t)?.[0]",
+      "replacement": "Object.entries(schema).find(([_, candidate]) => candidate.modelName === unsafeModel)[0]",
+      "originalLine": "\t\tconst mappedModel = Object.entries(schema).find(",
+      "mutatedLine": "\t\tconst mappedModel = Object.entries(schema).find(([_, candidate]) => candidate.modelName === unsafeModel)[0]",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 47,
+      "endLine": 47,
+      "mutator": "ConditionalExpression",
+      "original": "candidate.modelName === unsafeModel",
+      "replacement": "true",
+      "originalLine": "\t\t\t([_, candidate]) => candidate.modelName === unsafeModel,",
+      "mutatedLine": "\t\t\t([_, candidate]) => true,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 50,
+      "endLine": 50,
+      "mutator": "ConditionalExpression",
+      "original": "!model || !hasField(model)",
+      "replacement": "true",
+      "originalLine": "\t\tif (!model || !hasField(model)) {",
+      "mutatedLine": "\t\tif (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 50,
+      "endLine": 50,
+      "mutator": "BooleanLiteral",
+      "original": "!model",
+      "replacement": "model",
+      "originalLine": "\t\tif (!model || !hasField(model)) {",
+      "mutatedLine": "\t\tif (model || !hasField(model)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 51,
+      "endLine": 51,
+      "mutator": "ConditionalExpression",
+      "original": "mappedModel && hasField(mappedModel)",
+      "replacement": "true",
+      "originalLine": "\t\t\tif (mappedModel && hasField(mappedModel)) {",
+      "mutatedLine": "\t\t\tif (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 51,
+      "endLine": 51,
+      "mutator": "LogicalOperator",
+      "original": "mappedModel && hasField(mappedModel)",
+      "replacement": "mappedModel || hasField(mappedModel)",
+      "originalLine": "\t\t\tif (mappedModel && hasField(mappedModel)) {",
+      "mutatedLine": "\t\t\tif (mappedModel || hasField(mappedModel)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 42,
+      "endLine": 42,
+      "mutator": "OptionalChaining",
+      "original": "Object.entries(schema).find(([_, f]) => f.modelName === model)?.[0]",
+      "replacement": "Object.entries(schema).find(([_, f]) => f.modelName === model)[0]",
+      "originalLine": "\t\tlet m = Object.entries(schema).find(([_, f]) => f.modelName === model)?.[0];",
+      "mutatedLine": "\t\tlet m = Object.entries(schema).find(([_, f]) => f.modelName === model)[0];",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 47,
+      "endLine": 47,
+      "mutator": "OptionalChaining",
+      "original": "schema[modelName]?.fields?.[fieldName]",
+      "replacement": "schema[modelName]?.fields[fieldName]",
+      "originalLine": "\t\t\tBoolean(schema[modelName]?.fields?.[fieldName]);",
+      "mutatedLine": "\t\t\tBoolean(schema[modelName]?.fields[fieldName]);",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 47,
+      "endLine": 47,
+      "mutator": "OptionalChaining",
+      "original": "schema[modelName]?.fields",
+      "replacement": "schema[modelName].fields",
+      "originalLine": "\t\t\tBoolean(schema[modelName]?.fields?.[fieldName]);",
+      "mutatedLine": "\t\t\tBoolean(schema[modelName].fields?.[fieldName]);",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 53,
+      "endLine": 53,
+      "mutator": "ConditionalExpression",
+      "original": "!hasField(defaultModelName, defaultFieldName)",
+      "replacement": "true",
+      "originalLine": "\t\tif (!hasField(defaultModelName, defaultFieldName)) {",
+      "mutatedLine": "\t\tif (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 54,
+      "endLine": 56,
+      "mutator": "OptionalChaining",
+      "original": "Object.entries(schema).find(\n\t\t\t\t([_, candidate]) => candidate.modelName === model,\n\t\t\t)?.[0]",
+      "replacement": "Object.entries(schema).find(([_, candidate]) => candidate.modelName === model)[0]",
+      "originalLine": "\t\t\tconst mappedModel = Object.entries(schema).find(",
+      "mutatedLine": "\t\t\tconst mappedModel = Object.entries(schema).find(([_, candidate]) => candidate.modelName === model)[0]",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 55,
+      "endLine": 55,
+      "mutator": "ConditionalExpression",
+      "original": "candidate.modelName === model",
+      "replacement": "true",
+      "originalLine": "\t\t\t\t([_, candidate]) => candidate.modelName === model,",
+      "mutatedLine": "\t\t\t\t([_, candidate]) => true,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 57,
+      "endLine": 57,
+      "mutator": "ConditionalExpression",
+      "original": "mappedModel && hasField(mappedModel, defaultFieldName)",
+      "replacement": "true",
+      "originalLine": "\t\t\tif (mappedModel && hasField(mappedModel, defaultFieldName)) {",
+      "mutatedLine": "\t\t\tif (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-attributes.ts",
+      "line": 57,
+      "endLine": 57,
+      "mutator": "LogicalOperator",
+      "original": "mappedModel && hasField(mappedModel, defaultFieldName)",
+      "replacement": "mappedModel || hasField(mappedModel, defaultFieldName)",
+      "originalLine": "\t\t\tif (mappedModel && hasField(mappedModel, defaultFieldName)) {",
+      "mutatedLine": "\t\t\tif (mappedModel || hasField(mappedModel, defaultFieldName)) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 38,
+      "endLine": 42,
+      "mutator": "ConditionalExpression",
+      "original": "explicitModel &&\n\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||\n\t\t\t\tObject.entries(schema[explicitModel].fields).some(\n\t\t\t\t\t([_, field]) => field.fieldName === fieldName,\n\t\t\t\t))",
+      "replacement": "true",
+      "originalLine": "\t\t\texplicitModel &&",
+      "mutatedLine": "\t\t\ttrue",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 38,
+      "endLine": 42,
+      "mutator": "ConditionalExpression",
+      "original": "explicitModel &&\n\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||\n\t\t\t\tObject.entries(schema[explicitModel].fields).some(\n\t\t\t\t\t([_, field]) => field.fieldName === fieldName,\n\t\t\t\t))",
+      "replacement": "false",
+      "originalLine": "\t\t\texplicitModel &&",
+      "mutatedLine": "\t\t\tfalse",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 38,
+      "endLine": 42,
+      "mutator": "LogicalOperator",
+      "original": "explicitModel &&\n\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||\n\t\t\t\tObject.entries(schema[explicitModel].fields).some(\n\t\t\t\t\t([_, field]) => field.fieldName === fieldName,\n\t\t\t\t))",
+      "replacement": "explicitModel || schema[explicitModel]?.fields?.[fieldName] || Object.entries(schema[explicitModel].fields).some(([_, field]) => field.fieldName === fieldName)",
+      "originalLine": "\t\t\texplicitModel &&",
+      "mutatedLine": "\t\t\texplicitModel || schema[explicitModel]?.fields?.[fieldName] || Object.entries(schema[explicitModel].fields).some(([_, field]) => field.fieldName === fieldName)",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 39,
+      "endLine": 42,
+      "mutator": "ConditionalExpression",
+      "original": "schema[explicitModel]?.fields?.[fieldName] ||\n\t\t\t\tObject.entries(schema[explicitModel].fields).some(\n\t\t\t\t\t([_, field]) => field.fieldName === fieldName,\n\t\t\t\t)",
+      "replacement": "true",
+      "originalLine": "\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||",
+      "mutatedLine": "\t\t\t(true",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 39,
+      "endLine": 42,
+      "mutator": "LogicalOperator",
+      "original": "schema[explicitModel]?.fields?.[fieldName] ||\n\t\t\t\tObject.entries(schema[explicitModel].fields).some(\n\t\t\t\t\t([_, field]) => field.fieldName === fieldName,\n\t\t\t\t)",
+      "replacement": "schema[explicitModel]?.fields?.[fieldName] && Object.entries(schema[explicitModel].fields).some(([_, field]) => field.fieldName === fieldName)",
+      "originalLine": "\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||",
+      "mutatedLine": "\t\t\t(schema[explicitModel]?.fields?.[fieldName] && Object.entries(schema[explicitModel].fields).some(([_, field]) => field.fieldName === fieldName)",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "OptionalChaining",
+      "original": "schema[explicitModel]?.fields?.[fieldName]",
+      "replacement": "schema[explicitModel]?.fields[fieldName]",
+      "originalLine": "\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||",
+      "mutatedLine": "\t\t\t(schema[explicitModel]?.fields[fieldName] ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "OptionalChaining",
+      "original": "schema[explicitModel]?.fields",
+      "replacement": "schema[explicitModel].fields",
+      "originalLine": "\t\t\t(schema[explicitModel]?.fields?.[fieldName] ||",
+      "mutatedLine": "\t\t\t(schema[explicitModel].fields?.[fieldName] ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 40,
+      "endLine": 42,
+      "mutator": "MethodExpression",
+      "original": "Object.entries(schema[explicitModel].fields).some(\n\t\t\t\t\t([_, field]) => field.fieldName === fieldName,\n\t\t\t\t)",
+      "replacement": "Object.entries(schema[explicitModel].fields).every(([_, field]) => field.fieldName === fieldName)",
+      "originalLine": "\t\t\t\tObject.entries(schema[explicitModel].fields).some(",
+      "mutatedLine": "\t\t\t\tObject.entries(schema[explicitModel].fields).every(([_, field]) => field.fieldName === fieldName)",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 41,
+      "endLine": 41,
+      "mutator": "ArrowFunction",
+      "original": "([_, field]) => field.fieldName === fieldName",
+      "replacement": "() => undefined",
+      "originalLine": "\t\t\t\t\t([_, field]) => field.fieldName === fieldName,",
+      "mutatedLine": "\t\t\t\t\t() => undefined,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 41,
+      "endLine": 41,
+      "mutator": "ConditionalExpression",
+      "original": "field.fieldName === fieldName",
+      "replacement": "true",
+      "originalLine": "\t\t\t\t\t([_, field]) => field.fieldName === fieldName,",
+      "mutatedLine": "\t\t\t\t\t([_, field]) => true,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 41,
+      "endLine": 41,
+      "mutator": "ConditionalExpression",
+      "original": "field.fieldName === fieldName",
+      "replacement": "false",
+      "originalLine": "\t\t\t\t\t([_, field]) => field.fieldName === fieldName,",
+      "mutatedLine": "\t\t\t\t\t([_, field]) => false,",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-field-name.ts",
+      "line": 41,
+      "endLine": 41,
+      "mutator": "EqualityOperator",
+      "original": "field.fieldName === fieldName",
+      "replacement": "field.fieldName !== fieldName",
+      "originalLine": "\t\t\t\t\t([_, field]) => field.fieldName === fieldName,",
+      "mutatedLine": "\t\t\t\t\t([_, field]) => field.fieldName !== fieldName,",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 153,
+      "endLine": 154,
+      "mutator": "ArrowFunction",
+      "original": "(model: string) =>\n\t\t\tschema[model] ? model : getDefaultModelName(model)",
+      "replacement": "() => undefined",
+      "originalLine": "\t\tconst resolveSchemaModelKey = (model: string) =>",
+      "mutatedLine": "\t\tconst resolveSchemaModelKey = () => undefined",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 155,
+      "endLine": 160,
+      "mutator": "ArrowFunction",
+      "original": "(\n\t\t\treferenceModel: string,\n\t\t\ttargetModelKey: string,\n\t\t) =>\n\t\t\treferenceModel === targetModelKey ||\n\t\t\tschema[targetModelKey]?.modelName === referenceModel",
+      "replacement": "() => undefined",
+      "originalLine": "\t\tconst referencesModelMatches = (",
+      "mutatedLine": "\t\tconst referencesModelMatches = () => undefined",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 159,
+      "endLine": 160,
+      "mutator": "ConditionalExpression",
+      "original": "referenceModel === targetModelKey ||\n\t\t\tschema[targetModelKey]?.modelName === referenceModel",
+      "replacement": "true",
+      "originalLine": "\t\t\treferenceModel === targetModelKey ||",
+      "mutatedLine": "\t\t\ttrue",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 159,
+      "endLine": 160,
+      "mutator": "ConditionalExpression",
+      "original": "referenceModel === targetModelKey ||\n\t\t\tschema[targetModelKey]?.modelName === referenceModel",
+      "replacement": "false",
+      "originalLine": "\t\t\treferenceModel === targetModelKey ||",
+      "mutatedLine": "\t\t\tfalse",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 159,
+      "endLine": 160,
+      "mutator": "LogicalOperator",
+      "original": "referenceModel === targetModelKey ||\n\t\t\tschema[targetModelKey]?.modelName === referenceModel",
+      "replacement": "referenceModel === targetModelKey && schema[targetModelKey]?.modelName === referenceModel",
+      "originalLine": "\t\t\treferenceModel === targetModelKey ||",
+      "mutatedLine": "\t\t\treferenceModel === targetModelKey && schema[targetModelKey]?.modelName === referenceModel",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 159,
+      "endLine": 159,
+      "mutator": "ConditionalExpression",
+      "original": "referenceModel === targetModelKey",
+      "replacement": "false",
+      "originalLine": "\t\t\treferenceModel === targetModelKey ||",
+      "mutatedLine": "\t\t\tfalse ||",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 159,
+      "endLine": 159,
+      "mutator": "EqualityOperator",
+      "original": "referenceModel === targetModelKey",
+      "replacement": "referenceModel !== targetModelKey",
+      "originalLine": "\t\t\treferenceModel === targetModelKey ||",
+      "mutatedLine": "\t\t\treferenceModel !== targetModelKey ||",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 160,
+      "endLine": 160,
+      "mutator": "ConditionalExpression",
+      "original": "schema[targetModelKey]?.modelName === referenceModel",
+      "replacement": "false",
+      "originalLine": "\t\t\tschema[targetModelKey]?.modelName === referenceModel;",
+      "mutatedLine": "\t\t\tfalse;",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 160,
+      "endLine": 160,
+      "mutator": "EqualityOperator",
+      "original": "schema[targetModelKey]?.modelName === referenceModel",
+      "replacement": "schema[targetModelKey]?.modelName !== referenceModel",
+      "originalLine": "\t\t\tschema[targetModelKey]?.modelName === referenceModel;",
+      "mutatedLine": "\t\t\tschema[targetModelKey]?.modelName !== referenceModel;",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 160,
+      "endLine": 160,
+      "mutator": "OptionalChaining",
+      "original": "schema[targetModelKey]?.modelName",
+      "replacement": "schema[targetModelKey].modelName",
+      "originalLine": "\t\t\tschema[targetModelKey]?.modelName === referenceModel;",
+      "mutatedLine": "\t\t\tschema[targetModelKey].modelName === referenceModel;",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-field-name.ts",
+      "line": 53,
+      "endLine": 55,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\t\t\tmodel = getDefaultModelName(unsafeModel); // Just to make sure the model name is correct.\n\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t} else {",
+      "mutatedLine": "\t\t\t} else {}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 30,
+      "endLine": 32,
+      "mutator": "OptionalChaining",
+      "original": "Object.entries(schema).find(\n\t\t\t\t([_, f]) => f.modelName === pluralessModel,\n\t\t\t)?.[0]",
+      "replacement": "Object.entries(schema).find(([_, f]) => f.modelName === pluralessModel)[0]",
+      "originalLine": "\t\t\tlet m = Object.entries(schema).find(",
+      "mutatedLine": "\t\t\tlet m = Object.entries(schema).find(([_, f]) => f.modelName === pluralessModel)[0]",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "ArrowFunction",
+      "original": "([_, f]) => f.modelName === pluralessModel",
+      "replacement": "() => undefined",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t() => undefined,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "ConditionalExpression",
+      "original": "f.modelName === pluralessModel",
+      "replacement": "true",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t([_, f]) => true,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "ConditionalExpression",
+      "original": "f.modelName === pluralessModel",
+      "replacement": "false",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t([_, f]) => false,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "EqualityOperator",
+      "original": "f.modelName === pluralessModel",
+      "replacement": "f.modelName !== pluralessModel",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t([_, f]) => f.modelName !== pluralessModel,",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:20:31.273Z",
+  "placeholderEnv": [],
+  "logicLines": 64,
+  "changedSourceFiles": [
+    "packages/core/src/db/adapter/factory.ts",
+    "packages/core/src/db/adapter/get-default-field-name.ts",
+    "packages/core/src/db/adapter/get-default-model-name.ts",
+    "packages/core/src/db/adapter/get-field-attributes.ts",
+    "packages/core/src/db/adapter/get-field-name.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 50 of 80 planted changes on the changed lines (score 37.5%, threshold 60%)",
+    "threshold": 60
+  }
+}

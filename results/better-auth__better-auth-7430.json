@@ -117,5 +117,16 @@
   ],
   "node": "v22",
   "packageManager": "pnpm",
-  "unmutatedFiles": []
+  "unmutatedFiles": [],
+  "reusedFrom": "phase3 (results/phase3-selection.json), reused as-is",
+  "scan": {
+    "newTests": 4,
+    "analysed": 4,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 4 of 15 planted changes on the changed lines (score 73.33%, threshold 60%); 0 weak-assertion flags on 4 new tests",
+    "threshold": 60
+  }
 }

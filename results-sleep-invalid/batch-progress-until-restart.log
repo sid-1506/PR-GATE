@@ -1,0 +1,30 @@
+2026-12-15T20:25:17Z batch start: 50 candidates, concurrency 2, Stryker limit 15 min/package
+2026-12-15T20:25:17Z [1/50] tokens-studio/figma-plugin#3724 Phase 3 result predates the placeholder-env rule; re-running
+2026-12-15T20:34:04Z [1/50] tokens-studio/figma-plugin#3724 ran score 53.85% 7/13 flags 0 -> RED
+2026-12-15T20:34:04Z [2/50] better-auth/better-auth#7579 reusing Phase 3 result (skipped: no-logic-lines)
+2026-12-15T20:34:04Z [2/50] better-auth/better-auth#7579 skipped (no-logic-lines) flags 0 -> GREEN
+2026-12-15T20:34:04Z [3/50] tokens-studio/figma-plugin#3537 Phase 3 result predates the placeholder-env rule; re-running
+2026-12-15T20:37:42Z [3/50] tokens-studio/figma-plugin#3537 skipped (tests-fail-on-head) flags 0 -> NONE
+2026-12-15T20:37:42Z [4/50] better-auth/better-auth#7430 reusing Phase 3 result (ran)
+2026-12-15T20:37:42Z [4/50] better-auth/better-auth#7430 ran score 73.33% 11/15 flags 0 -> GREEN
+2026-12-15T20:37:42Z [5/50] tokens-studio/figma-plugin#3696 Phase 3 result predates the placeholder-env rule; re-running
+2026-12-15T20:55:38Z [5/50] tokens-studio/figma-plugin#3696 skipped (mutation-time-limit) flags 0 -> NONE
+2026-12-15T20:55:38Z [6/50] tokens-studio/figma-plugin#3685 reusing Phase 3 result (skipped: no-logic-lines)
+2026-12-15T20:55:39Z [6/50] tokens-studio/figma-plugin#3685 skipped (no-logic-lines) flags 0 -> GREEN
+2026-12-15T20:55:39Z [7/50] tokens-studio/figma-plugin#3586 running ...
+2026-12-15T21:11:21Z [7/50] tokens-studio/figma-plugin#3586 ran score 62.5% 25/40 flags 0 -> GREEN
+2026-12-15T21:11:21Z [8/50] tokens-studio/figma-plugin#3621 running ...
+2026-12-15T21:21:34Z [8/50] tokens-studio/figma-plugin#3621 ran score 94.12% 16/17 flags 0 -> GREEN
+2026-12-15T21:21:34Z [9/50] tokens-studio/figma-plugin#3763 running ...
+2026-12-15T21:33:51Z [9/50] tokens-studio/figma-plugin#3763 ran score 71.43% 10/14 flags 0 -> GREEN
+2026-12-15T21:33:51Z [10/50] tokens-studio/figma-plugin#3533 running ...
+2026-12-16T00:56:23Z [10/50] tokens-studio/figma-plugin#3533 skipped (mutation-time-limit) flags 0 -> NONE
+2026-12-16T00:56:23Z [11/50] giselles-ai/giselle#970 reusing Phase 3 result (skipped: no-logic-lines)
+2026-12-16T00:56:23Z [11/50] giselles-ai/giselle#970 skipped (no-logic-lines) flags 0 -> GREEN
+2026-12-16T00:56:23Z [12/50] scalar/scalar#8424 running ...
+2026-12-16T01:40:49Z [12/50] scalar/scalar#8424 skipped (install-failed) flags 0 -> NONE
+2026-12-16T01:40:49Z [13/50] better-auth/better-auth#8112 running ...
+2026-12-16T02:41:57Z [13/50] better-auth/better-auth#8112 skipped (mutation-time-limit) flags 0 -> NONE
+2026-12-16T02:41:57Z [14/50] giselles-ai/giselle#1162 reusing Phase 3 result (ran)
+2026-12-16T02:41:57Z [14/50] giselles-ai/giselle#1162 ran score 20% 2/10 flags 0 -> RED
+2026-12-16T02:41:57Z [15/50] scalar/scalar#8404 running ...

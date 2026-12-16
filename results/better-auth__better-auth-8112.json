@@ -1,0 +1,206 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 8112,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/better-auth/better-auth/pull/8112",
+  "head": "fce3f70b97c65deb279fabffa3d3f31b56149a42",
+  "base": "9c78e5cb18945077e03697c42a7c35037ab81a86",
+  "mergeBase": "9c78e5cb18945077e03697c42a7c35037ab81a86",
+  "status": "ran",
+  "timings": {
+    "installMs": 25147,
+    "buildMs": 1803,
+    "testMs": 821,
+    "mutationMs": 4184,
+    "totalMs": 55086,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/core",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/core/src/db/adapter/factory.ts",
+        "packages/core/src/db/adapter/get-default-field-name.ts",
+        "packages/core/src/db/adapter/get-default-model-name.ts",
+        "packages/core/src/db/adapter/get-field-name.ts",
+        "packages/core/src/db/adapter/get-model-name.ts",
+        "packages/core/src/db/get-tables.ts"
+      ],
+      "mutateRanges": [
+        "src/db/adapter/factory.ts:155-156",
+        "src/db/adapter/factory.ts:608-609",
+        "src/db/adapter/factory.ts:614-619",
+        "src/db/adapter/factory.ts:630-630",
+        "src/db/adapter/factory.ts:664-664",
+        "src/db/adapter/factory.ts:669-669",
+        "src/db/adapter/factory.ts:677-677",
+        "src/db/adapter/factory.ts:682-682",
+        "src/db/adapter/get-default-field-name.ts:40-42",
+        "src/db/adapter/get-default-model-name.ts:27-29",
+        "src/db/adapter/get-default-model-name.ts:31-31",
+        "src/db/adapter/get-default-model-name.ts:39-39",
+        "src/db/adapter/get-default-model-name.ts:41-41",
+        "src/db/adapter/get-field-name.ts:36-36",
+        "src/db/adapter/get-model-name.ts:21-23",
+        "src/db/get-tables.ts:4-5",
+        "src/db/get-tables.ts:101-101",
+        "src/db/get-tables.ts:117-117",
+        "src/db/get-tables.ts:182-182"
+      ],
+      "tests": {
+        "total": 61,
+        "passed": 61,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 27,
+        "killed": 19,
+        "survived": 2,
+        "noCoverage": 6,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 70.37
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 27,
+    "killed": 19,
+    "survived": 2,
+    "noCoverage": 6,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 70.37
+  },
+  "survivors": [
+    {
+      "file": "packages/core/src/db/adapter/factory.ts",
+      "line": 617,
+      "endLine": 618,
+      "mutator": "ConditionalExpression",
+      "original": "resolveSchemaModelKey(fieldAttributes.references.model) ===\n\t\t\t\t\t\t\t\tdefaultBaseModelName",
+      "replacement": "true",
+      "originalLine": "\t\t\t\t\t\t\tresolveSchemaModelKey(fieldAttributes.references.model) ===",
+      "mutatedLine": "\t\t\t\t\t\t\ttrue",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-model-name.ts",
+      "line": 22,
+      "endLine": 22,
+      "mutator": "OptionalChaining",
+      "original": "schema[defaultModelKey]?.modelName",
+      "replacement": "schema[defaultModelKey].modelName",
+      "originalLine": "\t\tconst resolvedModelName = schema[defaultModelKey]?.modelName || model;",
+      "mutatedLine": "\t\tconst resolvedModelName = schema[defaultModelKey].modelName || model;",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 27,
+      "endLine": 29,
+      "mutator": "OptionalChaining",
+      "original": "Object.entries(schema).find(\n\t\t\t\t([_, f]) => f.modelName === pluralessModel,\n\t\t\t)?.[0]",
+      "replacement": "Object.entries(schema).find(([_, f]) => f.modelName === pluralessModel)[0]",
+      "originalLine": "\t\t\tlet m = Object.entries(schema).find(",
+      "mutatedLine": "\t\t\tlet m = Object.entries(schema).find(([_, f]) => f.modelName === pluralessModel)[0]",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 28,
+      "endLine": 28,
+      "mutator": "ArrowFunction",
+      "original": "([_, f]) => f.modelName === pluralessModel",
+      "replacement": "() => undefined",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t() => undefined,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 28,
+      "endLine": 28,
+      "mutator": "ConditionalExpression",
+      "original": "f.modelName === pluralessModel",
+      "replacement": "true",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t([_, f]) => true,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 28,
+      "endLine": 28,
+      "mutator": "ConditionalExpression",
+      "original": "f.modelName === pluralessModel",
+      "replacement": "false",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t([_, f]) => false,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-default-model-name.ts",
+      "line": 28,
+      "endLine": 28,
+      "mutator": "EqualityOperator",
+      "original": "f.modelName === pluralessModel",
+      "replacement": "f.modelName !== pluralessModel",
+      "originalLine": "\t\t\t\t([_, f]) => f.modelName === pluralessModel,",
+      "mutatedLine": "\t\t\t\t([_, f]) => f.modelName !== pluralessModel,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/core/src/db/adapter/get-model-name.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "StringLiteral",
+      "original": "`${resolvedModelName}s`",
+      "replacement": "``",
+      "originalLine": "\t\treturn usePlural ? `${resolvedModelName}s` : resolvedModelName;",
+      "mutatedLine": "\t\treturn usePlural ? `` : resolvedModelName;",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:18:42.207Z",
+  "placeholderEnv": [],
+  "logicLines": 31,
+  "changedSourceFiles": [
+    "packages/core/src/db/adapter/factory.ts",
+    "packages/core/src/db/adapter/get-default-field-name.ts",
+    "packages/core/src/db/adapter/get-default-model-name.ts",
+    "packages/core/src/db/adapter/get-field-name.ts",
+    "packages/core/src/db/adapter/get-model-name.ts",
+    "packages/core/src/db/get-tables.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 5,
+    "analysed": 5,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 8 of 27 planted changes on the changed lines (score 70.37%, threshold 60%); 0 weak-assertion flags on 5 new tests",
+    "threshold": 60
+  }
+}

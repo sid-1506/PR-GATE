@@ -1,0 +1,46 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3529,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/3529",
+  "head": "90ff429d2ff688c70eff250470e1dccb679a40cf",
+  "base": "01a4458786ca55e776b3fef2d14d81fabc4e61e4",
+  "mergeBase": "01a4458786ca55e776b3fef2d14d81fabc4e61e4",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 978
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:22:39.065Z",
+  "placeholderEnv": [],
+  "logicLines": 0,
+  "changedSourceFiles": [],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "0 logic line(s) in 0 changed source file(s)"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "no changed logic to mutate (no-logic-lines); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

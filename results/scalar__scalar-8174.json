@@ -1,0 +1,71 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8174,
+  "agent": "Claude_Code",
+  "url": "https://github.com/scalar/scalar/pull/8174",
+  "head": "33d6e752850eb8c298a7e166735890cffc6b3f55",
+  "base": "b7f9b13b20f1d5d983728262076b3a1a464c2967",
+  "mergeBase": "b7f9b13b20f1d5d983728262076b3a1a464c2967",
+  "status": "skipped",
+  "timings": {
+    "installMs": 46321,
+    "buildMs": 96948,
+    "testMs": 419858,
+    "mutationMs": null,
+    "totalMs": 595199,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/api-client",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/security-scheme.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 3535,
+        "passed": 3472,
+        "failed": 12,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:44:28.369Z",
+  "placeholderEnv": [],
+  "logicLines": 3,
+  "changedSourceFiles": [
+    "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/security-scheme.ts",
+    "packages/types/src/api-reference/authentication-configuration.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/api-client: exit 1, 12 failed of 3535; failing files: src/libs/send-request/create-fetch-auth.test.ts, src/libs/send-request/create-request-operation.test.ts, src/v2/features/modal/Modal.test.ts, src/v2/features/app/hooks/use-document-watcher.test.ts, ..."
+  },
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/api-client: exit 1, 12 failed of 3535; failing files: src/libs/send-request/create-fetch-auth.test.ts, src/libs/send-request/create-request-operation.test.ts, src/v2/features/modal/Modal.test.ts, src/v2/features/app/hooks/use-document-watcher.test.ts, ...); 0 weak-assertion flags on 3 new tests",
+    "threshold": 60
+  }
+}

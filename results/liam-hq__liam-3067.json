@@ -1,0 +1,104 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3067,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/3067",
+  "head": "c7d003248f349fb84f75c58463841c541b8fd886",
+  "base": "4e6bdf010e9c8d53ffd85cce5908baba289be2b4",
+  "mergeBase": "5083a67062a2743346d2c3a603dc57aff43952f5",
+  "status": "ran",
+  "timings": {
+    "installMs": 15783,
+    "buildMs": 5255,
+    "testMs": 4623,
+    "mutationMs": 5631,
+    "totalMs": 49960,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "frontend/packages/schema",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "frontend/packages/schema/src/parser/tbls/parser.ts"
+      ],
+      "mutateRanges": [
+        "src/parser/tbls/parser.ts:4-4",
+        "src/parser/tbls/parser.ts:9-9",
+        "src/parser/tbls/parser.ts:333-364",
+        "src/parser/tbls/parser.ts:422-423",
+        "src/parser/tbls/parser.ts:427-427"
+      ],
+      "tests": {
+        "total": 440,
+        "passed": 440,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 11,
+        "killed": 10,
+        "survived": 1,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 90.91
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 11,
+    "killed": 10,
+    "survived": 1,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 90.91
+  },
+  "survivors": [
+    {
+      "file": "frontend/packages/schema/src/parser/tbls/parser.ts",
+      "line": 351,
+      "endLine": 351,
+      "mutator": "StringLiteral",
+      "original": "'.'",
+      "replacement": "\"\"",
+      "originalLine": "    const enumName = tblsEnum.name.includes('.')",
+      "mutatedLine": "    const enumName = tblsEnum.name.includes(\"\")",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:24:22.014Z",
+  "placeholderEnv": [],
+  "logicLines": 17,
+  "changedSourceFiles": [
+    "frontend/packages/schema/src/parser/tbls/parser.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 1 of 11 planted changes on the changed lines (score 90.91%, threshold 60%); 0 weak-assertion flags on 3 new tests",
+    "threshold": 60
+  }
+}

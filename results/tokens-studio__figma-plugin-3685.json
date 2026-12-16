@@ -32,5 +32,16 @@
   "skip": {
     "code": "no-logic-lines",
     "detail": "1 logic line(s) in 1 changed source file(s)"
+  },
+  "reusedFrom": "phase3 (results/phase3-selection.json), reused as-is",
+  "scan": {
+    "newTests": 2,
+    "analysed": 2,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "no changed logic to mutate (no-logic-lines); 0 weak-assertion flags on 2 new tests",
+    "threshold": 60
   }
 }

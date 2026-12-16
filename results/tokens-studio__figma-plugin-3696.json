@@ -10,27 +10,36 @@
   "mergeBase": "6b921911c39a3ac2ef8512799e3f191af66a0e47",
   "status": "skipped",
   "timings": {
-    "installMs": 34778,
-    "testMs": 32109,
-    "mutationMs": null,
-    "totalMs": 67329
+    "installMs": 43619,
+    "buildMs": 0,
+    "testMs": 107209,
+    "mutationMs": 900094,
+    "totalMs": 1075715,
+    "installReused": false
   },
   "packages": [
     {
       "dir": "packages/tokens-studio-for-figma",
       "runner": "jest",
+      "runnerVersion": "29.7.0",
       "changedSourceFiles": [
         "packages/tokens-studio-for-figma/src/app/hooks/usePropertiesForType.ts",
         "packages/tokens-studio-for-figma/src/constants/Properties.ts",
         "packages/tokens-studio-for-figma/src/plugin/applyBooleanTokenValuesOnNode.ts",
         "packages/tokens-studio-for-figma/src/utils/mapTokensToVariableInfo.ts"
       ],
-      "mutateRanges": [],
+      "mutateRanges": [
+        "src/app/hooks/usePropertiesForType.ts:232-232",
+        "src/constants/Properties.ts:51-51",
+        "src/plugin/applyBooleanTokenValuesOnNode.ts:22-44",
+        "src/utils/mapTokensToVariableInfo.ts:11-11"
+      ],
       "tests": {
         "total": 1522,
-        "passed": 1517,
-        "failed": 5,
-        "exitCode": 1
+        "passed": 1522,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": true
       },
       "mutation": null
     }
@@ -43,7 +52,14 @@
     "timeLimitMin": 15,
     "strykerVersion": "10.1.1"
   },
-  "finishedAt": "2026-12-15T19:06:19.824Z",
+  "finishedAt": "2026-12-15T20:55:38.617Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
   "logicLines": 20,
   "changedSourceFiles": [
     "packages/tokens-studio-for-figma/src/app/hooks/usePropertiesForType.ts",
@@ -55,7 +71,17 @@
   "packageManager": "yarn",
   "unmutatedFiles": [],
   "skip": {
-    "code": "tests-fail-on-head",
-    "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1522; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+    "code": "mutation-time-limit",
+    "detail": "packages/tokens-studio-for-figma: exceeded 15 min, partial results discarded"
+  },
+  "scan": {
+    "newTests": 10,
+    "analysed": 10,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (mutation-time-limit: packages/tokens-studio-for-figma: exceeded 15 min, partial results discarded); 0 weak-assertion flags on 10 new tests",
+    "threshold": 60
   }
 }

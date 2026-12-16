@@ -1,0 +1,104 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 1240,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/giselles-ai/giselle/pull/1240",
+  "head": "fea0ef14eea7fc2caca692a9ba2611cfded9d3ed",
+  "base": "8ed08d47ba0059bb608eeb752420c53413baaf8f",
+  "mergeBase": "a0c4f52a8aa4a0f949e0cfed75e83d1798ae3ffb",
+  "status": "skipped",
+  "timings": {
+    "installMs": 11663,
+    "buildMs": 25851,
+    "testMs": 1861,
+    "mutationMs": 2781,
+    "totalMs": 59601,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/giselle-engine",
+      "runner": "vitest",
+      "runnerVersion": "3.1.4",
+      "changedSourceFiles": [
+        "packages/giselle-engine/src/core/secrets/add-secret.ts",
+        "packages/giselle-engine/src/core/secrets/decrypt-secret.ts",
+        "packages/giselle-engine/src/core/types.ts"
+      ],
+      "mutateRanges": [
+        "src/core/secrets/add-secret.ts:17-17",
+        "src/core/secrets/decrypt-secret.ts:17-17",
+        "src/core/types.ts:28-28",
+        "src/core/types.ts:104-104"
+      ],
+      "tests": {
+        "total": 80,
+        "passed": 80,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 0,
+        "killed": 0,
+        "survived": 0,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": null
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 0,
+    "killed": 0,
+    "survived": 0,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": null
+  },
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:28:58.544Z",
+  "placeholderEnv": [],
+  "logicLines": 31,
+  "changedSourceFiles": [
+    "apps/playground/giselle-engine.ts",
+    "apps/playground/lib/vault-driver.ts",
+    "packages/giselle-engine/src/core/secrets/add-secret.ts",
+    "packages/giselle-engine/src/core/secrets/decrypt-secret.ts",
+    "packages/giselle-engine/src/core/types.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [
+    "apps/playground/giselle-engine.ts",
+    "apps/playground/lib/vault-driver.ts"
+  ],
+  "skip": {
+    "code": "fewer-than-3-mutants",
+    "detail": "Stryker generated 0 mutant(s) on the changed lines"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "no changed logic to mutate (fewer-than-3-mutants); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

@@ -66,5 +66,16 @@
   "skip": {
     "code": "tests-fail-on-head",
     "detail": "frontend/internal-packages/agent: exit 1, 3 failed of 259; failing files: src/workflow/nodes/validateInitialSchemaNode.test.ts"
+  },
+  "reusedFrom": "phase3 (results/phase3-selection.json), reused as-is",
+  "scan": {
+    "newTests": 4,
+    "analysed": 4,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: frontend/internal-packages/agent: exit 1, 3 failed of 259; failing files: src/workflow/nodes/validateInitialSchemaNode.test.ts); 0 weak-assertion flags on 4 new tests",
+    "threshold": 60
   }
 }

@@ -10,15 +10,18 @@
   "mergeBase": "4ada03ddd8bd94880879622c2157c87f79537545",
   "status": "skipped",
   "timings": {
-    "installMs": 34269,
-    "testMs": 32267,
+    "installMs": 48530,
+    "buildMs": 0,
+    "testMs": 151099,
     "mutationMs": null,
-    "totalMs": 67001
+    "totalMs": 218482,
+    "installReused": false
   },
   "packages": [
     {
       "dir": "packages/tokens-studio-for-figma",
       "runner": "jest",
+      "runnerVersion": "29.7.0",
       "changedSourceFiles": [
         "packages/tokens-studio-for-figma/src/app/components/FigmaVariableForm.tsx",
         "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
@@ -31,9 +34,10 @@
       "mutateRanges": [],
       "tests": {
         "total": 1404,
-        "passed": 1396,
-        "failed": 8,
-        "exitCode": 1
+        "passed": 1398,
+        "failed": 6,
+        "exitCode": 1,
+        "retried": true
       },
       "mutation": null
     }
@@ -46,7 +50,14 @@
     "timeLimitMin": 15,
     "strykerVersion": "10.1.1"
   },
-  "finishedAt": "2026-12-15T19:05:12.494Z",
+  "finishedAt": "2026-12-15T20:37:42.633Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
   "logicLines": 49,
   "changedSourceFiles": [
     "packages/tokens-studio-for-figma/src/app/components/FigmaVariableForm.tsx",
@@ -62,6 +73,16 @@
   "unmutatedFiles": [],
   "skip": {
     "code": "tests-fail-on-head",
-    "detail": "packages/tokens-studio-for-figma: exit 1, 8 failed of 1404; failing files: src/plugin/updateVariables.test.ts, src/utils/checkIfTokenCanCreateVariable.test.ts, src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+    "detail": "packages/tokens-studio-for-figma: exit 1, 6 failed of 1404; failing files: src/utils/checkIfTokenCanCreateVariable.test.ts, src/plugin/updateVariables.test.ts, src/app/components/ImportedTokensDialog.test.tsx, src/utils/TokenResolver.test.ts"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/tokens-studio-for-figma: exit 1, 6 failed of 1404; failing files: src/utils/checkIfTokenCanCreateVariable.test.ts, src/plugin/updateVariables.test.ts, src/app/components/ImportedTokensDialog.test.tsx, src/utils/TokenResolver.test.ts); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
   }
 }

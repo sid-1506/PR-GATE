@@ -1,0 +1,70 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 6189,
+  "agent": "Claude_Code",
+  "url": "https://github.com/scalar/scalar/pull/6189",
+  "head": "2617a2e727c55c8a52154c7ed88b28a916a5a4c3",
+  "base": "244edda0d3b5a8333ef7175c50a3e19a5404183a",
+  "mergeBase": "e75af2bb5fc7a71323de09055f42f67e294d1c7f",
+  "status": "skipped",
+  "timings": {
+    "installMs": 183876,
+    "buildMs": 102742,
+    "testMs": 58799,
+    "mutationMs": null,
+    "totalMs": 368064,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/api-client",
+      "runner": "vitest",
+      "runnerVersion": "1.6.1",
+      "changedSourceFiles": [
+        "packages/api-client/src/libs/get-request-uid-by-path-method.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 697,
+        "passed": 694,
+        "failed": 3,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T06:17:19.642Z",
+  "placeholderEnv": [],
+  "logicLines": 15,
+  "changedSourceFiles": [
+    "packages/api-client/src/libs/get-request-uid-by-path-method.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/api-client: exit 1, 3 failed of 697; failing files: src/libs/send-request/create-fetch-auth.test.ts, src/libs/send-request/create-request-operation.test.ts, src/views/Components/CodeSnippet/CodeSnippet.test.ts, src/views/Components/CodeSnippet/helpers/get-snippet.test.ts"
+  },
+  "scan": {
+    "newTests": 8,
+    "analysed": 8,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/api-client: exit 1, 3 failed of 697; failing files: src/libs/send-request/create-fetch-auth.test.ts, src/libs/send-request/create-request-operation.test.ts, src/views/Components/CodeSnippet/CodeSnippet.test.ts, src/views/Components/CodeSnippet/helpers/get-snippet.test.ts); 0 weak-assertion flags on 8 new tests",
+    "threshold": 60
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3490,
+  "agent": "Claude_Code",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3490",
+  "head": "94654e5fde87e82fee76aa27819e3a18ea5cf590",
+  "base": "705979206c08a78d930183dd5a307a2c719ffb43",
+  "mergeBase": "705979206c08a78d930183dd5a307a2c719ffb43",
+  "status": "skipped",
+  "timings": {
+    "installMs": 58581,
+    "buildMs": 0,
+    "testMs": 120692,
+    "mutationMs": null,
+    "totalMs": 196804,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/TokenSetItem/TokenSetItem.tsx"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1357,
+        "passed": 1353,
+        "failed": 4,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:47:45.492Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
+  "logicLines": 31,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/TokenSetItem/TokenSetItem.tsx"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/tokens-studio-for-figma: exit 1, 4 failed of 1357; failing files: src/app/components/TokenSetItem/TokenSetItem.test.tsx, src/app/components/TokenSetSelector.test.tsx"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/tokens-studio-for-figma: exit 1, 4 failed of 1357; failing files: src/app/components/TokenSetItem/TokenSetItem.test.tsx, src/app/components/TokenSetSelector.test.tsx); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

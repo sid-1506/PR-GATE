@@ -1,0 +1,74 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 7441,
+  "agent": "Cursor",
+  "url": "https://github.com/better-auth/better-auth/pull/7441",
+  "head": "e0a6f338069be2bb70644172bf821081f517c483",
+  "base": "0e04e279697bf807a1116b30e07c8e78a63f012b",
+  "mergeBase": "0e04e279697bf807a1116b30e07c8e78a63f012b",
+  "status": "skipped",
+  "timings": {
+    "installMs": 31314,
+    "buildMs": 24090,
+    "testMs": 81426,
+    "mutationMs": 306563,
+    "totalMs": 471296,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/better-auth",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/better-auth/src/plugins/admin/routes.ts"
+      ],
+      "mutateRanges": [
+        "src/plugins/admin/routes.ts:238-240",
+        "src/plugins/admin/routes.ts:316-316",
+        "src/plugins/admin/routes.ts:378-389"
+      ],
+      "tests": {
+        "total": 1416,
+        "passed": 1406,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:36:49.983Z",
+  "placeholderEnv": [],
+  "logicLines": 12,
+  "changedSourceFiles": [
+    "packages/better-auth/src/plugins/admin/routes.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "stryker-failed",
+    "detail": "packages/better-auth: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run"
+  },
+  "scan": {
+    "newTests": 1,
+    "analysed": 1,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (stryker-failed: packages/better-auth: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run); 0 weak-assertion flags on 1 new test",
+    "threshold": 60
+  }
+}

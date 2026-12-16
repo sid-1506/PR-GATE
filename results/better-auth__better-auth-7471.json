@@ -1,0 +1,73 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 7471,
+  "agent": "Cursor",
+  "url": "https://github.com/better-auth/better-auth/pull/7471",
+  "head": "1ff3ffa0ac386d9e0ed19ffbd74a1625d1c4f05b",
+  "base": "1668a33372b2fb12ab94a56bb1bb4f94fa8b5015",
+  "mergeBase": "1668a33372b2fb12ab94a56bb1bb4f94fa8b5015",
+  "status": "skipped",
+  "timings": {
+    "installMs": 66513,
+    "buildMs": 4900,
+    "testMs": 337199,
+    "mutationMs": null,
+    "totalMs": 439931,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/better-auth",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/better-auth/src/cookies/index.ts",
+        "packages/better-auth/src/plugins/open-api/index.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1417,
+        "passed": 1401,
+        "failed": 6,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T06:11:11.161Z",
+  "placeholderEnv": [],
+  "logicLines": 4,
+  "changedSourceFiles": [
+    "packages/better-auth/src/cookies/index.ts",
+    "packages/better-auth/src/plugins/open-api/index.ts",
+    "packages/expo/src/client.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/better-auth: exit 1, 6 failed of 1417; failing files: src/plugins/oidc-provider/oidc.test.ts, src/plugins/organization/organization.test.ts, src/plugins/two-factor/two-factor.test.ts"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/better-auth: exit 1, 6 failed of 1417; failing files: src/plugins/oidc-provider/oidc.test.ts, src/plugins/organization/organization.test.ts, src/plugins/two-factor/two-factor.test.ts); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

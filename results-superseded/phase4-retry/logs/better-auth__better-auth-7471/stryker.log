@@ -1,0 +1,30 @@
+
+$ <pr-gate>/.work/node/22/bin/node ~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/bin/stryker.js run <pr-gate>/.work/logs/better-auth__better-auth-7471/stryker-packages_better_auth/stryker.config.json   (cwd ~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth)
+10:47:05 (13871) INFO ProjectReader Found 2 of 1100 file(s) to be mutated.
+10:47:05 (13871) INFO Instrumenter Instrumented 2 source file(s) with 10 mutant(s)
+10:47:06 (13871) INFO ConcurrencyTokenProvider Creating 2 test runner process(es).
+10:47:07 (13871) INFO DryRunExecutor Starting initial test run (vitest test runner with "perTest" coverage analysis). This may take a while.
+10:52:10 (13871) ERROR DryRunExecutor Initial test run timed out!
+10:52:10 (13871) ERROR Stryker Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run
+    at DryRunExecutor.validateResultCompleted (file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:76:15)
+    at DryRunExecutor.executeDryRun (file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:100:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async WorkItem.execute (file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/concurrent/pool.js:34:28)
+    at async file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/concurrent/pool.js:71:13
+10:52:10 (13871) INFO Stryker This might be a known problem with a solution documented in our troubleshooting guide.
+10:52:10 (13871) INFO Stryker You can find it at https://stryker-mutator.io/docs/stryker-js/troubleshooting/
+10:52:10 (13871) INFO Stryker Still having trouble figuring out what went wrong? Try `npx stryker run --fileLogLevel trace --logLevel debug` to get some more info.
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+Error: Something went wrong in the initial test run
+    at DryRunExecutor.validateResultCompleted (file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:76:15)
+    at DryRunExecutor.executeDryRun (file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/process/3-dry-run-executor.js:100:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async WorkItem.execute (file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/concurrent/pool.js:34:28)
+    at async file://~/.cache/pr-gate/trees/better-auth__better-auth-7471/packages/better-auth/.pr-gate-stryker/node_modules/@stryker-mutator/core/dist/src/concurrent/pool.js:71:13
+
+Node.js v22.24.0
+
+[exit 1 after 307238 ms]

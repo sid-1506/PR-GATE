@@ -1,0 +1,193 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 2510,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/2510",
+  "head": "a32866dc47c3fc518411b31430987e9bcb3f1f7a",
+  "base": "6b436066fe07799665f87b65625caff8bc5fcc76",
+  "mergeBase": "6b436066fe07799665f87b65625caff8bc5fcc76",
+  "status": "ran",
+  "timings": {
+    "installMs": 43041,
+    "buildMs": 2132,
+    "testMs": 10939,
+    "mutationMs": 22968,
+    "totalMs": 52678,
+    "installReused": true
+  },
+  "packages": [
+    {
+      "dir": "frontend/internal-packages/agent",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/analyzeRequirementsNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/designSchemaNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/executeDdlNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/finalizeArtifactsNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/generateUsecaseNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/prepareDmlNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/reviewDeliverablesNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/saveUserMessageNode.ts",
+        "frontend/internal-packages/agent/src/chat/workflow/nodes/validateSchemaNode.ts",
+        "frontend/internal-packages/agent/src/deepModeling.ts",
+        "frontend/internal-packages/agent/src/langchain/agents/dmlGenerationAgent/agent.ts"
+      ],
+      "mutateRanges": [
+        "src/chat/workflow/nodes/analyzeRequirementsNode.ts:26-26",
+        "src/chat/workflow/nodes/analyzeRequirementsNode.ts:37-37",
+        "src/chat/workflow/nodes/analyzeRequirementsNode.ts:87-87",
+        "src/chat/workflow/nodes/designSchemaNode.ts:52-52",
+        "src/chat/workflow/nodes/designSchemaNode.ts:180-180",
+        "src/chat/workflow/nodes/designSchemaNode.ts:184-184",
+        "src/chat/workflow/nodes/designSchemaNode.ts:187-187",
+        "src/chat/workflow/nodes/designSchemaNode.ts:213-213",
+        "src/chat/workflow/nodes/executeDdlNode.ts:25-25",
+        "src/chat/workflow/nodes/finalizeArtifactsNode.ts:116-116",
+        "src/chat/workflow/nodes/finalizeArtifactsNode.ts:124-124",
+        "src/chat/workflow/nodes/generateUsecaseNode.ts:56-56",
+        "src/chat/workflow/nodes/generateUsecaseNode.ts:90-90",
+        "src/chat/workflow/nodes/generateUsecaseNode.ts:137-137",
+        "src/chat/workflow/nodes/prepareDmlNode.ts:58-58",
+        "src/chat/workflow/nodes/prepareDmlNode.ts:82-82",
+        "src/chat/workflow/nodes/saveUserMessageNode.ts:20-20",
+        "src/langchain/agents/dmlGenerationAgent/agent.ts:27-27"
+      ],
+      "tests": {
+        "total": 27,
+        "passed": 27,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 6,
+        "killed": 0,
+        "survived": 4,
+        "noCoverage": 2,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 0
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 6,
+    "killed": 0,
+    "survived": 4,
+    "noCoverage": 2,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 0
+  },
+  "survivors": [
+    {
+      "file": "frontend/internal-packages/agent/src/chat/workflow/nodes/analyzeRequirementsNode.ts",
+      "line": 37,
+      "endLine": 37,
+      "mutator": "StringLiteral",
+      "original": "'analyzeRequirementsNode'",
+      "replacement": "\"\"",
+      "originalLine": "  const retryCount = state.retryCount['analyzeRequirementsNode'] ?? 0",
+      "mutatedLine": "  const retryCount = state.retryCount[\"\"] ?? 0",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/chat/workflow/nodes/analyzeRequirementsNode.ts",
+      "line": 37,
+      "endLine": 37,
+      "mutator": "LogicalOperator",
+      "original": "state.retryCount['analyzeRequirementsNode'] ?? 0",
+      "replacement": "state.retryCount['analyzeRequirementsNode'] && 0",
+      "originalLine": "  const retryCount = state.retryCount['analyzeRequirementsNode'] ?? 0",
+      "mutatedLine": "  const retryCount = state.retryCount['analyzeRequirementsNode'] && 0",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/chat/workflow/nodes/generateUsecaseNode.ts",
+      "line": 90,
+      "endLine": 90,
+      "mutator": "LogicalOperator",
+      "original": "state.retryCount['generateUsecaseNode'] ?? 0",
+      "replacement": "state.retryCount['generateUsecaseNode'] && 0",
+      "originalLine": "  const retryCount = state.retryCount['generateUsecaseNode'] ?? 0",
+      "mutatedLine": "  const retryCount = state.retryCount['generateUsecaseNode'] && 0",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/chat/workflow/nodes/generateUsecaseNode.ts",
+      "line": 90,
+      "endLine": 90,
+      "mutator": "StringLiteral",
+      "original": "'generateUsecaseNode'",
+      "replacement": "\"\"",
+      "originalLine": "  const retryCount = state.retryCount['generateUsecaseNode'] ?? 0",
+      "mutatedLine": "  const retryCount = state.retryCount[\"\"] ?? 0",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "frontend/internal-packages/agent/src/chat/workflow/nodes/analyzeRequirementsNode.ts",
+      "line": 87,
+      "endLine": 87,
+      "mutator": "ArithmeticOperator",
+      "original": "retryCount + 1",
+      "replacement": "retryCount - 1",
+      "originalLine": "          ['analyzeRequirementsNode']: retryCount + 1,",
+      "mutatedLine": "          ['analyzeRequirementsNode']: retryCount - 1,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/chat/workflow/nodes/generateUsecaseNode.ts",
+      "line": 137,
+      "endLine": 137,
+      "mutator": "ArithmeticOperator",
+      "original": "retryCount + 1",
+      "replacement": "retryCount - 1",
+      "originalLine": "          ['generateUsecaseNode']: retryCount + 1,",
+      "mutatedLine": "          ['generateUsecaseNode']: retryCount - 1,",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:23:31.913Z",
+  "placeholderEnv": [],
+  "logicLines": 17,
+  "changedSourceFiles": [
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/analyzeRequirementsNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/designSchemaNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/executeDdlNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/finalizeArtifactsNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/generateUsecaseNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/prepareDmlNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/reviewDeliverablesNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/saveUserMessageNode.ts",
+    "frontend/internal-packages/agent/src/chat/workflow/nodes/validateSchemaNode.ts",
+    "frontend/internal-packages/agent/src/deepModeling.ts",
+    "frontend/internal-packages/agent/src/langchain/agents/dmlGenerationAgent/agent.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 6 of 6 planted changes on the changed lines (score 0%, threshold 60%)",
+    "threshold": 60
+  }
+}

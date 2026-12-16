@@ -1,0 +1,115 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 8544,
+  "agent": "Claude_Code",
+  "url": "https://github.com/better-auth/better-auth/pull/8544",
+  "head": "e24463ba139d2d82c0137eafa86f86cb306b2877",
+  "base": "271af9bafce6a94416d329974f2dbc14d931271a",
+  "mergeBase": "271af9bafce6a94416d329974f2dbc14d931271a",
+  "status": "ran",
+  "timings": {
+    "installMs": 58070,
+    "buildMs": 43350,
+    "testMs": 16729,
+    "mutationMs": 51545,
+    "totalMs": 229451,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/oauth-provider",
+      "runner": "vitest",
+      "runnerVersion": "4.0.18",
+      "changedSourceFiles": [
+        "packages/oauth-provider/src/authorize.ts",
+        "packages/oauth-provider/src/metadata.ts"
+      ],
+      "mutateRanges": [
+        "src/authorize.ts:281-293",
+        "src/authorize.ts:400-412",
+        "src/metadata.ts:103-109"
+      ],
+      "tests": {
+        "total": 213,
+        "passed": 213,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 20,
+        "killed": 18,
+        "survived": 2,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 90
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 20,
+    "killed": 18,
+    "survived": 2,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 90
+  },
+  "survivors": [
+    {
+      "file": "packages/oauth-provider/src/authorize.ts",
+      "line": 288,
+      "endLine": 288,
+      "mutator": "StringLiteral",
+      "original": "\"Authentication required but prompt is none\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\t\t\"Authentication required but prompt is none\",",
+      "mutatedLine": "\t\t\t\t\t\"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/oauth-provider/src/authorize.ts",
+      "line": 407,
+      "endLine": 407,
+      "mutator": "StringLiteral",
+      "original": "\"Consent required but prompt is none\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\t\t\"Consent required but prompt is none\",",
+      "mutatedLine": "\t\t\t\t\t\"\",",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:51:37.031Z",
+  "placeholderEnv": [],
+  "logicLines": 31,
+  "changedSourceFiles": [
+    "packages/oauth-provider/src/authorize.ts",
+    "packages/oauth-provider/src/metadata.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 2 of 20 planted changes on the changed lines (score 90%, threshold 60%); 0 weak-assertion flags on 3 new tests",
+    "threshold": 60
+  }
+}

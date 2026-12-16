@@ -1,0 +1,280 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3586,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3586",
+  "head": "9338e6792a6952f3aad3cd77ad786cbc77f0c347",
+  "base": "f40af01602da28dd74036fdaaf57447db1446761",
+  "mergeBase": "f40af01602da28dd74036fdaaf57447db1446761",
+  "status": "ran",
+  "timings": {
+    "installMs": 45863,
+    "buildMs": 0,
+    "testMs": 132644,
+    "mutationMs": 743887,
+    "totalMs": 942599,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/InspectorResolvedToken.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+        "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+        "packages/tokens-studio-for-figma/src/utils/color/getReferenceTokensFromGradient.ts",
+        "packages/tokens-studio-for-figma/src/utils/isColorApproximatelyEqual.ts",
+        "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts"
+      ],
+      "mutateRanges": [
+        "src/app/components/InspectorResolvedToken.tsx:71-71",
+        "src/plugin/livingDocumentation/frameUtils.ts:65-65",
+        "src/plugin/livingDocumentation/frameUtils.ts:72-72",
+        "src/plugin/livingDocumentation/frameUtils.ts:77-77",
+        "src/utils/checkIfTokenCanCreateVariable.ts:20-21",
+        "src/utils/color/getReferenceTokensFromGradient.ts:5-5",
+        "src/utils/color/getReferenceTokensFromGradient.ts:9-9",
+        "src/utils/isColorApproximatelyEqual.ts:4-4",
+        "src/utils/isColorApproximatelyEqual.ts:19-19",
+        "src/utils/isPaintEqual.ts:23-23"
+      ],
+      "tests": {
+        "total": 1471,
+        "passed": 1471,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": true
+      },
+      "mutation": {
+        "generated": 40,
+        "killed": 18,
+        "survived": 4,
+        "noCoverage": 11,
+        "timeout": 7,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 62.5
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 40,
+    "killed": 18,
+    "survived": 4,
+    "noCoverage": 11,
+    "timeout": 7,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 62.5
+  },
+  "survivors": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+      "line": 20,
+      "endLine": 20,
+      "mutator": "ConditionalExpression",
+      "original": "token.type === TokenTypes.COLOR && typeof token.value === 'string'",
+      "replacement": "true",
+      "originalLine": "    if (token.type === TokenTypes.COLOR && typeof token.value === 'string'",
+      "mutatedLine": "    if (true",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+      "line": 20,
+      "endLine": 20,
+      "mutator": "LogicalOperator",
+      "original": "token.type === TokenTypes.COLOR && typeof token.value === 'string'",
+      "replacement": "token.type === TokenTypes.COLOR || typeof token.value === 'string'",
+      "originalLine": "    if (token.type === TokenTypes.COLOR && typeof token.value === 'string'",
+      "mutatedLine": "    if (token.type === TokenTypes.COLOR || typeof token.value === 'string'",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+      "line": 20,
+      "endLine": 20,
+      "mutator": "ConditionalExpression",
+      "original": "token.type === TokenTypes.COLOR",
+      "replacement": "true",
+      "originalLine": "    if (token.type === TokenTypes.COLOR && typeof token.value === 'string'",
+      "mutatedLine": "    if (true && typeof token.value === 'string'",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+      "line": 20,
+      "endLine": 20,
+      "mutator": "ConditionalExpression",
+      "original": "typeof token.value === 'string'",
+      "replacement": "true",
+      "originalLine": "    if (token.type === TokenTypes.COLOR && typeof token.value === 'string'",
+      "mutatedLine": "    if (token.type === TokenTypes.COLOR && true",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+      "line": 65,
+      "endLine": 65,
+      "mutator": "StringLiteral",
+      "original": "'Aa'",
+      "replacement": "\"\"",
+      "originalLine": "      textNode.characters = 'Aa';",
+      "mutatedLine": "      textNode.characters = \"\";",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+      "line": 77,
+      "endLine": 77,
+      "mutator": "StringLiteral",
+      "original": "'Aa'",
+      "replacement": "\"\"",
+      "originalLine": "      textNode.characters = 'Aa';",
+      "mutatedLine": "      textNode.characters = \"\";",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "ConditionalExpression",
+      "original": "paint1.type === 'GRADIENT_RADIAL'",
+      "replacement": "false",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || false || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "EqualityOperator",
+      "original": "paint1.type === 'GRADIENT_RADIAL'",
+      "replacement": "paint1.type !== 'GRADIENT_RADIAL'",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type !== 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "StringLiteral",
+      "original": "'GRADIENT_RADIAL'",
+      "replacement": "\"\"",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === \"\" || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "ConditionalExpression",
+      "original": "paint1.type === 'GRADIENT_ANGULAR'",
+      "replacement": "false",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || false || paint1.type === 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "EqualityOperator",
+      "original": "paint1.type === 'GRADIENT_ANGULAR'",
+      "replacement": "paint1.type !== 'GRADIENT_ANGULAR'",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type !== 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "StringLiteral",
+      "original": "'GRADIENT_ANGULAR'",
+      "replacement": "\"\"",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === \"\" || paint1.type === 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "ConditionalExpression",
+      "original": "paint1.type === 'GRADIENT_DIAMOND'",
+      "replacement": "false",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || false)",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "EqualityOperator",
+      "original": "paint1.type === 'GRADIENT_DIAMOND'",
+      "replacement": "paint1.type !== 'GRADIENT_DIAMOND'",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type !== 'GRADIENT_DIAMOND')",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts",
+      "line": 23,
+      "endLine": 23,
+      "mutator": "StringLiteral",
+      "original": "'GRADIENT_DIAMOND'",
+      "replacement": "\"\"",
+      "originalLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === 'GRADIENT_DIAMOND')",
+      "mutatedLine": "      if ((paint1.type === 'GRADIENT_LINEAR' || paint1.type === 'GRADIENT_RADIAL' || paint1.type === 'GRADIENT_ANGULAR' || paint1.type === \"\")",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T21:11:21.700Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
+  "logicLines": 6,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/InspectorResolvedToken.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/frameUtils.ts",
+    "packages/tokens-studio-for-figma/src/utils/checkIfTokenCanCreateVariable.ts",
+    "packages/tokens-studio-for-figma/src/utils/color/getReferenceTokensFromGradient.ts",
+    "packages/tokens-studio-for-figma/src/utils/isColorApproximatelyEqual.ts",
+    "packages/tokens-studio-for-figma/src/utils/isPaintEqual.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 15 of 40 planted changes on the changed lines (score 62.5%, threshold 60%); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

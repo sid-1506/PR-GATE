@@ -1,0 +1,51 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 6189,
+  "agent": "Claude_Code",
+  "url": "https://github.com/scalar/scalar/pull/6189",
+  "head": "2617a2e727c55c8a52154c7ed88b28a916a5a4c3",
+  "base": "244edda0d3b5a8333ef7175c50a3e19a5404183a",
+  "mergeBase": "e75af2bb5fc7a71323de09055f42f67e294d1c7f",
+  "status": "skipped",
+  "timings": {
+    "installMs": 4192,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 23456,
+    "installReused": false
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:52:00.847Z",
+  "placeholderEnv": [],
+  "logicLines": 15,
+  "changedSourceFiles": [
+    "packages/api-client/src/libs/get-request-uid-by-path-method.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "skip": {
+    "code": "install-failed",
+    "detail": "pnpm: exit 1 (see logs)"
+  },
+  "scan": {
+    "newTests": 8,
+    "analysed": 8,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (install-failed: pnpm: exit 1 (see logs)); 0 weak-assertion flags on 8 new tests",
+    "threshold": 60
+  }
+}

@@ -77,5 +77,27 @@ export interface MutationResult {
   survivors: Survivor[];
   noCoverage: Survivor[];
   settings: { concurrency: number; timeLimitMin: number; strykerVersion: string };
+  /** Placeholder env vars the repo's tests ran with (config/placeholder-env.json). Absent or empty: none. */
+  placeholderEnv?: { name: string; value: string; why: string }[];
   finishedAt: string;
+  /** Added by the batch runner: weak-assertion scan of the same PR. */
+  scan?: ScanBrief;
+  /** Added by the batch runner / gate. */
+  verdict?: Verdict;
+  /** Added by the batch runner when this file was produced by an earlier phase and reused as-is. */
+  reusedFrom?: string;
+}
+
+export interface ScanBrief {
+  newTests: number;
+  analysed: number;
+  flags: { file: string; line: number; rule: string; reason: string; test: string }[];
+  error?: string;
+}
+
+export interface Verdict {
+  /** NONE: the mutation check could not run, so there is no verdict from it (see reason). */
+  verdict: "RED" | "GREEN" | "NONE";
+  reason: string;
+  threshold: number;
 }

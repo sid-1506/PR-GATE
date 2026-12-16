@@ -1,0 +1,85 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8474,
+  "agent": "Cursor",
+  "url": "https://github.com/scalar/scalar/pull/8474",
+  "head": "73a205b462138842417d8bb198a7d027d38b6ecf",
+  "base": "a20c691df63f7a376cef0337cfabfa5b285ea3b0",
+  "mergeBase": "a20c691df63f7a376cef0337cfabfa5b285ea3b0",
+  "status": "skipped",
+  "timings": {
+    "installMs": 21785,
+    "buildMs": 115692,
+    "testMs": 7609,
+    "mutationMs": 5770,
+    "totalMs": 171555,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "integrations/hono",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "integrations/hono/playground/index.ts",
+        "integrations/hono/src/index.ts",
+        "integrations/hono/src/scalar.ts"
+      ],
+      "mutateRanges": [
+        "playground/index.ts:6-6",
+        "playground/index.ts:179-195",
+        "playground/index.ts:199-199",
+        "playground/index.ts:204-212",
+        "src/index.ts:1-1",
+        "src/index.ts:5-5",
+        "src/scalar.ts:2-2",
+        "src/scalar.ts:73-95",
+        "src/scalar.ts:101-101",
+        "src/scalar.ts:107-118"
+      ],
+      "tests": {
+        "total": 17,
+        "passed": 17,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:39:41.700Z",
+  "placeholderEnv": [],
+  "logicLines": 18,
+  "changedSourceFiles": [
+    "integrations/hono/playground/index.ts",
+    "integrations/hono/src/index.ts",
+    "integrations/hono/src/scalar.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "stryker-failed",
+    "detail": "integrations/hono: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run"
+  },
+  "scan": {
+    "newTests": 2,
+    "analysed": 2,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (stryker-failed: integrations/hono: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run); 0 weak-assertion flags on 2 new tests",
+    "threshold": 60
+  }
+}

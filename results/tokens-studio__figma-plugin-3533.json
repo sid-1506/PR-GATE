@@ -1,0 +1,371 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3533,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3533",
+  "head": "52dd97cae91f82471975cc6bf841b24e717997a6",
+  "base": "4a80edc06fd695740bf8391984b68bbcbcbdcd57",
+  "mergeBase": "a6e27e1580088267bc16187c50d604eaf00f579a",
+  "status": "ran",
+  "timings": {
+    "installMs": 25603,
+    "buildMs": 0,
+    "testMs": 34385,
+    "mutationMs": 398011,
+    "totalMs": 473896,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+        "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/index.ts",
+        "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+        "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+        "packages/tokens-studio-for-figma/src/types/index.ts"
+      ],
+      "mutateRanges": [
+        "src/app/components/TokenGroup/TokenGroupHeading.tsx:37-39",
+        "src/app/components/TokensBottomBar.tsx:48-50",
+        "src/app/components/TokensBottomBar.tsx:52-59",
+        "src/app/components/TokensBottomBar.tsx:96-98",
+        "src/app/components/modals/LivingDocumentationModal.tsx:3-3",
+        "src/app/components/modals/LivingDocumentationModal.tsx:5-5",
+        "src/app/components/modals/LivingDocumentationModal.tsx:52-52",
+        "src/app/components/modals/LivingDocumentationModal.tsx:59-59",
+        "src/app/components/modals/LivingDocumentationModal.tsx:89-92",
+        "src/app/components/modals/LivingDocumentationModal.tsx:110-110",
+        "src/app/components/modals/LivingDocumentationModal.tsx:113-113",
+        "src/app/components/modals/LivingDocumentationModal.tsx:158-168",
+        "src/plugin/livingDocumentation/index.ts:13-13",
+        "src/plugin/livingDocumentation/index.ts:17-17",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:14-14",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:18-34",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:37-37",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:50-50",
+        "src/types/AsyncMessages.ts:194-194",
+        "src/types/index.ts:16-16"
+      ],
+      "tests": {
+        "total": 1410,
+        "passed": 1410,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 48,
+        "killed": 26,
+        "survived": 6,
+        "noCoverage": 16,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 54.17
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 48,
+    "killed": 26,
+    "survived": 6,
+    "noCoverage": 16,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 54.17
+  },
+  "survivors": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+      "line": 53,
+      "endLine": 53,
+      "mutator": "ConditionalExpression",
+      "original": "seenNames.has(token.name)",
+      "replacement": "true",
+      "originalLine": "        if (seenNames.has(token.name)) {",
+      "mutatedLine": "        if (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+      "line": 57,
+      "endLine": 57,
+      "mutator": "BooleanLiteral",
+      "original": "false",
+      "replacement": "true",
+      "originalLine": "        return false;",
+      "mutatedLine": "        return true;",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+      "line": 20,
+      "endLine": 20,
+      "mutator": "ConditionalExpression",
+      "original": "!startsWith",
+      "replacement": "false",
+      "originalLine": "    if (!startsWith) return true; // Empty pattern matches all",
+      "mutatedLine": "    if (false) return true; // Empty pattern matches all",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+      "line": 22,
+      "endLine": 22,
+      "mutator": "ConditionalExpression",
+      "original": "useRegex",
+      "replacement": "true",
+      "originalLine": "    if (useRegex) {",
+      "mutatedLine": "    if (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+      "line": 26,
+      "endLine": 29,
+      "mutator": "BlockStatement",
+      "original": "{\n        // If regex is invalid, fall back to startsWith\n        return tokenName.startsWith(startsWith);\n      }",
+      "replacement": "{}",
+      "originalLine": "      } catch (e) {",
+      "mutatedLine": "      } catch (e) {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+      "line": 28,
+      "endLine": 28,
+      "mutator": "MethodExpression",
+      "original": "tokenName.startsWith(startsWith)",
+      "replacement": "tokenName.endsWith(startsWith)",
+      "originalLine": "        return tokenName.startsWith(startsWith);",
+      "mutatedLine": "        return tokenName.endsWith(startsWith);",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 52,
+      "endLine": 52,
+      "mutator": "BooleanLiteral",
+      "original": "false",
+      "replacement": "true",
+      "originalLine": "  const [useRegex, setUseRegex] = React.useState(false);",
+      "mutatedLine": "  const [useRegex, setUseRegex] = React.useState(true);",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 59,
+      "endLine": 59,
+      "mutator": "BooleanLiteral",
+      "original": "false",
+      "replacement": "true",
+      "originalLine": "      setUseRegex(false); // Reset regex mode when modal opens",
+      "mutatedLine": "      setUseRegex(true); // Reset regex mode when modal opens",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 89,
+      "endLine": 91,
+      "mutator": "BlockStatement",
+      "original": "{\n    setUseRegex(!useRegex);\n  }",
+      "replacement": "{}",
+      "originalLine": "  const handleUseRegexChange = React.useCallback(() => {",
+      "mutatedLine": "  const handleUseRegexChange = React.useCallback(() => {}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 90,
+      "endLine": 90,
+      "mutator": "BooleanLiteral",
+      "original": "!useRegex",
+      "replacement": "useRegex",
+      "originalLine": "    setUseRegex(!useRegex);",
+      "mutatedLine": "    setUseRegex(useRegex);",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 91,
+      "endLine": 91,
+      "mutator": "ArrayDeclaration",
+      "original": "[useRegex]",
+      "replacement": "[]",
+      "originalLine": "  }, [useRegex]);",
+      "mutatedLine": "  }, []);",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 113,
+      "endLine": 113,
+      "mutator": "ArrayDeclaration",
+      "original": "[tokenSet, startsWith, applyTokens, resolvedTokens, onClose, allTokenSets.length, useRegex]",
+      "replacement": "[]",
+      "originalLine": "  }, [tokenSet, startsWith, applyTokens, resolvedTokens, onClose, allTokenSets.length, useRegex]);",
+      "mutatedLine": "  }, []);",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 160,
+      "endLine": 160,
+      "mutator": "StringLiteral",
+      "original": "'nameMatchesPattern'",
+      "replacement": "\"\"",
+      "originalLine": "            <Label>{useRegex ? t('nameMatchesPattern') : t('nameStartsWith')}</Label>",
+      "mutatedLine": "            <Label>{useRegex ? t(\"\") : t('nameStartsWith')}</Label>",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 160,
+      "endLine": 160,
+      "mutator": "StringLiteral",
+      "original": "'nameStartsWith'",
+      "replacement": "\"\"",
+      "originalLine": "            <Label>{useRegex ? t('nameMatchesPattern') : t('nameStartsWith')}</Label>",
+      "mutatedLine": "            <Label>{useRegex ? t('nameMatchesPattern') : t(\"\")}</Label>",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 164,
+      "endLine": 164,
+      "mutator": "StringLiteral",
+      "original": "'color\\\\.(primary|secondary) (regex active)'",
+      "replacement": "\"\"",
+      "originalLine": "              placeholder={useRegex ? 'color\\\\.(primary|secondary) (regex active)' : 'color'}",
+      "mutatedLine": "              placeholder={useRegex ? \"\" : 'color'}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 164,
+      "endLine": 164,
+      "mutator": "StringLiteral",
+      "original": "'color'",
+      "replacement": "\"\"",
+      "originalLine": "              placeholder={useRegex ? 'color\\\\.(primary|secondary) (regex active)' : 'color'}",
+      "mutatedLine": "              placeholder={useRegex ? 'color\\\\.(primary|secondary) (regex active)' : \"\"}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 165,
+      "endLine": 165,
+      "mutator": "StringLiteral",
+      "original": "'Disable regex'",
+      "replacement": "\"\"",
+      "originalLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : 'invisible'} />}",
+      "mutatedLine": "              trailingAction={<IconButton tooltip={useRegex ? \"\" : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : 'invisible'} />}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 165,
+      "endLine": 165,
+      "mutator": "StringLiteral",
+      "original": "'Enable regex'",
+      "replacement": "\"\"",
+      "originalLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : 'invisible'} />}",
+      "mutatedLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : \"\"} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : 'invisible'} />}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 165,
+      "endLine": 165,
+      "mutator": "StringLiteral",
+      "original": "'primary'",
+      "replacement": "\"\"",
+      "originalLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : 'invisible'} />}",
+      "mutatedLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? \"\" : 'invisible'} />}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+      "line": 165,
+      "endLine": 165,
+      "mutator": "StringLiteral",
+      "original": "'invisible'",
+      "replacement": "\"\"",
+      "originalLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : 'invisible'} />}",
+      "mutatedLine": "              trailingAction={<IconButton tooltip={useRegex ? 'Disable regex' : 'Enable regex'} size=\"small\" onClick={handleUseRegexChange} icon={<Asterisk />} variant={useRegex ? 'primary' : \"\"} />}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+      "line": 96,
+      "endLine": 96,
+      "mutator": "StringLiteral",
+      "original": "'save'",
+      "replacement": "\"\"",
+      "originalLine": "            {t('save')}",
+      "mutatedLine": "            {t(\"\")}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+      "line": 97,
+      "endLine": 97,
+      "mutator": "StringLiteral",
+      "original": "' '",
+      "replacement": "\"\"",
+      "originalLine": "            {' '}",
+      "mutatedLine": "            {\"\"}",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:12:15.199Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
+  "logicLines": 49,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+    "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/index.ts",
+    "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+    "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+    "packages/tokens-studio-for-figma/src/types/index.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 6,
+    "analysed": 6,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 22 of 48 planted changes on the changed lines (score 54.17%, threshold 60%)",
+    "threshold": 60
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8424,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/scalar/scalar/pull/8424",
+  "head": "59c2a4a9d7df8ad4f5e100c18705d697cfc2cc86",
+  "base": "3eb0e6c70dfb9a3ee4964d016eee4938c0f10726",
+  "mergeBase": "0e1b7bef583bc20491810a780fa3781ba5d481d1",
+  "status": "skipped",
+  "timings": {
+    "installMs": 1967127,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 2665764,
+    "installReused": false
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T01:40:49.597Z",
+  "placeholderEnv": [],
+  "logicLines": 7,
+  "changedSourceFiles": [
+    "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/extract-security-scheme-secrets.ts",
+    "packages/api-client/src/v2/blocks/scalar-auth-selector-block/helpers/secret-types.ts",
+    "packages/workspace-store/src/schemas/extensions/security/index.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "skip": {
+    "code": "install-failed",
+    "detail": "pnpm: install timed out after 25 min (see logs)"
+  },
+  "scan": {
+    "newTests": 1,
+    "analysed": 1,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (install-failed: pnpm: install timed out after 25 min (see logs)); 0 weak-assertion flags on 1 new test",
+    "threshold": 60
+  }
+}

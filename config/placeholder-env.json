@@ -1,0 +1,12 @@
+{
+  "rule": "A placeholder is allowed only for an env var whose key appears in the repo's own .env.example AND whose only use in the tests is a code path the repo itself mocks. Never for real backends (Supabase, databases) and never a real-looking credential. Values use the reserved .invalid TLD so no request can leave the machine. Every result that ran with one lists it under placeholderEnv.",
+  "repos": {
+    "tokens-studio/figma-plugin": [
+      {
+        "name": "LICENSE_API_URL",
+        "value": "http://license-api.placeholder.invalid",
+        "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+      }
+    ]
+  }
+}

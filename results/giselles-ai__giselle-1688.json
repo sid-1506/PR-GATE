@@ -1,0 +1,63 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 1688,
+  "agent": "Claude_Code",
+  "url": "https://github.com/giselles-ai/giselle/pull/1688",
+  "head": "dd87f5c77b05c2cadae5feb96a5a61895fb62f46",
+  "base": "d3c08b9667c03e78ec495a28d3ce3d95e24b1141",
+  "mergeBase": "d3c08b9667c03e78ec495a28d3ce3d95e24b1141",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 1825
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:47:47.518Z",
+  "placeholderEnv": [],
+  "logicLines": 1,
+  "changedSourceFiles": [
+    "apps/studio.giselles.ai/drizzle/schema.ts",
+    "apps/studio.giselles.ai/lib/vector-stores/github/embedding-profiles.ts",
+    "apps/studio.giselles.ai/lib/vector-stores/github/ingest/blobs/chunk-store.ts",
+    "apps/studio.giselles.ai/lib/vector-stores/github/ingest/blobs/ingest-github-blobs.ts",
+    "apps/studio.giselles.ai/lib/vector-stores/github/ingest/pull-requests/chunk-store.ts",
+    "apps/studio.giselles.ai/lib/vector-stores/github/ingest/pull-requests/ingest-github-pull-requests.ts",
+    "internal-packages/workflow-designer-ui/src/editor/properties-panel/vector-store/github/index.tsx",
+    "packages/data-type/src/embedding/index.ts",
+    "packages/data-type/src/embedding/profiles.ts",
+    "packages/giselle/src/engine/operations/execute-query.ts",
+    "packages/giselle/src/engine/types.ts",
+    "packages/rag/src/chunk-store/postgres/postgres-chunk-store.ts",
+    "packages/rag/src/embedder/index.ts",
+    "packages/rag/src/embedder/profiles.ts",
+    "packages/rag/src/ingest/pipeline.ts",
+    "packages/rag/src/query-service/postgres/index.ts"
+  ],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "1 logic line(s) in 16 changed source file(s)"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "no changed logic to mutate (no-logic-lines); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8470,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/scalar/scalar/pull/8470",
+  "head": "7b27d8b11b542cf1d334d964948d0048508fef2a",
+  "base": "8de3bbd242f9436b69a41e5d86151b2a2bd12787",
+  "mergeBase": "6c1f3a40f6fa742e84c7d0673eae130e9da8c599",
+  "status": "skipped",
+  "timings": {
+    "installMs": 13994,
+    "buildMs": 52730,
+    "testMs": 217096,
+    "mutationMs": null,
+    "totalMs": 309735,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/api-client",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/api-client/src/v2/blocks/request-block/helpers/get-default-headers.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 3590,
+        "passed": 3529,
+        "failed": 10,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:26:54.986Z",
+  "placeholderEnv": [],
+  "logicLines": 3,
+  "changedSourceFiles": [
+    "packages/api-client/src/v2/blocks/request-block/helpers/get-default-headers.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/api-client: exit 1, 10 failed of 3590; failing files: src/libs/send-request/create-fetch-auth.test.ts, src/libs/send-request/create-request-operation.test.ts, src/v2/features/app/hooks/use-document-watcher.test.ts"
+  },
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/api-client: exit 1, 10 failed of 3590; failing files: src/libs/send-request/create-fetch-auth.test.ts, src/libs/send-request/create-request-operation.test.ts, src/v2/features/app/hooks/use-document-watcher.test.ts); 0 weak-assertion flags on 3 new tests",
+    "threshold": 60
+  }
+}

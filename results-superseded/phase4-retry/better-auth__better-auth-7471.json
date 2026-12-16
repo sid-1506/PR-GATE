@@ -1,0 +1,94 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 7471,
+  "agent": "Cursor",
+  "url": "https://github.com/better-auth/better-auth/pull/7471",
+  "head": "1ff3ffa0ac386d9e0ed19ffbd74a1625d1c4f05b",
+  "base": "1668a33372b2fb12ab94a56bb1bb4f94fa8b5015",
+  "mergeBase": "1668a33372b2fb12ab94a56bb1bb4f94fa8b5015",
+  "status": "skipped",
+  "timings": {
+    "installMs": 52828,
+    "buildMs": 85072,
+    "testMs": 342355,
+    "mutationMs": 307238,
+    "totalMs": 817392,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/better-auth",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/better-auth/src/cookies/index.ts",
+        "packages/better-auth/src/plugins/open-api/index.ts"
+      ],
+      "mutateRanges": [
+        "src/cookies/index.ts:54-54",
+        "src/cookies/index.ts:57-57",
+        "src/plugins/open-api/index.ts:103-103"
+      ],
+      "tests": {
+        "total": 1417,
+        "passed": 1407,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": true
+      },
+      "mutation": null
+    },
+    {
+      "dir": "packages/expo",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/expo/src/client.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 28,
+        "passed": 28,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:22:34.495Z",
+  "placeholderEnv": [],
+  "logicLines": 4,
+  "changedSourceFiles": [
+    "packages/better-auth/src/cookies/index.ts",
+    "packages/better-auth/src/plugins/open-api/index.ts",
+    "packages/expo/src/client.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "stryker-failed",
+    "detail": "packages/better-auth: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (stryker-failed: packages/better-auth: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

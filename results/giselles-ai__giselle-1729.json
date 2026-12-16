@@ -1,0 +1,130 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 1729,
+  "agent": "Claude_Code",
+  "url": "https://github.com/giselles-ai/giselle/pull/1729",
+  "head": "4713a8a486200392d7f6c508085a7f7f2d5a8e01",
+  "base": "4b4748e8bde15b93d8a6a17d682d5ae0dd7e01a2",
+  "mergeBase": "e8c227e66219e4ae501c6fec20b2b51ef2efea2f",
+  "status": "skipped",
+  "timings": {
+    "installMs": 23808,
+    "buildMs": 59758,
+    "testMs": 11698,
+    "mutationMs": 3896,
+    "totalMs": 121020,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "apps/studio.giselles.ai",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "apps/studio.giselles.ai/app/(main)/settings/team/vector-stores/actions.ts"
+      ],
+      "mutateRanges": [
+        "app/(main)/settings/team/vector-stores/actions.ts:3-6",
+        "app/(main)/settings/team/vector-stores/actions.ts:99-101",
+        "app/(main)/settings/team/vector-stores/actions.ts:205-207"
+      ],
+      "tests": {
+        "total": 34,
+        "passed": 34,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    },
+    {
+      "dir": "internal-packages/workflow-designer-ui",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "internal-packages/workflow-designer-ui/src/editor/properties-panel/vector-store/github/index.tsx"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 46,
+        "passed": 46,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    },
+    {
+      "dir": "packages/data-type",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "packages/data-type/src/embedding/index.ts",
+        "packages/data-type/src/embedding/profiles.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    },
+    {
+      "dir": "packages/giselle",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "packages/giselle/src/engine/operations/execute-query.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 199,
+        "passed": 199,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:27:33.126Z",
+  "placeholderEnv": [],
+  "logicLines": 9,
+  "changedSourceFiles": [
+    "apps/studio.giselles.ai/app/(main)/settings/team/vector-stores/actions.ts",
+    "internal-packages/workflow-designer-ui/src/editor/properties-panel/vector-store/github/index.tsx",
+    "packages/data-type/src/embedding/index.ts",
+    "packages/data-type/src/embedding/profiles.ts",
+    "packages/giselle/src/engine/operations/execute-query.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "stryker-failed",
+    "detail": "apps/studio.giselles.ai: Stryker exit 1: No tests were executed. Stryker will exit prematurely. Please check your configuration."
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (stryker-failed: apps/studio.giselles.ai: Stryker exit 1: No tests were executed. Stryker will exit prematurely. Please check your configuration.); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

@@ -8,17 +8,20 @@
   "head": "a677bb9ec8467c53b4c188a61990868cc3f055cf",
   "base": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
   "mergeBase": "6e6428599dcc6f1a81c9c9f97e9e27e7f8b9c2ed",
-  "status": "skipped",
+  "status": "ran",
   "timings": {
-    "installMs": 0,
-    "testMs": 33304,
-    "mutationMs": null,
-    "totalMs": 33508
+    "installMs": 34557,
+    "buildMs": 0,
+    "testMs": 91592,
+    "mutationMs": 379316,
+    "totalMs": 526174,
+    "installReused": false
   },
   "packages": [
     {
       "dir": "packages/tokens-studio-for-figma",
       "runner": "jest",
+      "runnerVersion": "29.7.0",
       "changedSourceFiles": [
         "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
         "packages/tokens-studio-for-figma/src/app/store/models/settings.tsx",
@@ -27,25 +30,136 @@
         "packages/tokens-studio-for-figma/src/types/messages.tsx",
         "packages/tokens-studio-for-figma/src/utils/uiSettings.ts"
       ],
-      "mutateRanges": [],
+      "mutateRanges": [
+        "src/app/components/AppContainer/AppContainer.tsx:106-106",
+        "src/app/store/models/settings.tsx:58-58",
+        "src/app/store/models/settings.tsx:75-75",
+        "src/app/store/models/settings.tsx:243-243",
+        "src/app/store/models/settings.tsx:308-310",
+        "src/plugin/asyncMessageHandlers/setUi.ts:40-40",
+        "src/plugin/notifiers.ts:94-94",
+        "src/plugin/notifiers.ts:128-128",
+        "src/plugin/notifiers.ts:165-165",
+        "src/types/messages.tsx:73-73",
+        "src/utils/uiSettings.ts:43-43",
+        "src/utils/uiSettings.ts:85-85",
+        "src/utils/uiSettings.ts:118-118",
+        "src/utils/uiSettings.ts:150-150"
+      ],
       "tests": {
         "total": 1524,
-        "passed": 1519,
-        "failed": 5,
-        "exitCode": 1
+        "passed": 1524,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
       },
-      "mutation": null
+      "mutation": {
+        "generated": 13,
+        "killed": 3,
+        "survived": 3,
+        "noCoverage": 3,
+        "timeout": 4,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 53.85
+      }
     }
   ],
-  "mutation": null,
-  "survivors": [],
-  "noCoverage": [],
+  "mutation": {
+    "generated": 13,
+    "killed": 3,
+    "survived": 3,
+    "noCoverage": 3,
+    "timeout": 4,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 53.85
+  },
+  "survivors": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+      "line": 106,
+      "endLine": 106,
+      "mutator": "ArrowFunction",
+      "original": "(state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog ?? false",
+      "replacement": "() => undefined",
+      "originalLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog ?? false);",
+      "mutatedLine": "  const seenMigrationDialog = useSelector(() => undefined);",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+      "line": 106,
+      "endLine": 106,
+      "mutator": "LogicalOperator",
+      "original": "state.settings?.seenGenericVersionedHeaderMigrationDialog ?? false",
+      "replacement": "state.settings?.seenGenericVersionedHeaderMigrationDialog && false",
+      "originalLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog ?? false);",
+      "mutatedLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog && false);",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+      "line": 106,
+      "endLine": 106,
+      "mutator": "OptionalChaining",
+      "original": "state.settings?.seenGenericVersionedHeaderMigrationDialog",
+      "replacement": "state.settings.seenGenericVersionedHeaderMigrationDialog",
+      "originalLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog ?? false);",
+      "mutatedLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings.seenGenericVersionedHeaderMigrationDialog ?? false);",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
+      "line": 106,
+      "endLine": 106,
+      "mutator": "BooleanLiteral",
+      "original": "false",
+      "replacement": "true",
+      "originalLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog ?? false);",
+      "mutatedLine": "  const seenMigrationDialog = useSelector((state: any) => state.settings?.seenGenericVersionedHeaderMigrationDialog ?? true);",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/store/models/settings.tsx",
+      "line": 308,
+      "endLine": 310,
+      "mutator": "BlockStatement",
+      "original": "{\n      setUI(rootState.settings);\n    }",
+      "replacement": "{}",
+      "originalLine": "    setSeenGenericVersionedHeaderMigrationDialog: (payload: boolean, rootState) => {",
+      "mutatedLine": "    setSeenGenericVersionedHeaderMigrationDialog: (payload: boolean, rootState) => {}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/app/store/models/settings.tsx",
+      "line": 309,
+      "endLine": 309,
+      "mutator": "CallExpression",
+      "original": "setUI(rootState.settings);",
+      "replacement": ";",
+      "originalLine": "      setUI(rootState.settings);",
+      "mutatedLine": "      ;",
+      "status": "NoCoverage"
+    }
+  ],
   "settings": {
     "concurrency": 2,
     "timeLimitMin": 15,
     "strykerVersion": "10.1.1"
   },
-  "finishedAt": "2026-12-15T19:04:05.052Z",
+  "finishedAt": "2026-12-15T20:34:03.895Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
   "logicLines": 11,
   "changedSourceFiles": [
     "packages/tokens-studio-for-figma/src/app/components/AppContainer/AppContainer.tsx",
@@ -58,8 +172,14 @@
   "node": "v22",
   "packageManager": "yarn",
   "unmutatedFiles": [],
-  "skip": {
-    "code": "tests-fail-on-head",
-    "detail": "packages/tokens-studio-for-figma: exit 1, 5 failed of 1524; failing files: src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 6 of 13 planted changes on the changed lines (score 53.85%, threshold 60%)",
+    "threshold": 60
   }
 }

@@ -1,0 +1,48 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3119,
+  "agent": "Claude_Code",
+  "url": "https://github.com/liam-hq/liam/pull/3119",
+  "head": "219ae503207cff4964e117a3ffcb9adb23403810",
+  "base": "a0df89bbe57fa75dd6bb90dbd0a7aab415de0328",
+  "mergeBase": "5eaac4af0e4a6592fd4b65ac8b889cd9b754e27d",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 12924
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:52:14.326Z",
+  "placeholderEnv": [],
+  "logicLines": 2,
+  "changedSourceFiles": [
+    "frontend/packages/schema/src/parser/sql/postgresql/converter.ts"
+  ],
+  "skip": {
+    "code": "no-logic-lines",
+    "detail": "2 logic line(s) in 1 changed source file(s)"
+  },
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "no changed logic to mutate (no-logic-lines); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

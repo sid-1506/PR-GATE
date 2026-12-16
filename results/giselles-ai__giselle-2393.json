@@ -96,5 +96,16 @@
   "skip": {
     "code": "stryker-failed",
     "detail": "internal-packages/workflow-designer-ui: Stryker exit 1: No tests were executed. Stryker will exit prematurely. Please check your configuration."
+  },
+  "reusedFrom": "phase3 (results/phase3-selection.json), reused as-is",
+  "scan": {
+    "newTests": 6,
+    "analysed": 6,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (stryker-failed: internal-packages/workflow-designer-ui: Stryker exit 1: No tests were executed. Stryker will exit prematurely. Please check your configuration.); 0 weak-assertion flags on 6 new tests",
+    "threshold": 60
   }
 }

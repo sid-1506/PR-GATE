@@ -1,0 +1,70 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "better-auth/better-auth",
+  "pr": 8457,
+  "agent": "Claude_Code",
+  "url": "https://github.com/better-auth/better-auth/pull/8457",
+  "head": "dbf2c2e87a02495518e287d9e3c79215a10ddff2",
+  "base": "ebcb747e242133b47f4c73fc33da20c55ab164c4",
+  "mergeBase": "98cd201a1778e747a4d6bf3d861d8adbd6221f8f",
+  "status": "skipped",
+  "timings": {
+    "installMs": 148812,
+    "buildMs": 86120,
+    "testMs": 150226,
+    "mutationMs": null,
+    "totalMs": 419731,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/better-auth",
+      "runner": "vitest",
+      "runnerVersion": "4.0.18",
+      "changedSourceFiles": [
+        "packages/better-auth/src/crypto/password.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": 1653,
+        "passed": 1640,
+        "failed": 2,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:34:33.029Z",
+  "placeholderEnv": [],
+  "logicLines": 30,
+  "changedSourceFiles": [
+    "packages/better-auth/src/crypto/password.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/better-auth: exit 1, 2 failed of 1653; failing files: src/db/db.test.ts, src/plugins/oauth-proxy/oauth-proxy.test.ts"
+  },
+  "scan": {
+    "newTests": 2,
+    "analysed": 2,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/better-auth: exit 1, 2 failed of 1653; failing files: src/db/db.test.ts, src/plugins/oauth-proxy/oauth-proxy.test.ts); 0 weak-assertion flags on 2 new tests",
+    "threshold": 60
+  }
+}

@@ -1,0 +1,106 @@
+name: pr-gate
+description: Do the tests in this pull request catch bugs? Weak-assertion scan of new tests plus StrykerJS mutation on the changed lines.
+author: pr-gate
+branding:
+  icon: shield
+  color: red
+
+inputs:
+  threshold:
+    description: RED when the changed-line mutation score is below this percentage.
+    default: "60"
+  concurrency:
+    description: Stryker test-runner processes.
+    default: "2"
+  time-limit:
+    description: Minutes Stryker may spend per package before the run is recorded as skipped.
+    default: "15"
+  node-version:
+    description: Node version for the repo's install and tests.
+    default: "22"
+  working-directory:
+    description: Where the repository is checked out.
+    default: "."
+  base-sha:
+    description: Base of the comparison. Defaults to the pull request's base commit.
+    default: ${{ github.event.pull_request.base.sha }}
+  github-token:
+    description: Token used to post the PR comment (needs pull-requests write).
+    default: ${{ github.token }}
+  comment:
+    description: Post / update one PR comment with the result.
+    default: "true"
+  fail-on-red:
+    description: Fail the job when the verdict is RED.
+    default: "true"
+
+outputs:
+  verdict:
+    description: RED, GREEN or NONE (the mutation check could not run, see the comment).
+    value: ${{ steps.gate.outputs.verdict }}
+  score:
+    description: Changed-line mutation score in percent (empty when it did not run).
+    value: ${{ steps.gate.outputs.score }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v5
+      with:
+        node-version: ${{ inputs.node-version }}
+        # v5 caches the repo's package manager by default and fails if that is pnpm/yarn before corepack has run.
+        package-manager-cache: false
+
+    - name: Enable corepack (pnpm / yarn versions pinned by the repo)
+      shell: bash
+      run: corepack enable
+
+    - name: Install pr-gate
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: |
+        npm ci --no-audit --no-fund --loglevel=error
+        npm run -s build
+
+    - name: Run both checks
+      id: gate
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        PR_GATE_NODE: path
+        PR_GATE_WORK: ${{ runner.temp }}/pr-gate
+        PR_GATE_PR_NUMBER: ${{ github.event.pull_request.number }}
+        BASE_SHA: ${{ inputs.base-sha }}
+      run: |
+        if [ -z "$BASE_SHA" ]; then echo "::error::pr-gate needs a base commit (run it on pull_request, or set base-sha)"; exit 2; fi
+        mkdir -p "$PR_GATE_WORK"
+        set +e
+        node "$GITHUB_ACTION_PATH/dist/cli.js" gate --base "$BASE_SHA" \
+          --threshold "${{ inputs.threshold }}" --concurrency "${{ inputs.concurrency }}" --time-limit "${{ inputs.time-limit }}" \
+          --out-json "$PR_GATE_WORK/result.json" --out-md "$PR_GATE_WORK/comment.md" > /dev/null
+        code=$?
+        set -e
+        if [ ! -f "$PR_GATE_WORK/result.json" ]; then echo "::error::pr-gate itself failed (exit $code)"; exit 2; fi
+        cat "$PR_GATE_WORK/comment.md" >> "$GITHUB_STEP_SUMMARY"
+        node -e '
+          const r = require(process.argv[1]);
+          const out = [`verdict=${r.verdict.verdict}`, `score=${r.status === "ran" && r.mutation ? r.mutation.score : ""}`];
+          require("fs").appendFileSync(process.env.GITHUB_OUTPUT, out.join("\n") + "\n");
+          console.log(`pr-gate verdict: ${r.verdict.verdict}: ${r.verdict.reason}`);
+        ' "$PR_GATE_WORK/result.json"
+
+    - name: Comment on the pull request
+      if: inputs.comment == 'true' && github.event.pull_request.number
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.github-token }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        COMMENT_FILE: ${{ runner.temp }}/pr-gate/comment.md
+      run: node "$GITHUB_ACTION_PATH/action/post-comment.mjs"
+
+    - name: Fail on RED
+      if: steps.gate.outputs.verdict == 'RED' && inputs.fail-on-red == 'true'
+      shell: bash
+      run: |
+        echo "::error::pr-gate verdict is RED (see the PR comment or the job summary)"
+        exit 1

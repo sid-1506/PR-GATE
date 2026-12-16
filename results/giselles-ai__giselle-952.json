@@ -1,0 +1,552 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "giselles-ai/giselle",
+  "pr": 952,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/giselles-ai/giselle/pull/952",
+  "head": "ea4e3441f0eeb149ddf2175ab3d873fe7f42302e",
+  "base": "8d8099e3e855342dcda8e9710cc8ad4c75a8cc7b",
+  "mergeBase": "8d8099e3e855342dcda8e9710cc8ad4c75a8cc7b",
+  "status": "ran",
+  "timings": {
+    "installMs": 12081,
+    "buildMs": 22834,
+    "testMs": 1823,
+    "mutationMs": 20528,
+    "totalMs": 73730,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/giselle-engine",
+      "runner": "vitest",
+      "runnerVersion": "3.1.4",
+      "changedSourceFiles": [
+        "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+        "packages/giselle-engine/src/core/github/trigger-utils.ts"
+      ],
+      "mutateRanges": [
+        "src/core/flows/resolve-trigger.ts:49-55",
+        "src/core/flows/resolve-trigger.ts:57-57",
+        "src/core/flows/resolve-trigger.ts:62-64",
+        "src/core/github/trigger-utils.ts:10-10",
+        "src/core/github/trigger-utils.ts:12-12",
+        "src/core/github/trigger-utils.ts:20-22",
+        "src/core/github/trigger-utils.ts:24-24",
+        "src/core/github/trigger-utils.ts:29-30",
+        "src/core/github/trigger-utils.ts:195-195",
+        "src/core/github/trigger-utils.ts:197-197",
+        "src/core/github/trigger-utils.ts:200-201",
+        "src/core/github/trigger-utils.ts:245-261",
+        "src/core/github/trigger-utils.ts:271-271",
+        "src/core/github/trigger-utils.ts:273-273",
+        "src/core/github/trigger-utils.ts:276-277",
+        "src/core/github/trigger-utils.ts:321-337"
+      ],
+      "tests": {
+        "total": 96,
+        "passed": 84,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 39,
+        "killed": 0,
+        "survived": 39,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 0
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 39,
+    "killed": 0,
+    "survived": 39,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 0
+  },
+  "survivors": [
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 51,
+      "endLine": 52,
+      "mutator": "ConditionalExpression",
+      "original": "!args.context.integrationConfigs?.github?.authV2.appId ||\n\t\t\t\t!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "replacement": "false",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId ||",
+      "mutatedLine": "\t\t\t\tfalse",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 51,
+      "endLine": 52,
+      "mutator": "ConditionalExpression",
+      "original": "!args.context.integrationConfigs?.github?.authV2.appId ||\n\t\t\t\t!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "replacement": "true",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId ||",
+      "mutatedLine": "\t\t\t\ttrue",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 51,
+      "endLine": 52,
+      "mutator": "LogicalOperator",
+      "original": "!args.context.integrationConfigs?.github?.authV2.appId ||\n\t\t\t\t!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "replacement": "!args.context.integrationConfigs?.github?.authV2.appId && !args.context.integrationConfigs?.github?.authV2.privateKey",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId ||",
+      "mutatedLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId && !args.context.integrationConfigs?.github?.authV2.privateKey",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 51,
+      "endLine": 51,
+      "mutator": "BooleanLiteral",
+      "original": "!args.context.integrationConfigs?.github?.authV2.appId",
+      "replacement": "args.context.integrationConfigs?.github?.authV2.appId",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId ||",
+      "mutatedLine": "\t\t\t\targs.context.integrationConfigs?.github?.authV2.appId ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 51,
+      "endLine": 51,
+      "mutator": "OptionalChaining",
+      "original": "args.context.integrationConfigs?.github?.authV2",
+      "replacement": "args.context.integrationConfigs?.github.authV2",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId ||",
+      "mutatedLine": "\t\t\t\t!args.context.integrationConfigs?.github.authV2.appId ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 51,
+      "endLine": 51,
+      "mutator": "OptionalChaining",
+      "original": "args.context.integrationConfigs?.github",
+      "replacement": "args.context.integrationConfigs.github",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.appId ||",
+      "mutatedLine": "\t\t\t\t!args.context.integrationConfigs.github?.authV2.appId ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 52,
+      "endLine": 52,
+      "mutator": "BooleanLiteral",
+      "original": "!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "replacement": "args.context.integrationConfigs?.github?.authV2.privateKey",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "mutatedLine": "\t\t\t\targs.context.integrationConfigs?.github?.authV2.privateKey",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 52,
+      "endLine": 52,
+      "mutator": "OptionalChaining",
+      "original": "args.context.integrationConfigs?.github?.authV2",
+      "replacement": "args.context.integrationConfigs?.github.authV2",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "mutatedLine": "\t\t\t\t!args.context.integrationConfigs?.github.authV2.privateKey",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 52,
+      "endLine": 52,
+      "mutator": "OptionalChaining",
+      "original": "args.context.integrationConfigs?.github",
+      "replacement": "args.context.integrationConfigs.github",
+      "originalLine": "\t\t\t\t!args.context.integrationConfigs?.github?.authV2.privateKey",
+      "mutatedLine": "\t\t\t\t!args.context.integrationConfigs.github?.authV2.privateKey",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 53,
+      "endLine": 55,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\t\t\tthrow new Error(\"Missing GitHub App ID or Private Key\");\n\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t) {",
+      "mutatedLine": "\t\t\t) {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+      "line": 54,
+      "endLine": 54,
+      "mutator": "StringLiteral",
+      "original": "\"Missing GitHub App ID or Private Key\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\tthrow new Error(\"Missing GitHub App ID or Private Key\");",
+      "mutatedLine": "\t\t\t\tthrow new Error(\"\");",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 200,
+      "endLine": 200,
+      "mutator": "ConditionalExpression",
+      "original": "args.githubTrigger.event.id !== \"github.pull_request.opened\"",
+      "replacement": "false",
+      "originalLine": "\t\targs.githubTrigger.event.id !== \"github.pull_request.opened\" ||",
+      "mutatedLine": "\t\tfalse ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 200,
+      "endLine": 200,
+      "mutator": "EqualityOperator",
+      "original": "args.githubTrigger.event.id !== \"github.pull_request.opened\"",
+      "replacement": "args.githubTrigger.event.id === \"github.pull_request.opened\"",
+      "originalLine": "\t\targs.githubTrigger.event.id !== \"github.pull_request.opened\" ||",
+      "mutatedLine": "\t\targs.githubTrigger.event.id === \"github.pull_request.opened\" ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 200,
+      "endLine": 200,
+      "mutator": "StringLiteral",
+      "original": "\"github.pull_request.opened\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\targs.githubTrigger.event.id !== \"github.pull_request.opened\" ||",
+      "mutatedLine": "\t\targs.githubTrigger.event.id !== \"\" ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 201,
+      "endLine": 201,
+      "mutator": "ConditionalExpression",
+      "original": "args.trigger.configuration.provider !== \"github\"",
+      "replacement": "false",
+      "originalLine": "\t\targs.trigger.configuration.provider !== \"github\"",
+      "mutatedLine": "\t\tfalse",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 201,
+      "endLine": 201,
+      "mutator": "EqualityOperator",
+      "original": "args.trigger.configuration.provider !== \"github\"",
+      "replacement": "args.trigger.configuration.provider === \"github\"",
+      "originalLine": "\t\targs.trigger.configuration.provider !== \"github\"",
+      "mutatedLine": "\t\targs.trigger.configuration.provider === \"github\"",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 201,
+      "endLine": 201,
+      "mutator": "StringLiteral",
+      "original": "\"github\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\targs.trigger.configuration.provider !== \"github\"",
+      "mutatedLine": "\t\targs.trigger.configuration.provider !== \"\"",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 245,
+      "endLine": 261,
+      "mutator": "ConditionalExpression",
+      "original": "case \"diff\": {\n\t\t\t\tconst diff = await getPullRequestDiff({\n\t\t\t\t\trepositoryNodeId: args.webhookEvent.data.payload.repository.node_id,\n\t\t\t\t\tpullNumber: args.webhookEvent.data.payload.pull_request.number,\n\t\t\t\t\tauthConfig: {\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t},\n\t\t\t\t});\n\t\t\t\treturn {\n\t\t\t\t\ttype: \"generated-text\",\n\t\t\t\t\toutputId: args.output.id,\n\t\t\t\t\tcontent: diff,\n\t\t\t\t} satisfies GenerationOutput;\n\t\t\t}",
+      "replacement": "case \"diff\":",
+      "originalLine": "\t\t\tcase \"diff\": {",
+      "mutatedLine": "\t\t\tcase \"diff\":",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 245,
+      "endLine": 245,
+      "mutator": "StringLiteral",
+      "original": "\"diff\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\tcase \"diff\": {",
+      "mutatedLine": "\t\t\tcase \"\": {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 245,
+      "endLine": 261,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\t\t\tconst diff = await getPullRequestDiff({\n\t\t\t\t\trepositoryNodeId: args.webhookEvent.data.payload.repository.node_id,\n\t\t\t\t\tpullNumber: args.webhookEvent.data.payload.pull_request.number,\n\t\t\t\t\tauthConfig: {\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t},\n\t\t\t\t});\n\t\t\t\treturn {\n\t\t\t\t\ttype: \"generated-text\",\n\t\t\t\t\toutputId: args.output.id,\n\t\t\t\t\tcontent: diff,\n\t\t\t\t} satisfies GenerationOutput;\n\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\tcase \"diff\": {",
+      "mutatedLine": "\t\t\tcase \"diff\": {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 246,
+      "endLine": 255,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\t\t\t\t\trepositoryNodeId: args.webhookEvent.data.payload.repository.node_id,\n\t\t\t\t\tpullNumber: args.webhookEvent.data.payload.pull_request.number,\n\t\t\t\t\tauthConfig: {\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t},\n\t\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t\tconst diff = await getPullRequestDiff({",
+      "mutatedLine": "\t\t\t\tconst diff = await getPullRequestDiff({}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 249,
+      "endLine": 254,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t\t\tauthConfig: {",
+      "mutatedLine": "\t\t\t\t\tauthConfig: {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 250,
+      "endLine": 250,
+      "mutator": "StringLiteral",
+      "original": "\"app-installation\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\t\t\tstrategy: \"app-installation\",",
+      "mutatedLine": "\t\t\t\t\t\tstrategy: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 256,
+      "endLine": 260,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\t\t\t\t\ttype: \"generated-text\",\n\t\t\t\t\toutputId: args.output.id,\n\t\t\t\t\tcontent: diff,\n\t\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t\treturn {",
+      "mutatedLine": "\t\t\t\treturn {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 257,
+      "endLine": 257,
+      "mutator": "StringLiteral",
+      "original": "\"generated-text\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\t\ttype: \"generated-text\",",
+      "mutatedLine": "\t\t\t\t\ttype: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 276,
+      "endLine": 276,
+      "mutator": "ConditionalExpression",
+      "original": "args.githubTrigger.event.id !== \"github.pull_request.ready_for_review\"",
+      "replacement": "false",
+      "originalLine": "\t\targs.githubTrigger.event.id !== \"github.pull_request.ready_for_review\" ||",
+      "mutatedLine": "\t\tfalse ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 276,
+      "endLine": 276,
+      "mutator": "EqualityOperator",
+      "original": "args.githubTrigger.event.id !== \"github.pull_request.ready_for_review\"",
+      "replacement": "args.githubTrigger.event.id === \"github.pull_request.ready_for_review\"",
+      "originalLine": "\t\targs.githubTrigger.event.id !== \"github.pull_request.ready_for_review\" ||",
+      "mutatedLine": "\t\targs.githubTrigger.event.id === \"github.pull_request.ready_for_review\" ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 276,
+      "endLine": 276,
+      "mutator": "StringLiteral",
+      "original": "\"github.pull_request.ready_for_review\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\targs.githubTrigger.event.id !== \"github.pull_request.ready_for_review\" ||",
+      "mutatedLine": "\t\targs.githubTrigger.event.id !== \"\" ||",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 277,
+      "endLine": 277,
+      "mutator": "ConditionalExpression",
+      "original": "args.trigger.configuration.provider !== \"github\"",
+      "replacement": "false",
+      "originalLine": "\t\targs.trigger.configuration.provider !== \"github\"",
+      "mutatedLine": "\t\tfalse",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 277,
+      "endLine": 277,
+      "mutator": "EqualityOperator",
+      "original": "args.trigger.configuration.provider !== \"github\"",
+      "replacement": "args.trigger.configuration.provider === \"github\"",
+      "originalLine": "\t\targs.trigger.configuration.provider !== \"github\"",
+      "mutatedLine": "\t\targs.trigger.configuration.provider === \"github\"",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 277,
+      "endLine": 277,
+      "mutator": "StringLiteral",
+      "original": "\"github\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\targs.trigger.configuration.provider !== \"github\"",
+      "mutatedLine": "\t\targs.trigger.configuration.provider !== \"\"",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 321,
+      "endLine": 337,
+      "mutator": "ConditionalExpression",
+      "original": "case \"diff\": {\n\t\t\t\tconst diff = await getPullRequestDiff({\n\t\t\t\t\trepositoryNodeId: args.webhookEvent.data.payload.repository.node_id,\n\t\t\t\t\tpullNumber: args.webhookEvent.data.payload.pull_request.number,\n\t\t\t\t\tauthConfig: {\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t},\n\t\t\t\t});\n\t\t\t\treturn {\n\t\t\t\t\ttype: \"generated-text\",\n\t\t\t\t\toutputId: args.output.id,\n\t\t\t\t\tcontent: diff,\n\t\t\t\t} satisfies GenerationOutput;\n\t\t\t}",
+      "replacement": "case \"diff\":",
+      "originalLine": "\t\t\tcase \"diff\": {",
+      "mutatedLine": "\t\t\tcase \"diff\":",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 321,
+      "endLine": 321,
+      "mutator": "StringLiteral",
+      "original": "\"diff\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\tcase \"diff\": {",
+      "mutatedLine": "\t\t\tcase \"\": {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 321,
+      "endLine": 337,
+      "mutator": "BlockStatement",
+      "original": "{\n\t\t\t\tconst diff = await getPullRequestDiff({\n\t\t\t\t\trepositoryNodeId: args.webhookEvent.data.payload.repository.node_id,\n\t\t\t\t\tpullNumber: args.webhookEvent.data.payload.pull_request.number,\n\t\t\t\t\tauthConfig: {\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t},\n\t\t\t\t});\n\t\t\t\treturn {\n\t\t\t\t\ttype: \"generated-text\",\n\t\t\t\t\toutputId: args.output.id,\n\t\t\t\t\tcontent: diff,\n\t\t\t\t} satisfies GenerationOutput;\n\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\tcase \"diff\": {",
+      "mutatedLine": "\t\t\tcase \"diff\": {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 322,
+      "endLine": 331,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\t\t\t\t\trepositoryNodeId: args.webhookEvent.data.payload.repository.node_id,\n\t\t\t\t\tpullNumber: args.webhookEvent.data.payload.pull_request.number,\n\t\t\t\t\tauthConfig: {\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t},\n\t\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t\tconst diff = await getPullRequestDiff({",
+      "mutatedLine": "\t\t\t\tconst diff = await getPullRequestDiff({}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 325,
+      "endLine": 330,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\t\t\t\t\t\tstrategy: \"app-installation\",\n\t\t\t\t\t\tappId: args.appId,\n\t\t\t\t\t\tprivateKey: args.privateKey,\n\t\t\t\t\t\tinstallationId: args.installationId,\n\t\t\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t\t\tauthConfig: {",
+      "mutatedLine": "\t\t\t\t\tauthConfig: {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 326,
+      "endLine": 326,
+      "mutator": "StringLiteral",
+      "original": "\"app-installation\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\t\t\tstrategy: \"app-installation\",",
+      "mutatedLine": "\t\t\t\t\t\tstrategy: \"\",",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 332,
+      "endLine": 336,
+      "mutator": "ObjectLiteral",
+      "original": "{\n\t\t\t\t\ttype: \"generated-text\",\n\t\t\t\t\toutputId: args.output.id,\n\t\t\t\t\tcontent: diff,\n\t\t\t\t}",
+      "replacement": "{}",
+      "originalLine": "\t\t\t\treturn {",
+      "mutatedLine": "\t\t\t\treturn {}",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/giselle-engine/src/core/github/trigger-utils.ts",
+      "line": 333,
+      "endLine": 333,
+      "mutator": "StringLiteral",
+      "original": "\"generated-text\"",
+      "replacement": "\"\"",
+      "originalLine": "\t\t\t\t\ttype: \"generated-text\",",
+      "mutatedLine": "\t\t\t\t\ttype: \"\",",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:21:45.144Z",
+  "placeholderEnv": [],
+  "logicLines": 73,
+  "changedSourceFiles": [
+    "internal-packages/workflow-designer-ui/src/header/ui/trigger-input-dialog.tsx",
+    "packages/flow/src/trigger/github.ts",
+    "packages/giselle-engine/src/core/flows/resolve-trigger.ts",
+    "packages/giselle-engine/src/core/github/trigger-utils.ts",
+    "packages/github-tool/src/index.ts",
+    "packages/github-tool/src/pull-requests.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [
+    "internal-packages/workflow-designer-ui/src/header/ui/trigger-input-dialog.tsx",
+    "packages/github-tool/src/index.ts",
+    "packages/github-tool/src/pull-requests.ts",
+    "packages/flow/src/trigger/github.ts"
+  ],
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": [
+      {
+        "file": "packages/giselle-engine/src/core/github/trigger-utils.test.ts",
+        "line": 216,
+        "rule": "skipped-test",
+        "reason": "`describe.skip` disables every test in this suite; it never runs",
+        "test": "id"
+      }
+    ]
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 39 of 39 planted changes on the changed lines (score 0%, threshold 60%)",
+    "threshold": 60
+  }
+}

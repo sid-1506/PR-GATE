@@ -1,0 +1,10 @@
+
+$ <pr-gate>/.work/node/22/bin/node ~/.cache/pr-gate/trees/better-auth__better-auth-7441/node_modules/.pnpm/vitest@4.0.16_@opentelemetry+api@1.9.0_@types+node@25.0.6_happy-dom@20.0.11_jiti@2.6.1__f3262d828e563dc57b50bdbd5b03ee78/node_modules/vitest/vitest.mjs run --reporter=json --outputFile=<pr-gate>/.work/logs/better-auth__better-auth-7441/tests-packages_better_auth.json   (cwd ~/.cache/pr-gate/trees/better-auth__better-auth-7441/packages/better-auth)
+JSON report written to <pr-gate>/.work/logs/better-auth__better-auth-7441/tests-packages_better_auth.json
+
+[exit 1 after 233011 ms]
+
+$ <pr-gate>/.work/node/22/bin/node ~/.cache/pr-gate/trees/better-auth__better-auth-7441/node_modules/.pnpm/vitest@4.0.16_@opentelemetry+api@1.9.0_@types+node@25.0.6_happy-dom@20.0.11_jiti@2.6.1__f3262d828e563dc57b50bdbd5b03ee78/node_modules/vitest/vitest.mjs run --reporter=json --outputFile=<pr-gate>/.work/logs/better-auth__better-auth-7441/tests-packages_better_auth.json   (cwd ~/.cache/pr-gate/trees/better-auth__better-auth-7441/packages/better-auth)
+JSON report written to <pr-gate>/.work/logs/better-auth__better-auth-7441/tests-packages_better_auth.json
+
+[exit 1 after 176470 ms]

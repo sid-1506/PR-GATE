@@ -1,0 +1,266 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "liam-hq/liam",
+  "pr": 3385,
+  "agent": "Devin",
+  "url": "https://github.com/liam-hq/liam/pull/3385",
+  "head": "7d1d74316994d385e61b6a79d1e7e49f81e5d835",
+  "base": "1dfff7bba93d2a3f773751e75c36cafbdbd4b7aa",
+  "mergeBase": "1dfff7bba93d2a3f773751e75c36cafbdbd4b7aa",
+  "status": "ran",
+  "timings": {
+    "installMs": 22790,
+    "buildMs": 9810,
+    "testMs": 3684,
+    "mutationMs": 9800,
+    "totalMs": 67615,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "frontend/internal-packages/agent",
+      "runner": "vitest",
+      "runnerVersion": "3.2.4",
+      "changedSourceFiles": [
+        "frontend/internal-packages/agent/src/createGraph.ts",
+        "frontend/internal-packages/agent/src/qa-agent/distributeRequirements/index.ts",
+        "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+        "frontend/internal-packages/agent/src/types.ts",
+        "frontend/internal-packages/agent/src/utils/schema/analyzedRequirements.ts",
+        "frontend/internal-packages/agent/src/utils/transformWorkflowStateToArtifact.ts",
+        "frontend/internal-packages/agent/src/utils/workflowSetup.ts",
+        "frontend/internal-packages/agent/src/workflowAnnotation.ts"
+      ],
+      "mutateRanges": [
+        "src/createGraph.ts:35-35",
+        "src/qa-agent/shared/qaAgentAnnotation.ts:3-3",
+        "src/qa-agent/shared/qaAgentAnnotation.ts:13-20",
+        "src/types.ts:12-16",
+        "src/utils/transformWorkflowStateToArtifact.ts:125-125",
+        "src/utils/transformWorkflowStateToArtifact.ts:127-129",
+        "src/utils/workflowSetup.ts:117-121",
+        "src/workflowAnnotation.ts:4-4",
+        "src/workflowAnnotation.ts:9-16"
+      ],
+      "tests": {
+        "total": 136,
+        "passed": 135,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 14,
+        "killed": 0,
+        "survived": 10,
+        "noCoverage": 4,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 0
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 14,
+    "killed": 0,
+    "survived": 10,
+    "noCoverage": 4,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 0
+  },
+  "survivors": [
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "line": 13,
+      "endLine": 20,
+      "mutator": "ObjectLiteral",
+      "original": "{\n    reducer: (x, y) => y ?? x,\n    default: () => ({\n      businessRequirement: '',\n      functionalRequirements: {},\n      nonFunctionalRequirements: {},\n    }),\n  }",
+      "replacement": "{}",
+      "originalLine": "  analyzedRequirements: Annotation<AnalyzedRequirements>({",
+      "mutatedLine": "  analyzedRequirements: Annotation<AnalyzedRequirements>({}",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "line": 14,
+      "endLine": 14,
+      "mutator": "ArrowFunction",
+      "original": "(x, y) => y ?? x",
+      "replacement": "() => undefined",
+      "originalLine": "    reducer: (x, y) => y ?? x,",
+      "mutatedLine": "    reducer: () => undefined,",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "line": 15,
+      "endLine": 19,
+      "mutator": "ArrowFunction",
+      "original": "() => ({\n      businessRequirement: '',\n      functionalRequirements: {},\n      nonFunctionalRequirements: {},\n    })",
+      "replacement": "() => undefined",
+      "originalLine": "    default: () => ({",
+      "mutatedLine": "    default: () => undefined",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "line": 15,
+      "endLine": 19,
+      "mutator": "ObjectLiteral",
+      "original": "{\n      businessRequirement: '',\n      functionalRequirements: {},\n      nonFunctionalRequirements: {},\n    }",
+      "replacement": "{}",
+      "originalLine": "    default: () => ({",
+      "mutatedLine": "    default: () => ({}",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "line": 16,
+      "endLine": 16,
+      "mutator": "StringLiteral",
+      "original": "''",
+      "replacement": "\"Stryker was here!\"",
+      "originalLine": "      businessRequirement: '',",
+      "mutatedLine": "      businessRequirement: \"Stryker was here!\",",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/workflowAnnotation.ts",
+      "line": 9,
+      "endLine": 16,
+      "mutator": "ObjectLiteral",
+      "original": "{\n    reducer: (x, y) => y ?? x,\n    default: () => ({\n      businessRequirement: '',\n      functionalRequirements: {},\n      nonFunctionalRequirements: {},\n    }),\n  }",
+      "replacement": "{}",
+      "originalLine": "  analyzedRequirements: Annotation<AnalyzedRequirements>({",
+      "mutatedLine": "  analyzedRequirements: Annotation<AnalyzedRequirements>({}",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/workflowAnnotation.ts",
+      "line": 10,
+      "endLine": 10,
+      "mutator": "ArrowFunction",
+      "original": "(x, y) => y ?? x",
+      "replacement": "() => undefined",
+      "originalLine": "    reducer: (x, y) => y ?? x,",
+      "mutatedLine": "    reducer: () => undefined,",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/workflowAnnotation.ts",
+      "line": 11,
+      "endLine": 15,
+      "mutator": "ArrowFunction",
+      "original": "() => ({\n      businessRequirement: '',\n      functionalRequirements: {},\n      nonFunctionalRequirements: {},\n    })",
+      "replacement": "() => undefined",
+      "originalLine": "    default: () => ({",
+      "mutatedLine": "    default: () => undefined",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/workflowAnnotation.ts",
+      "line": 11,
+      "endLine": 15,
+      "mutator": "ObjectLiteral",
+      "original": "{\n      businessRequirement: '',\n      functionalRequirements: {},\n      nonFunctionalRequirements: {},\n    }",
+      "replacement": "{}",
+      "originalLine": "    default: () => ({",
+      "mutatedLine": "    default: () => ({}",
+      "status": "Survived"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/workflowAnnotation.ts",
+      "line": 12,
+      "endLine": 12,
+      "mutator": "StringLiteral",
+      "original": "''",
+      "replacement": "\"Stryker was here!\"",
+      "originalLine": "      businessRequirement: '',",
+      "mutatedLine": "      businessRequirement: \"Stryker was here!\",",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [
+    {
+      "file": "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+      "line": 14,
+      "endLine": 14,
+      "mutator": "LogicalOperator",
+      "original": "y ?? x",
+      "replacement": "y && x",
+      "originalLine": "    reducer: (x, y) => y ?? x,",
+      "mutatedLine": "    reducer: (x, y) => y && x,",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/utils/workflowSetup.ts",
+      "line": 117,
+      "endLine": 121,
+      "mutator": "ObjectLiteral",
+      "original": "{\n            businessRequirement: '',\n            functionalRequirements: {},\n            nonFunctionalRequirements: {},\n          }",
+      "replacement": "{}",
+      "originalLine": "          analyzedRequirements: {",
+      "mutatedLine": "          analyzedRequirements: {}",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/utils/workflowSetup.ts",
+      "line": 118,
+      "endLine": 118,
+      "mutator": "StringLiteral",
+      "original": "''",
+      "replacement": "\"Stryker was here!\"",
+      "originalLine": "            businessRequirement: '',",
+      "mutatedLine": "            businessRequirement: \"Stryker was here!\",",
+      "status": "NoCoverage"
+    },
+    {
+      "file": "frontend/internal-packages/agent/src/workflowAnnotation.ts",
+      "line": 10,
+      "endLine": 10,
+      "mutator": "LogicalOperator",
+      "original": "y ?? x",
+      "replacement": "y && x",
+      "originalLine": "    reducer: (x, y) => y ?? x,",
+      "mutatedLine": "    reducer: (x, y) => y && x,",
+      "status": "NoCoverage"
+    }
+  ],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:25:31.656Z",
+  "placeholderEnv": [],
+  "logicLines": 22,
+  "changedSourceFiles": [
+    "frontend/internal-packages/agent/src/createGraph.ts",
+    "frontend/internal-packages/agent/src/qa-agent/distributeRequirements/index.ts",
+    "frontend/internal-packages/agent/src/qa-agent/shared/qaAgentAnnotation.ts",
+    "frontend/internal-packages/agent/src/types.ts",
+    "frontend/internal-packages/agent/src/utils/schema/analyzedRequirements.ts",
+    "frontend/internal-packages/agent/src/utils/transformWorkflowStateToArtifact.ts",
+    "frontend/internal-packages/agent/src/utils/workflowSetup.ts",
+    "frontend/internal-packages/agent/src/workflowAnnotation.ts"
+  ],
+  "node": "v22",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 14 of 14 planted changes on the changed lines (score 0%, threshold 60%)",
+    "threshold": 60
+  }
+}

@@ -44,14 +44,17 @@ export function run(
           try { process.kill(-child.pid!, "SIGKILL"); } catch { /* already gone */ }
         }, opts.timeoutMs)
       : null;
+    let finished = false;
     const done = (code: number | null) => {
+      if (finished) return; // 'error' and 'close' can both fire when a spawn fails
+      finished = true;
       if (child.pid) live.delete(child.pid);
       if (timer) clearTimeout(timer);
       log.write(`\n[exit ${code}${timedOut ? ", TIMED OUT" : ""} after ${Date.now() - t0} ms]\n`);
       log.end();
       resolve({ code, ms: Date.now() - t0, timedOut });
     };
-    child.on("error", (e) => { log.write(`spawn error: ${e.message}\n`); done(null); });
+    child.on("error", (e) => { if (!finished) log.write(`spawn error: ${e.message}\n`); done(null); });
     child.on("close", (code) => done(code));
   });
 }

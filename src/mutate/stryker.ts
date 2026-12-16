@@ -37,8 +37,11 @@ export function placeKit(pkgDir: string): string {
   const dest = join(pkgDir, KIT_DIR_IN_TREE, "node_modules");
   if (!existsSync(join(dest, "@stryker-mutator", "core"))) {
     mkdirSync(dirname(dest), { recursive: true });
-    try { execFileSync("cp", ["-cR", join(KIT, "node_modules"), dest]); }
-    catch { execFileSync("cp", ["-R", join(KIT, "node_modules"), dest]); }
+    // macOS: clone-on-write copy (fast, no extra disk); elsewhere a plain recursive copy
+    if (process.platform === "darwin") {
+      try { execFileSync("cp", ["-cR", join(KIT, "node_modules"), dest], { stdio: "ignore" }); return dest; } catch { /* fall through */ }
+    }
+    execFileSync("cp", ["-R", join(KIT, "node_modules"), dest]);
   }
   return dest;
 }
@@ -164,6 +167,9 @@ export async function runStryker(opts: {
     clearTextReporter: { allowColor: false, logTests: false, maxTestsToLog: 0 },
     timeoutMS: 15000,
     timeoutFactor: 2,
+    // Stryker's default is 5 min. Large suites with perTest coverage (better-auth core: ~1,450 tests) need longer for
+    // the initial run; 12 min stays inside the 15-min per-package limit. Every dry run that finished did so in < 5 min.
+    dryRunTimeoutMinutes: 12,
     tempDirName: ".stryker-tmp",
     cleanTempDir: true,
     inPlace: false,

@@ -8,13 +8,14 @@
   "head": "836b1281c9de05dff2029610f683ae6f773d43fd",
   "base": "554c2b3f48f3be293c36714bf1f548a0ca995d1d",
   "mergeBase": "554c2b3f48f3be293c36714bf1f548a0ca995d1d",
-  "status": "skipped",
+  "status": "ran",
   "timings": {
-    "installMs": 31692,
-    "buildMs": 63271,
-    "testMs": 54931,
-    "mutationMs": null,
-    "totalMs": 151209
+    "installMs": 37609,
+    "buildMs": 0,
+    "testMs": 57706,
+    "mutationMs": 138489,
+    "totalMs": 268924,
+    "installReused": false
   },
   "packages": [
     {
@@ -24,25 +25,248 @@
       "changedSourceFiles": [
         "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts"
       ],
-      "mutateRanges": [],
+      "mutateRanges": [
+        "src/plugin/removeValuesFromNode.ts:14-43",
+        "src/plugin/removeValuesFromNode.ts:49-49",
+        "src/plugin/removeValuesFromNode.ts:54-54",
+        "src/plugin/removeValuesFromNode.ts:59-59",
+        "src/plugin/removeValuesFromNode.ts:64-64",
+        "src/plugin/removeValuesFromNode.ts:271-276"
+      ],
       "tests": {
         "total": 1559,
-        "passed": 1552,
-        "failed": 7,
-        "exitCode": 1
+        "passed": 1559,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
       },
-      "mutation": null
+      "mutation": {
+        "generated": 44,
+        "killed": 27,
+        "survived": 17,
+        "noCoverage": 0,
+        "timeout": 0,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 61.36
+      }
     }
   ],
-  "mutation": null,
-  "survivors": [],
+  "mutation": {
+    "generated": 44,
+    "killed": 27,
+    "survived": 17,
+    "noCoverage": 0,
+    "timeout": 0,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 61.36
+  },
+  "survivors": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 27,
+      "endLine": 27,
+      "mutator": "ConditionalExpression",
+      "original": "'layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined') {",
+      "mutatedLine": "  if (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 27,
+      "endLine": 27,
+      "mutator": "LogicalOperator",
+      "original": "'layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined'",
+      "replacement": "'layoutSizingHorizontal' in node || typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined'",
+      "originalLine": "  if ('layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined') {",
+      "mutatedLine": "  if ('layoutSizingHorizontal' in node || typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined') {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 27,
+      "endLine": 27,
+      "mutator": "ConditionalExpression",
+      "original": "typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined') {",
+      "mutatedLine": "  if ('layoutSizingHorizontal' in node && true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 27,
+      "endLine": 27,
+      "mutator": "StringLiteral",
+      "original": "'undefined'",
+      "replacement": "\"\"",
+      "originalLine": "  if ('layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== 'undefined') {",
+      "mutatedLine": "  if ('layoutSizingHorizontal' in node && typeof autoLayoutSizingState.layoutSizingHorizontal !== \"\") {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "ConditionalExpression",
+      "original": "'layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined') {",
+      "mutatedLine": "  if (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "LogicalOperator",
+      "original": "'layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined'",
+      "replacement": "'layoutSizingVertical' in node || typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined'",
+      "originalLine": "  if ('layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined') {",
+      "mutatedLine": "  if ('layoutSizingVertical' in node || typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined') {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "ConditionalExpression",
+      "original": "typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined') {",
+      "mutatedLine": "  if ('layoutSizingVertical' in node && true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 31,
+      "endLine": 31,
+      "mutator": "StringLiteral",
+      "original": "'undefined'",
+      "replacement": "\"\"",
+      "originalLine": "  if ('layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== 'undefined') {",
+      "mutatedLine": "  if ('layoutSizingVertical' in node && typeof autoLayoutSizingState.layoutSizingVertical !== \"\") {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 35,
+      "endLine": 35,
+      "mutator": "ConditionalExpression",
+      "original": "'primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 35,
+      "endLine": 35,
+      "mutator": "LogicalOperator",
+      "original": "'primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined'",
+      "replacement": "'primaryAxisSizingMode' in node || typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined'",
+      "originalLine": "  if ('primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if ('primaryAxisSizingMode' in node || typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined') {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 35,
+      "endLine": 35,
+      "mutator": "ConditionalExpression",
+      "original": "typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if ('primaryAxisSizingMode' in node && true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 35,
+      "endLine": 35,
+      "mutator": "StringLiteral",
+      "original": "'undefined'",
+      "replacement": "\"\"",
+      "originalLine": "  if ('primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if ('primaryAxisSizingMode' in node && typeof autoLayoutSizingState.primaryAxisSizingMode !== \"\") {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "ConditionalExpression",
+      "original": "'counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if (true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "LogicalOperator",
+      "original": "'counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined'",
+      "replacement": "'counterAxisSizingMode' in node || typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined'",
+      "originalLine": "  if ('counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if ('counterAxisSizingMode' in node || typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined') {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "ConditionalExpression",
+      "original": "typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined'",
+      "replacement": "true",
+      "originalLine": "  if ('counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if ('counterAxisSizingMode' in node && true) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 39,
+      "endLine": 39,
+      "mutator": "StringLiteral",
+      "original": "'undefined'",
+      "replacement": "\"\"",
+      "originalLine": "  if ('counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== 'undefined') {",
+      "mutatedLine": "  if ('counterAxisSizingMode' in node && typeof autoLayoutSizingState.counterAxisSizingMode !== \"\") {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts",
+      "line": 274,
+      "endLine": 274,
+      "mutator": "CallExpression",
+      "original": "node.resize(0.1, 0.1);",
+      "replacement": ";",
+      "originalLine": "        node.resize(0.1, 0.1);",
+      "mutatedLine": "        ;",
+      "status": "Survived"
+    }
+  ],
   "noCoverage": [],
   "settings": {
     "concurrency": 2,
     "timeLimitMin": 15,
     "strykerVersion": "10.1.1"
   },
-  "finishedAt": "2026-12-15T19:42:19.758Z",
+  "finishedAt": "2026-12-16T04:44:10.886Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
   "logicLines": 28,
   "changedSourceFiles": [
     "packages/tokens-studio-for-figma/src/plugin/removeValuesFromNode.ts"
@@ -50,8 +274,14 @@
   "node": "v22",
   "packageManager": "yarn",
   "unmutatedFiles": [],
-  "skip": {
-    "code": "tests-fail-on-head",
-    "detail": "packages/tokens-studio-for-figma: exit 1, 7 failed of 1559; failing files: src/app/components/ImportedTokensDialog.test.tsx, src/app/components/AddLicenseKey/AddLicenseKey.test.tsx"
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 17 of 44 planted changes on the changed lines (score 61.36%, threshold 60%); 0 weak-assertion flags on 3 new tests",
+    "threshold": 60
   }
 }

@@ -168,5 +168,16 @@
   ],
   "node": "v22",
   "packageManager": "pnpm",
-  "unmutatedFiles": []
+  "unmutatedFiles": [],
+  "reusedFrom": "phase3 (results/phase3-selection.json), reused as-is",
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "RED",
+    "reason": "tests did not catch 8 of 10 planted changes on the changed lines (score 20%, threshold 60%)",
+    "threshold": 60
+  }
 }

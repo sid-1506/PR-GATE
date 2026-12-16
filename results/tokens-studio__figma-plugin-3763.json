@@ -1,0 +1,166 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3763,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3763",
+  "head": "a8aaecd1e952cc37c6547d39f030eaf25c624387",
+  "base": "b3433f6a16073cfc236a1f67a00a105079e5fdf6",
+  "mergeBase": "b3433f6a16073cfc236a1f67a00a105079e5fdf6",
+  "status": "ran",
+  "timings": {
+    "installMs": 37197,
+    "buildMs": 0,
+    "testMs": 116854,
+    "mutationMs": 560396,
+    "totalMs": 737031,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/store/remoteTokens.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/setBooleanValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setColorValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setNumberValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setStringValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+        "packages/tokens-studio-for-figma/src/plugin/updateStyles.ts",
+        "packages/tokens-studio-for-figma/src/utils/autoSelectThemes.ts"
+      ],
+      "mutateRanges": [
+        "src/app/store/remoteTokens.tsx:711-711",
+        "src/app/store/remoteTokens.tsx:713-714",
+        "src/app/store/remoteTokens.tsx:721-721",
+        "src/app/store/remoteTokens.tsx:724-724",
+        "src/plugin/setValuesOnVariable.ts:245-250",
+        "src/plugin/setValuesOnVariable.ts:257-258",
+        "src/plugin/setValuesOnVariable.ts:276-278",
+        "src/plugin/setValuesOnVariable.ts:280-280",
+        "src/plugin/updateStyles.ts:54-54",
+        "src/plugin/updateStyles.ts:58-58",
+        "src/plugin/updateStyles.ts:62-62",
+        "src/utils/autoSelectThemes.ts:6-6",
+        "src/utils/autoSelectThemes.ts:21-21",
+        "src/utils/autoSelectThemes.ts:47-47"
+      ],
+      "tests": {
+        "total": 1544,
+        "passed": 1544,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 14,
+        "killed": 7,
+        "survived": 4,
+        "noCoverage": 0,
+        "timeout": 3,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 71.43
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 14,
+    "killed": 7,
+    "survived": 4,
+    "noCoverage": 0,
+    "timeout": 3,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 71.43
+  },
+  "survivors": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+      "line": 247,
+      "endLine": 247,
+      "mutator": "MethodExpression",
+      "original": "key.toLowerCase()",
+      "replacement": "key.toUpperCase()",
+      "originalLine": "                    const hasKeyLowercase = Object.prototype.hasOwnProperty.call(newCodeSyntax, key.toLowerCase());",
+      "mutatedLine": "                    const hasKeyLowercase = Object.prototype.hasOwnProperty.call(newCodeSyntax, key.toUpperCase());",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+      "line": 248,
+      "endLine": 248,
+      "mutator": "ConditionalExpression",
+      "original": "hasKey || hasKeyLowercase",
+      "replacement": "true",
+      "originalLine": "                    const keyExists = hasKey || hasKeyLowercase;",
+      "mutatedLine": "                    const keyExists = true;",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+      "line": 276,
+      "endLine": 276,
+      "mutator": "LogicalOperator",
+      "original": "keyExists && syntaxValue === undefined",
+      "replacement": "keyExists || syntaxValue === undefined",
+      "originalLine": "                    } else if (keyExists && syntaxValue === undefined) {",
+      "mutatedLine": "                    } else if (keyExists || syntaxValue === undefined) {",
+      "status": "Survived"
+    },
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+      "line": 276,
+      "endLine": 276,
+      "mutator": "ConditionalExpression",
+      "original": "syntaxValue === undefined",
+      "replacement": "true",
+      "originalLine": "                    } else if (keyExists && syntaxValue === undefined) {",
+      "mutatedLine": "                    } else if (keyExists && true) {",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T21:33:51.264Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
+  "logicLines": 11,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/store/remoteTokens.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/setBooleanValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setColorValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setNumberValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setStringValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/setValuesOnVariable.ts",
+    "packages/tokens-studio-for-figma/src/plugin/updateStyles.ts",
+    "packages/tokens-studio-for-figma/src/utils/autoSelectThemes.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 0,
+    "analysed": 0,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 4 of 14 planted changes on the changed lines (score 71.43%, threshold 60%); 0 weak-assertion flags on 0 new tests",
+    "threshold": 60
+  }
+}

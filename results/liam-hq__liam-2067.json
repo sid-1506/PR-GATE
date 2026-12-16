@@ -58,5 +58,16 @@
   "skip": {
     "code": "tests-fail-on-head",
     "detail": "frontend/apps/app: exit 1, 2 failed of 19; failing files: app/api/webhook/github/utils/__tests__/checkSchemaChanges.test.ts"
+  },
+  "reusedFrom": "phase3 (results/phase3-selection.json), reused as-is",
+  "scan": {
+    "newTests": 13,
+    "analysed": 13,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: frontend/apps/app: exit 1, 2 failed of 19; failing files: app/api/webhook/github/utils/__tests__/checkSchemaChanges.test.ts); 0 weak-assertion flags on 13 new tests",
+    "threshold": 60
   }
 }

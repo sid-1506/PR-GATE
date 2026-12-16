@@ -1,0 +1,33 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8404,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/scalar/scalar/pull/8404",
+  "head": "9437b83d5553ed80a620037a8e4656c1be41e583",
+  "base": "073dee77ac49b034739d96180159a6f9a776a976",
+  "mergeBase": "",
+  "status": "skipped",
+  "timings": {
+    "installMs": null,
+    "buildMs": null,
+    "testMs": null,
+    "mutationMs": null,
+    "totalMs": 4913575
+  },
+  "packages": [],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:03:51.017Z",
+  "skip": {
+    "code": "fetch-failed",
+    "detail": "git worktree add --detach -f ~/.cache/pr-gate/trees/scalar__scalar-8404 9437b83d5553ed80a620037a8e4656c1be41e583 failed: Preparing worktree (detached HEAD 9437b83d5)"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3621,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3621",
+  "head": "df681e9c77ccf237c8fb7382faa8af7c00b37f1e",
+  "base": "a9bffd2dbf0a8e9d83e2fad7a2f9f2483180bff6",
+  "mergeBase": "a9bffd2dbf0a8e9d83e2fad7a2f9f2483180bff6",
+  "status": "ran",
+  "timings": {
+    "installMs": 46444,
+    "buildMs": 0,
+    "testMs": 77863,
+    "mutationMs": 466867,
+    "totalMs": 612207,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/plugin/updateVariablesToReference.ts"
+      ],
+      "mutateRanges": [
+        "src/plugin/updateVariablesToReference.ts:2-2",
+        "src/plugin/updateVariablesToReference.ts:6-9",
+        "src/plugin/updateVariablesToReference.ts:11-29",
+        "src/plugin/updateVariablesToReference.ts:32-32"
+      ],
+      "tests": {
+        "total": 1490,
+        "passed": 1490,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": {
+        "generated": 17,
+        "killed": 10,
+        "survived": 1,
+        "noCoverage": 0,
+        "timeout": 6,
+        "compileError": 0,
+        "runtimeError": 0,
+        "ignored": 0,
+        "score": 94.12
+      }
+    }
+  ],
+  "mutation": {
+    "generated": 17,
+    "killed": 10,
+    "survived": 1,
+    "noCoverage": 0,
+    "timeout": 6,
+    "compileError": 0,
+    "runtimeError": 0,
+    "ignored": 0,
+    "score": 94.12
+  },
+  "survivors": [
+    {
+      "file": "packages/tokens-studio-for-figma/src/plugin/updateVariablesToReference.ts",
+      "line": 14,
+      "endLine": 14,
+      "mutator": "ConditionalExpression",
+      "original": "normalizedName === aliasVariable.referenceVariable",
+      "replacement": "true",
+      "originalLine": "      return normalizedName === aliasVariable.referenceVariable",
+      "mutatedLine": "      return true",
+      "status": "Survived"
+    }
+  ],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-15T21:21:34.078Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
+  "logicLines": 14,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/plugin/updateVariablesToReference.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "scan": {
+    "newTests": 3,
+    "analysed": 3,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "GREEN",
+    "reason": "tests did not catch 1 of 17 planted changes on the changed lines (score 94.12%, threshold 60%); 0 weak-assertion flags on 3 new tests",
+    "threshold": 60
+  }
+}

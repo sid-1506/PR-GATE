@@ -1,0 +1,302 @@
+
+$ pnpm install --frozen-lockfile   (cwd ~/.cache/pr-gate/trees/scalar__scalar-6189)
+/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10009
+    throw new Error(
+          ^
+
+Error: Error when performing the request to https://registry.npmjs.org/pnpm/-/pnpm-10.5.2.tgz; for troubleshooting help, see https://github.com/nodejs/corepack#troubleshooting
+    at fetch (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10009:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchUrlStream (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10039:20)
+    ... 4 lines matching cause stack trace ...
+    at async Object.runMain (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:11688:7) {
+  [cause]: TypeError: fetch failed
+      at node:internal/deps/undici/undici:15503:13
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async fetch (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10004:16)
+      at async fetchUrlStream (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10039:20)
+      at async download (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10191:18)
+      at async installVersion (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10307:55)
+      at async Engine.ensurePackageManager (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10844:32)
+      at async Engine.executePackageManagerRequest (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:10961:25)
+      at async Object.runMain (/opt/homebrew/Cellar/node@22/22.24.0/lib/node_modules/corepack/dist/lib/corepack.cjs:11688:7) {
+    [cause]: AggregateError [ETIMEDOUT]: 
+        at internalConnectMultiple (node:net:1135:18)
+        at internalConnectMultiple (node:net:1211:5)
+        at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+        at listOnTimeout (node:internal/timers:587:11)
+        at process.processTimers (node:internal/timers:521:7) {
+      code: 'ETIMEDOUT',
+      [errors]: [
+        Error: connect ETIMEDOUT 104.16.2.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.2.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:222:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:222',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.10.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.10.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:822:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:822',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.9.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.9.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:922:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:922',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.6.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.6.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:322:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:322',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.0.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.0.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:422:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:422',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.11.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.11.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:a22:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:a22',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.1.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.1.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:22:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:22',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.4.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.4.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:b22:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:b22',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.7.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.7.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:122:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:122',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.5.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.5.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:522:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:522',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.8.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.8.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:722:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:722',
+          port: 443
+        },
+        Error: connect ETIMEDOUT 104.16.3.34:443
+            at createConnectionError (node:net:1679:14)
+            at Timeout.internalConnectMultipleTimeout (node:net:1738:38)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -60,
+          code: 'ETIMEDOUT',
+          syscall: 'connect',
+          address: '104.16.3.34',
+          port: 443
+        },
+        Error: connect EHOSTUNREACH 2606:4700::6810:622:443 - Local (:::0)
+            at internalConnectMultiple (node:net:1207:16)
+            at Timeout.internalConnectMultipleTimeout (node:net:1743:5)
+            at listOnTimeout (node:internal/timers:587:11)
+            at process.processTimers (node:internal/timers:521:7) {
+          errno: -65,
+          code: 'EHOSTUNREACH',
+          syscall: 'connect',
+          address: '2606:4700::6810:622',
+          port: 443
+        }
+      ]
+    }
+  }
+}
+
+Node.js v22.24.0
+
+[exit 1 after 4191 ms]

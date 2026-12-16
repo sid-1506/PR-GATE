@@ -1,0 +1,111 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "tokens-studio/figma-plugin",
+  "pr": 3533,
+  "agent": "Copilot",
+  "url": "https://github.com/tokens-studio/figma-plugin/pull/3533",
+  "head": "52dd97cae91f82471975cc6bf841b24e717997a6",
+  "base": "4a80edc06fd695740bf8391984b68bbcbcbdcd57",
+  "mergeBase": "a6e27e1580088267bc16187c50d604eaf00f579a",
+  "status": "skipped",
+  "timings": {
+    "installMs": 46085,
+    "buildMs": 0,
+    "testMs": 64770,
+    "mutationMs": 10878545,
+    "totalMs": 12152098,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/tokens-studio-for-figma",
+      "runner": "jest",
+      "runnerVersion": "29.7.0",
+      "changedSourceFiles": [
+        "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+        "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+        "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+        "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/index.ts",
+        "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+        "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+        "packages/tokens-studio-for-figma/src/types/index.ts"
+      ],
+      "mutateRanges": [
+        "src/app/components/TokenGroup/TokenGroupHeading.tsx:37-39",
+        "src/app/components/TokensBottomBar.tsx:48-50",
+        "src/app/components/TokensBottomBar.tsx:52-59",
+        "src/app/components/TokensBottomBar.tsx:96-98",
+        "src/app/components/modals/LivingDocumentationModal.tsx:3-3",
+        "src/app/components/modals/LivingDocumentationModal.tsx:5-5",
+        "src/app/components/modals/LivingDocumentationModal.tsx:52-52",
+        "src/app/components/modals/LivingDocumentationModal.tsx:59-59",
+        "src/app/components/modals/LivingDocumentationModal.tsx:89-92",
+        "src/app/components/modals/LivingDocumentationModal.tsx:110-110",
+        "src/app/components/modals/LivingDocumentationModal.tsx:113-113",
+        "src/app/components/modals/LivingDocumentationModal.tsx:158-168",
+        "src/plugin/livingDocumentation/index.ts:13-13",
+        "src/plugin/livingDocumentation/index.ts:17-17",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:14-14",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:18-34",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:37-37",
+        "src/plugin/livingDocumentation/tokenOrchestration.ts:50-50",
+        "src/types/AsyncMessages.ts:194-194",
+        "src/types/index.ts:16-16"
+      ],
+      "tests": {
+        "total": 1410,
+        "passed": 1410,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T00:56:23.536Z",
+  "placeholderEnv": [
+    {
+      "name": "LICENSE_API_URL",
+      "value": "http://license-api.placeholder.invalid",
+      "why": "Key from packages/tokens-studio-for-figma/.env.example. The tests mock this service with msw handlers registered at `${process.env.LICENSE_API_URL}/get-license`, `/validate-license` and `/detach-license` (src/mocks/handlers.ts), and the code under test fetches the same `${process.env.LICENSE_API_URL}/...` URLs. Unset, both sides become 'undefined/...' and the AddLicenseKey tests fail. Any value works; no real request is made."
+    }
+  ],
+  "logicLines": 49,
+  "changedSourceFiles": [
+    "packages/tokens-studio-for-figma/src/app/components/TokenGroup/TokenGroupHeading.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/TokensBottomBar.tsx",
+    "packages/tokens-studio-for-figma/src/app/components/modals/LivingDocumentationModal.tsx",
+    "packages/tokens-studio-for-figma/src/app/store/providers/ado/ado.tsx",
+    "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/index.ts",
+    "packages/tokens-studio-for-figma/src/plugin/livingDocumentation/tokenOrchestration.ts",
+    "packages/tokens-studio-for-figma/src/types/AsyncMessages.ts",
+    "packages/tokens-studio-for-figma/src/types/index.ts"
+  ],
+  "node": "v22",
+  "packageManager": "yarn",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "mutation-time-limit",
+    "detail": "packages/tokens-studio-for-figma: exceeded 15 min, partial results discarded"
+  },
+  "scan": {
+    "newTests": 6,
+    "analysed": 6,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (mutation-time-limit: packages/tokens-studio-for-figma: exceeded 15 min, partial results discarded); 0 weak-assertion flags on 6 new tests",
+    "threshold": 60
+  }
+}

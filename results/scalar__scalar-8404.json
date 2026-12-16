@@ -1,0 +1,95 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8404,
+  "agent": "OpenAI_Codex",
+  "url": "https://github.com/scalar/scalar/pull/8404",
+  "head": "9437b83d5553ed80a620037a8e4656c1be41e583",
+  "base": "073dee77ac49b034739d96180159a6f9a776a976",
+  "mergeBase": "073dee77ac49b034739d96180159a6f9a776a976",
+  "status": "skipped",
+  "timings": {
+    "installMs": 14873,
+    "buildMs": 7012,
+    "testMs": 1218,
+    "mutationMs": 3333,
+    "totalMs": 46725,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/snippetz",
+      "runner": "vitest",
+      "runnerVersion": "4.0.16",
+      "changedSourceFiles": [
+        "packages/snippetz/src/httpsnippet-lite/targets/r/httr/client.ts",
+        "packages/snippetz/src/libs/http.ts",
+        "packages/snippetz/src/plugins/js/ofetch/ofetch.ts",
+        "packages/snippetz/src/plugins/node/ofetch/ofetch.ts",
+        "packages/snippetz/src/plugins/php/guzzle/guzzle.ts",
+        "packages/snippetz/src/plugins/python/requestsLike.ts",
+        "packages/snippetz/src/utils/convertWithHttpSnippetLite.ts"
+      ],
+      "mutateRanges": [
+        "src/httpsnippet-lite/targets/r/httr/client.ts:38-40",
+        "src/libs/http.ts:38-59",
+        "src/plugins/js/ofetch/ofetch.ts:3-3",
+        "src/plugins/js/ofetch/ofetch.ts:30-30",
+        "src/plugins/node/ofetch/ofetch.ts:3-3",
+        "src/plugins/node/ofetch/ofetch.ts:30-30",
+        "src/plugins/php/guzzle/guzzle.ts:3-3",
+        "src/plugins/php/guzzle/guzzle.ts:39-39",
+        "src/plugins/python/requestsLike.ts:3-4",
+        "src/plugins/python/requestsLike.ts:60-60",
+        "src/utils/convertWithHttpSnippetLite.ts:4-4",
+        "src/utils/convertWithHttpSnippetLite.ts:44-44"
+      ],
+      "tests": {
+        "total": 529,
+        "passed": 523,
+        "failed": 0,
+        "exitCode": 0,
+        "retried": false
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T04:19:29.065Z",
+  "placeholderEnv": [],
+  "logicLines": 22,
+  "changedSourceFiles": [
+    "packages/snippetz/src/httpsnippet-lite/targets/r/httr/client.ts",
+    "packages/snippetz/src/libs/http.ts",
+    "packages/snippetz/src/plugins/js/ofetch/ofetch.ts",
+    "packages/snippetz/src/plugins/node/ofetch/ofetch.ts",
+    "packages/snippetz/src/plugins/php/guzzle/guzzle.ts",
+    "packages/snippetz/src/plugins/python/requestsLike.ts",
+    "packages/snippetz/src/utils/convertWithHttpSnippetLite.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "stryker-failed",
+    "detail": "packages/snippetz: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run"
+  },
+  "scan": {
+    "newTests": 7,
+    "analysed": 7,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (stryker-failed: packages/snippetz: Stryker exit 1: Unexpected error occurred while running Stryker Error: Something went wrong in the initial test run); 0 weak-assertion flags on 7 new tests",
+    "threshold": 60
+  }
+}

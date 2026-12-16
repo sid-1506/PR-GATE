@@ -1,0 +1,76 @@
+
+$ pnpm install --frozen-lockfile   (cwd ~/.cache/pr-gate/trees/better-auth__better-auth-7471)
+Scope: all 30 workspace projects
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +2774
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 2774, reused 616, downloaded 0, added 0
+Progress: resolved 2774, reused 1360, downloaded 0, added 0
+Progress: resolved 2774, reused 2267, downloaded 0, added 0
+Progress: resolved 2774, reused 2740, downloaded 0, added 72
+Progress: resolved 2774, reused 2740, downloaded 0, added 199
+Progress: resolved 2774, reused 2740, downloaded 0, added 395
+Progress: resolved 2774, reused 2740, downloaded 0, added 503
+Progress: resolved 2774, reused 2740, downloaded 0, added 709
+Progress: resolved 2774, reused 2740, downloaded 0, added 801
+Progress: resolved 2774, reused 2740, downloaded 0, added 885
+Progress: resolved 2774, reused 2740, downloaded 0, added 945
+Progress: resolved 2774, reused 2740, downloaded 0, added 1044
+Progress: resolved 2774, reused 2740, downloaded 0, added 1062
+Progress: resolved 2774, reused 2740, downloaded 0, added 1096
+Progress: resolved 2774, reused 2740, downloaded 0, added 1137
+Progress: resolved 2774, reused 2740, downloaded 0, added 1225
+Progress: resolved 2774, reused 2740, downloaded 0, added 1362
+Progress: resolved 2774, reused 2740, downloaded 0, added 1393
+Progress: resolved 2774, reused 2740, downloaded 0, added 1451
+Progress: resolved 2774, reused 2740, downloaded 0, added 1495
+Progress: resolved 2774, reused 2740, downloaded 0, added 1561
+Progress: resolved 2774, reused 2740, downloaded 0, added 1635
+Progress: resolved 2774, reused 2740, downloaded 0, added 1718
+Progress: resolved 2774, reused 2740, downloaded 0, added 1729
+Progress: resolved 2774, reused 2740, downloaded 0, added 1734
+Progress: resolved 2774, reused 2740, downloaded 0, added 1811
+Progress: resolved 2774, reused 2740, downloaded 0, added 1886
+Progress: resolved 2774, reused 2740, downloaded 0, added 2007
+Progress: resolved 2774, reused 2740, downloaded 0, added 2117
+Progress: resolved 2774, reused 2740, downloaded 0, added 2269
+Progress: resolved 2774, reused 2740, downloaded 0, added 2322
+Progress: resolved 2774, reused 2740, downloaded 0, added 2381
+Progress: resolved 2774, reused 2740, downloaded 0, added 2414
+Progress: resolved 2774, reused 2740, downloaded 0, added 2510
+Progress: resolved 2774, reused 2740, downloaded 0, added 2626
+Progress: resolved 2774, reused 2740, downloaded 0, added 2773
+Progress: resolved 2774, reused 2740, downloaded 0, added 2774, done
+
+devDependencies:
++ @arethetypeswrong/cli 0.18.2
++ @biomejs/biome 2.3.11
++ @types/bun 1.3.5
++ @types/node 25.0.6
++ @vitest/coverage-istanbul 4.0.16
++ bumpp 10.3.2
++ cspell 9.4.0
++ knip 5.80.2
++ nyc 17.1.0
++ publint 0.3.16
++ remark-cli 12.0.1
++ remark-mdx 3.1.1
++ remark-preset-wooorm 11.0.0
++ tinyglobby 0.2.15
++ turbo 2.7.4
++ typescript 5.9.3
++ vitest 4.0.16
+
+docs postinstall$ fumadocs-mdx
+docs postinstall: [MDX] generated files in 19.880999999999858ms
+docs postinstall: Done
+packages/better-auth prepare$ prisma generate --schema ./src/adapters/prisma-adapter/test/base.prisma
+packages/better-auth prepare: Prisma schema loaded from src/adapters/prisma-adapter/test/base.prisma
+packages/better-auth prepare: ✔ Generated Prisma Client (v5.22.0) to ./../../node_modules/.pnpm/@prisma+client@5.22.0_prisma@5.22.0/node_modules/@prisma/client in 113ms
+packages/better-auth prepare: Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+packages/better-auth prepare: Tip: Want to react to database changes in your app as they happen? Discover how with Pulse: https://pris.ly/tip-1-pulse
+packages/better-auth prepare: Done
+Done in 52.4s using pnpm v10.28.0
+
+[exit 0 after 52828 ms]

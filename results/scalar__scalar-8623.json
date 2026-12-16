@@ -1,0 +1,71 @@
+{
+  "tool": "pr-gate",
+  "kind": "mutation",
+  "repo": "scalar/scalar",
+  "pr": 8623,
+  "agent": "Cursor",
+  "url": "https://github.com/scalar/scalar/pull/8623",
+  "head": "a44ffdcbaa2a5b78384d744ddbe46158a5a810ce",
+  "base": "f1570262927b102e1d58ee4c1886e427aa92f816",
+  "mergeBase": "f1570262927b102e1d58ee4c1886e427aa92f816",
+  "status": "skipped",
+  "timings": {
+    "installMs": 91350,
+    "buildMs": 252638,
+    "testMs": 767,
+    "mutationMs": null,
+    "totalMs": 391621,
+    "installReused": false
+  },
+  "packages": [
+    {
+      "dir": "packages/client-side-rendering",
+      "runner": "vitest",
+      "runnerVersion": "4.1.0",
+      "changedSourceFiles": [
+        "packages/client-side-rendering/src/html-rendering.ts"
+      ],
+      "mutateRanges": [],
+      "tests": {
+        "total": null,
+        "passed": null,
+        "failed": null,
+        "exitCode": 1,
+        "retried": true
+      },
+      "mutation": null
+    }
+  ],
+  "mutation": null,
+  "survivors": [],
+  "noCoverage": [],
+  "settings": {
+    "concurrency": 2,
+    "timeLimitMin": 15,
+    "strykerVersion": "10.1.1"
+  },
+  "finishedAt": "2026-12-16T05:01:52.028Z",
+  "placeholderEnv": [],
+  "logicLines": 7,
+  "changedSourceFiles": [
+    "packages/client-side-rendering/src/html-rendering.ts",
+    "packages/server-side-rendering/src/ssr.ts"
+  ],
+  "node": "v24",
+  "packageManager": "pnpm",
+  "unmutatedFiles": [],
+  "skip": {
+    "code": "tests-fail-on-head",
+    "detail": "packages/client-side-rendering: exit 1, no report"
+  },
+  "scan": {
+    "newTests": 2,
+    "analysed": 2,
+    "flags": []
+  },
+  "verdict": {
+    "verdict": "NONE",
+    "reason": "mutation check did not run (tests-fail-on-head: packages/client-side-rendering: exit 1, no report); 0 weak-assertion flags on 2 new tests",
+    "threshold": 60
+  }
+}
