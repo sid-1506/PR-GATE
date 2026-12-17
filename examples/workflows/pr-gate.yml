@@ -1,5 +1,5 @@
 # Copy to .github/workflows/pr-gate.yml in your repository.
-# Replace `OWNER/pr-gate@main` with wherever you host pr-gate (your fork of it, or a vendored copy: `uses: ./.github/actions/pr-gate`).
+# Replace `sid-1506/PR-GATE@main` only if you host pr-gate elsewhere (a fork, or a vendored copy: `uses: ./.github/actions/pr-gate`).
 name: pr-gate
 
 on:
@@ -24,7 +24,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}   # test the PR head itself, not the merge preview
           fetch-depth: 0                                   # the base commit must be available for the diff
 
-      - uses: OWNER/pr-gate@main
+      - uses: sid-1506/PR-GATE@main
         with:
           threshold: "60"      # RED below this changed-line mutation score
           concurrency: "2"

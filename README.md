@@ -1,5 +1,101 @@
 # pr-gate
 
+A GitHub Action that checks whether the tests in a pull request would notice if the changed code were broken.
+
+AI agents often add tests that pass but protect nothing. pr-gate runs on each pull request and tells you which changed lines have no real test behind them.
+
+## How it works
+
+1. **Scan the new tests.** Flags assertions that cannot fail: no assertion, only `toBeDefined`, snapshot-only, only "mock was called", skipped tests, swallowed errors, `expect(x).toBe(x)`.
+2. **Mutate the changed lines.** Runs the repo's tests, then uses [StrykerJS](https://stryker-mutator.io) to make small changes (mutants, e.g. `a + b` to `a - b`) on only the lines the PR changed.
+3. **Count the survivors.** A mutant that no test fails on has survived. Each survivor is listed with file, line, original code and mutated code.
+4. **Verdict.** RED if the changed-line mutation score is below the threshold (default 60%) or the new tests carry 2 or more weak-assertion flags. Otherwise GREEN.
+
+## Use it
+
+Needs a JavaScript or TypeScript repo that uses vitest or jest, with tests that pass in CI.
+
+Create `.github/workflows/pr-gate.yml` in your repository:
+
+```yaml
+name: pr-gate
+on: pull_request
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  pr-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: sid-1506/PR-GATE@main
+        with:
+          threshold: "60"
+```
+
+That is all. On every pull request, pr-gate posts one comment (updated on each push) with the verdict, the survivor table and the weak-assertion flags. The job fails when the verdict is RED.
+
+If your tests need environment variables, add them under `env:` on the `pr-gate` step, the same way you do in your normal CI. A full template with comments is in [examples/workflows/pr-gate.yml](examples/workflows/pr-gate.yml).
+
+### Inputs
+
+| input | default | meaning |
+|---|---|---|
+| `threshold` | `60` | RED when the changed-line mutation score is below this percentage |
+| `fail-on-red` | `true` | fail the job on RED; set `false` to only comment |
+| `comment` | `true` | post or update the PR comment |
+| `time-limit` | `15` | minutes Stryker may spend per package before the run is recorded as skipped |
+| `concurrency` | `2` | parallel test-runner processes |
+| `node-version` | `22` | Node version used to install and test your repo |
+| `working-directory` | `.` | where the repo is checked out |
+
+Outputs: `verdict` (RED, GREEN or NONE) and `score` (percent).
+
+## Reading the result
+
+- **Killed**: a mutant was planted and at least one test failed. The line is protected.
+- **Survived**: a test runs the line but none failed when it changed.
+- **No coverage**: no test runs the line.
+- **Score** = (killed + timeout) / (killed + timeout + survived + no coverage), on changed lines only.
+- **NONE**: the check could not run, for example because your tests already fail on the PR head. The comment gives the reason.
+
+A survivor is not automatically a bug. Some are a missing assertion; others are strings, config, or changes that cannot alter behaviour (equivalent mutants). Read the table before acting on a RED.
+
+## Run it locally
+
+Node 20 or newer and git.
+
+```bash
+npm ci && npm run build
+
+# weak-assertion scan between two commits of any local clone
+node dist/cli.js scan --repo path/to/repo --base <base-sha> --head <head-sha>
+
+# both checks on the current checkout; exit code 1 means RED
+PR_GATE_NODE=path node dist/cli.js gate --repo path/to/repo --base <base-sha>
+```
+
+To see the Action work on a real agent PR without touching your own repository, see [examples/fork-demo.md](examples/fork-demo.md).
+
+## Limitations
+
+- JavaScript and TypeScript only, and only vitest or jest. Other runners and packages without tests are reported as skipped.
+- Only the lines the PR changed are mutated. Code it affects indirectly is not covered.
+- pr-gate installs and runs your tests itself. If they need secrets, databases or services that the job does not provide, they fail and the check reports NONE.
+- On pull requests from forks the default token is read-only, so the comment cannot be posted. The verdict is still in the job summary.
+- A monorepo install plus Stryker usually takes a few minutes. Very large jest suites can hit the time limit.
+
+## Study
+
+pr-gate was built and tried on pull requests written by AI coding agents from the public [AIDev dataset](https://huggingface.co/datasets/hao-li/AIDev). Full table and method: [REPORT.md](REPORT.md).
+
 <!-- funnel:start -->
 **Study:** 50 AI-agent PRs attempted, 30 skipped, **20 ran** (full table: [REPORT.md](REPORT.md)).
 
@@ -15,93 +111,16 @@
 Of the 20 that ran: 7 RED, 13 GREEN; 486 planted changes, 155 survived, 65 on lines no test runs. Survivors are not all bugs (see Limitations).
 <!-- funnel:end -->
 
-## What it does
-
-1. Takes a pull request on a JavaScript/TypeScript repo that uses vitest or jest.
-2. Scans the test code the PR **adds** for assertions that cannot fail (no assertion, only `toBeDefined`, snapshot-only, only "mock was called", skipped tests, swallowed errors, `expect(x).toBe(x)`).
-3. Runs the repo's own tests at the PR head, then lets [StrykerJS](https://stryker-mutator.io) plant small changes (mutants) on **only the lines the PR changed**.
-4. Counts how many planted changes the tests did not catch, and lists each one with its file, line, original code and mutated code.
-5. Gives a verdict: **RED** if the changed-line mutation score is below 60% (configurable) or the new tests carry 2+ weak-assertion flags, otherwise **GREEN**.
-
-It was built to check pull requests written by AI coding agents, using the public [AIDev dataset](https://huggingface.co/datasets/hao-li/AIDev). It works on any PR.
-
-## Quick start
-
-Node 20+ and git are needed.
-
-```bash
-npm ci && npm run build
-
-# weak-assertion scan of a PR (any local clone, any two commits)
-node dist/cli.js scan --repo path/to/repo --base <base-sha> --head <head-sha>
-
-# both checks on the current checkout (what the GitHub Action runs); exit code 1 means RED
-PR_GATE_NODE=path node dist/cli.js gate --repo path/to/repo --base <base-sha>
-
-# replay one PR from the study at a readable speed (screen recording)
-scripts/demo.sh            # live
-scripts/demo.sh --replay   # print the recorded result only
-```
-
-The batch study (`pr-gate batch`, `pr-gate report`) is described in [REPORT.md](REPORT.md).
-
-## Run it on your repo
-
-Add `.github/workflows/pr-gate.yml` (full file: [examples/workflows/pr-gate.yml](examples/workflows/pr-gate.yml)):
-
-```yaml
-on: pull_request
-permissions: { contents: read, pull-requests: write, issues: write }
-jobs:
-  pr-gate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-        with: { ref: "${{ github.event.pull_request.head.sha }}", fetch-depth: 0 }
-      - uses: OWNER/pr-gate@main   # where you host this repo, or a vendored copy: ./.github/actions/pr-gate
-        with: { threshold: "60" }
-```
-
-Each PR gets **one comment** (updated on every push) with the verdict, a table of the planted changes no test caught, and the weak-assertion flags. The job fails when the verdict is RED (`fail-on-red: "false"` turns that off). Pass any env vars your tests need on the step, as in your normal CI.
-
-To try it without touching your repo, [examples/fork-demo.md](examples/fork-demo.md) shows how to replay a real PR in a scratch repository with `scripts/replay-pr.sh`. Two live examples (one RED, one GREEN) are listed there.
-
-## How to read a verdict
-
-```
-🔴 pr-gate: RED
-tests did not catch 8 of 10 planted changes on the changed lines (score 20%, threshold 60%)
-```
-
-- **Killed**: Stryker changed the line and at least one test failed. The tests protect that line.
-- **Survived**: a test runs the line, but none failed when it changed. Either an assertion is missing, or the change does not matter (see equivalent mutants below).
-- **No coverage**: no test runs that line at all.
-- **Score** = (killed + timeout) / (killed + timeout + survived + no coverage), on the changed lines only.
-- **NONE**: the mutation check could not run (for example, the repo's tests already fail on the PR head). The comment says why.
-
-A RED verdict says that planted changes went unnoticed. It does not say the tests are bad or the author was careless. Read the survivor table: some rows will be real gaps (a branch no test exercises); others will be strings or config that nobody tests, or changes that cannot alter behaviour.
-
-## Limitations
-
-- **JS/TS only**, and only vitest or jest. Other runners, and packages without test files, are reported as skipped.
-- **Stryker's incremental limits.** Only lines changed by the PR are mutated, so code the PR touches indirectly is not covered. Stryker cannot mutate every construct (type-only code, some generated code), and a few repos' setups do not run under Stryker at all (recorded as `stryker-failed`).
-- **Local test run, not the original CI.** pr-gate installs and tests the PR itself. A repo whose tests need secrets, databases or services fails "tests on head" and is skipped, even if its own CI was green.
-- **Placeholder env.** In the batch study, a test-only env var that just builds the URL of a service the repo already mocks may be set to a `.invalid` placeholder ([config/placeholder-env.json](config/placeholder-env.json)). Each result records it, and the report shows a "ran with placeholder env" column. Real backends never get placeholders.
-- **Equivalent mutants.** Some survivors cannot be caught by any test, because the mutated code behaves the same (for example, a value that is overwritten later). pr-gate does not remove them automatically; in a hand review of 27 survivors, 10 were equivalent or nearly so ([evidence/survivors.md](evidence/survivors.md)). The raw score is therefore a lower bound on how well the tests protect the change.
-- **Runtime.** A monorepo install plus Stryker usually takes a few minutes; very large jest suites can hit the time limit.
+The sample is small (20 PRs from 5 repositories) and says nothing about AI agents in general. Reports name the repository, PR number and agent label only, never individual developers.
 
 ## Repository layout
 
 | path | what |
 |---|---|
-| `src/scan` | weak-assertion scanner (Babel AST), rules in [docs/scan-rules.md](docs/scan-rules.md) |
-| `src/mutate` | worktree, install, tests on head, Stryker on changed lines, batch runner |
-| `src/gate.ts`, `action.yml`, `action/` | GitHub Action |
-| `src/report` | `summary.csv`, `summary.json`, `REPORT.md`, `report.html` |
-| `data/` | the 50 candidate PRs and how they were chosen ([docs/dataset-notes.md](docs/dataset-notes.md)) |
-| `results/` | one JSON per PR, plus the summaries |
-| `evidence/` | hand-checked findings used in content |
-
-Reports name the repository, PR number and agent label only, never individual developers. Per-agent numbers are not a ranking: agent and repository are confounded, and the sample is small.
+| `action.yml`, `action/` | the GitHub Action |
+| `src/scan` | weak-assertion scanner, rules in [docs/scan-rules.md](docs/scan-rules.md) |
+| `src/mutate` | install, tests on head, Stryker on changed lines, batch runner |
+| `src/report` | summary and report generation |
+| `data/`, `results/`, `evidence/` | the 50 candidate PRs, per-PR results, hand-checked findings |
 
 MIT licensed.

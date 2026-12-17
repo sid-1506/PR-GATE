@@ -77,6 +77,6 @@ Two things to know:
 ## Use it on a fork of your own project
 
 Copy [workflows/pr-gate.yml](workflows/pr-gate.yml) into `.github/workflows/` of your fork, replace
-`OWNER/pr-gate@main` with where you host pr-gate (or vendor it under `.github/actions/pr-gate` and use
+`sid-1506/PR-GATE@main` with where you host pr-gate (or vendor it under `.github/actions/pr-gate` and use
 `./.github/actions/pr-gate`), and open a PR inside the fork. If your tests need env vars, set them on the pr-gate
 step as you would in normal CI.

@@ -46,7 +46,7 @@ mkdir -p "$DEST/.github/workflows"
 node -e '
   const fs = require("fs");
   let y = fs.readFileSync("examples/workflows/pr-gate.yml", "utf8");
-  y = y.replace("uses: OWNER/pr-gate@main", "uses: ./.github/actions/pr-gate")
+  y = y.replace("uses: sid-1506/PR-GATE@main", "uses: ./.github/actions/pr-gate")
        .replace(/^on:\n  pull_request:\n/m, "on:\n  pull_request:\n    branches: [\"replay/**\"]\n");
   fs.writeFileSync(process.argv[1], y);' "$DEST/.github/workflows/pr-gate.yml"
 grep -q './.github/actions/pr-gate' "$DEST/.github/workflows/pr-gate.yml"
